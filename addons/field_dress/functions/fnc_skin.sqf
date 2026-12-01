@@ -22,28 +22,58 @@ if (_animal getVariable [QGVAR(fieldDressing), false]) exitWith {
     [QEGVAR(common,tileText), localize LSTRING(AlreadyProcessed)] call CBA_fnc_localEvent;
 };
 
-if (isNil {_animal getVariable QGVAR(fieldDressing)}) then {
-    _animal setVariable [QGVAR(fieldDressing), true, true];
-};
+_animal setVariable [QGVAR(fieldDressing), true, true];
 
-switch (true) do {
-    case (_animal isKindOf "Sheep_random_F"): {
-        GVAR(meatCount) = 4;
-    };
-    case (_animal isKindOf "Goat_random_F"): {
-        GVAR(meatCount) = 4;
-    };
-    case (_animal isKindOf "Cock_random_F"): {
-        GVAR(meatCount) = 1;
-    };
-    case (_animal isKindOf "Hen_random_F"): {
-        GVAR(meatCount) = 1;
-    };
-    case (_animal isKindOf "Rabbit_F"): {
-        GVAR(meatCount) = 1;
-    };
-    default {
-        GVAR(meatCount) = 1;
+private _meatCount = switch (true) do {
+    // Vanilla small animals
+    case (_animal isKindOf "Sheep_random_F"): { 4 };
+    case (_animal isKindOf "Goat_random_F"): { 4 };
+    case (_animal isKindOf "Rabbit_F"): { 1 };
+    case (_animal isKindOf "Hen_random_F"): { 1 };
+    case (_animal isKindOf "Cock_random_F"): { 1 };
+	case (_animal isKindOf "Alsatian_Random_F"): { 2 };
+    case (_animal isKindOf "Fin_random_F"): { 2 };
+
+
+    // WildBoar
+    case (_animal isKindOf "WildBoar_F"): { 4 };
+
+    // JN
+    case (_animal isKindOf "jn_buffel"): { 6 };
+
+    // SPE
+    case (_animal isKindOf "SPE_Cow_Random"): { 6 };
+
+    // VNX
+    case (_animal isKindOf "vnx_waterbuffalo_01"): { 6 };
+
+    // Camels
+    case (_animal isKindOf "Dromedary_random_lxWS"): { 6 };
+    case (_animal isKindOf "Dromedary_saddle_random_lxWS"): { 6 };
+
+    // Edaly
+    case (_animal isKindOf "Edaly_Boar"): { 4 };
+    case (_animal isKindOf "Edaly_Cattle"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_nosaddle"): { 6 };
+    case (_animal isKindOf "Edaly_donkey_01"): { 4 };
+    case (_animal isKindOf "Edaly_Horse_01"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_02"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_03"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_04"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_05"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_06"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_07"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_08"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_09"): { 6 };
+    case (_animal isKindOf "Edaly_Horse_10"): { 6 };
+    case (_animal isKindOf "edaly_horse_wild_01"): { 6 };
+    case (_animal isKindOf "edaly_horse_wild_02"): { 6 };
+    case (_animal isKindOf "edaly_horse_wild_03"): { 6 };
+    case (_animal isKindOf "EDALY_CRAB"): { 1 };
+    case (_animal isKindOf "Edaly_Crocodile"): { 6 };
+    case (_animal isKindOf "Edaly_Tiger"): { 6 };
+
+    default { 1 };
     };
 };
 
