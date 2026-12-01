@@ -24,6 +24,8 @@ if (_animal getVariable [QGVAR(fieldDressing), false]) exitWith {
 
 _animal setVariable [QGVAR(fieldDressing), true, true];
 
+private _animalType = typeOf _animal;
+
 private _meatCount = switch (true) do {
     // Vanilla small animals
     case (_animal isKindOf "Sheep_random_F"): { 4 };
@@ -31,9 +33,23 @@ private _meatCount = switch (true) do {
     case (_animal isKindOf "Rabbit_F"): { 1 };
     case (_animal isKindOf "Hen_random_F"): { 1 };
     case (_animal isKindOf "Cock_random_F"): { 1 };
-	case (_animal isKindOf "Alsatian_Random_F"): { 2 };
-    case (_animal isKindOf "Fin_random_F"): { 2 };
 
+    // Dogs
+    case (_animalType in [
+        "Alsatian_Random_F",
+        "Alsatian_Black_F",
+        "Alsatian_Sand_F",
+        "Alsatian_SandBlack_F"
+    ]): { 2 };
+
+    // Fin variants (inherit from Fin_random_F)
+    case (_animalType in [
+        "Fin_random_F",
+        "Fin_blackwhite_F",
+        "Fin_ocherwhite_F",
+        "Fin_sand_F",
+        "Fin_tricolour_F"
+    ]): { 2 };
 
     // WildBoar
     case (_animal isKindOf "WildBoar_F"): { 4 };
@@ -41,15 +57,33 @@ private _meatCount = switch (true) do {
     // JN
     case (_animal isKindOf "jn_buffel"): { 6 };
 
-    // SPE
-    case (_animal isKindOf "SPE_Cow_Random"): { 6 };
+    // SPE cow variants
+    case (_animalType in [
+        "SPE_Cow_Random",
+        "SPE_Cow_Black",
+        "SPE_Cow_Brown"
+    ]): { 6 };
 
     // VNX
     case (_animal isKindOf "vnx_waterbuffalo_01"): { 6 };
 
-    // Camels
-    case (_animal isKindOf "Dromedary_random_lxWS"): { 6 };
-    case (_animal isKindOf "Dromedary_saddle_random_lxWS"): { 6 };
+    // Camel variants
+    case (_animalType in [
+        "Dromedary_random_lxWS",
+        "Dromedary_saddle_random_lxWS",
+        "Dromedary_01_lxWS",
+        "Dromedary_02_lxWS",
+        "Dromedary_03_lxWS",
+        "Dromedary_04_lxWS",
+        "Dromedary_01_saddle_lxWS",
+        "Dromedary_01_saddle2_lxWS",
+        "Dromedary_02_saddle_lxWS",
+        "Dromedary_02_saddle2_lxWS",
+        "Dromedary_03_saddle_lxWS",
+        "Dromedary_03_saddle2_lxWS",
+        "Dromedary_04_saddle_lxWS",
+        "Dromedary_04_saddle2_lxWS"
+    ]): { 6 };
 
     // Edaly
     case (_animal isKindOf "Edaly_Boar"): { 4 };
@@ -71,11 +105,20 @@ private _meatCount = switch (true) do {
     case (_animal isKindOf "edaly_horse_wild_03"): { 6 };
     case (_animal isKindOf "EDALY_CRAB"): { 1 };
     case (_animal isKindOf "Edaly_Crocodile"): { 6 };
-    case (_animal isKindOf "Edaly_Tiger"): { 6 };
+
+    // Edaly tiger variants
+    case (_animalType in [
+        "Edaly_Tiger",
+        "Edaly_Tiger_White",
+        "Edaly_Tiger_Zombie",
+        "Edaly_Tiger_FRND",
+        "Edaly_Tiger_FRND_White",
+        "Edaly_Tiger_FRND_Zombie"
+    ]): { 6 };
 
     default { 1 };
-    };
 };
+
 
 [ACE_player, "AinvPknlMstpSnonWnonDnon_medic4"] call ACEFUNC(common,doAnimation);
 
@@ -84,7 +127,7 @@ private _meatCount = switch (true) do {
 {_isNear},
 {
     params ["_args"];
-    _args params ["_animal", "_audioSource"];
+    _args params ["_animal", "_audioSource", "_meatCount"];
 
     [ACE_player, "", 1] call ACEFUNC(common,doAnimation);
 
@@ -92,7 +135,7 @@ private _meatCount = switch (true) do {
         deleteVehicle _audioSource;
     };
 
-    for "_i" from 1 to (GVAR(meatCount) + round(random 1)) do {
+    for "_i" from 1 to (_meatCount + round (random 1)) do {
         [ACE_player, QCLASS(rawMeat), true] call CBA_fnc_addItem;
     };
 
@@ -115,9 +158,10 @@ private _meatCount = switch (true) do {
     // Reset processing
     _animal setVariable [QGVAR(fieldDressing), nil, true];
 },
-[_animal, _audioSource],
+[_animal, _audioSource, _meatCount],
 true,
 true,
 true
 ] call CBA_fnc_progressBar;
+
 
