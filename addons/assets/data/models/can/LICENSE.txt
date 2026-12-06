@@ -11,3 +11,4 @@ Modifications Made:
 - Altered logo's to Isaac's "Bacon in that Can" & "Molk" branding ~ https://github.com/WoahIsaac
 - Added hidden textures to model properties
 - Shortened can and made it a tad wider
+- Textures were made with the assistance of AI

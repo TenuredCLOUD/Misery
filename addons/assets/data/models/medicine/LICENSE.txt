@@ -1,0 +1,11 @@
+Copyright (C) 2026 John "TenuredCLOUD" Shepherd
+
+Author: TenuredCLOUD
+License: GNU General Public License v2 (or later) - the same terms as
+          Misery itself. A copy of the license is in /LICENSE.txt at the
+          root of this repository.
+
+These medicine box models are all made from the default blender cube.
+Since each medicine is classed as a magazine, each medicine has its own model & texture
+
+Textures were made with the assistance of AI

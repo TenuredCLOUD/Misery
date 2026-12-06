@@ -8,8 +8,23 @@ class CfgMagazines {
         count = 0;
     };
 
+    class CLASS(sewingkit): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
+        count = 10;
+        descriptionShort = CSTRING(FieldSewingKit_Description);
+        displayName = CSTRING(FieldSewingKit_DisplayName);
+        mass = 10;
+        model = QPATHTOF(data\models\sewingkit\sewingkit.p3d);
+        picture = QPATHTOF(data\icons\sewingkit_ca.paa);
+        scope = 2;
+    };
+
     class CLASS(tacklebox): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 25;
         descriptionShort = CSTRING(FishingTackleBox_Description);
         displayName = CSTRING(FishingTackleBox_DisplayName);
@@ -21,6 +36,8 @@ class CfgMagazines {
 
     class CLASS(leadContainer_Closed): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         descriptionShort = CSTRING(LeadContainerClosed_Description);
         displayName = CSTRING(LeadContainerClosed_DisplayName);
@@ -31,16 +48,22 @@ class CfgMagazines {
     };
 
     class CLASS(gasCartridge): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 100;
         descriptionShort = CSTRING(GasCartridge_Description);
         displayName = CSTRING(GasCartridge_DisplayName);
-        mass = 20;
-        picture = QPATHTOF(data\icons\maskCartridges_ca.paa);
+        mass = 10;
+        picture = QPATHTOF(data\icons\maskfilters_ca.paa);
+        model = QPATHTOF(data\models\maskfilters\maskfilterbox.p3d);
         scope = 2;
     };
 
     class CLASS(pureTablets): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 10;
         descriptionShort = CSTRING(PureTabs_Description);
         displayName = CSTRING(PureTabs_DisplayName);
@@ -51,151 +74,168 @@ class CfgMagazines {
     };
 
     class CLASS(painkillers): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 16;
         descriptionShort = CSTRING(Pain_Description);
         displayName = CSTRING(Pain_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\paracetamol_ca.paa);
+        picture = QPATHTOF(data\icons\a3\painkillers_ca.paa);
+        model = "a3\structures_f_epa\items\medical\painkillers_f.p3d";
         scope = 2;
     };
 
     class CLASS(caffeine): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 16;
         descriptionShort = CSTRING(Caffeine_Description);
         displayName = CSTRING(Caffeine_DisplayName);
         mass = 0.5;
-        picture = QPATHTOEF(medical,icons\caffeine_ca.paa);
+        picture = QPATHTOF(data\icons\caffeinetablets_ca.paa);
+        model = QPATHTOF(data\models\medicine\caffeinetablets.p3d);
         scope = 2;
     };
 
     class CLASS(painkillersCaffeine): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 16;
         descriptionShort = CSTRING(PainCaffeine_Description);
         displayName = CSTRING(Pain_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\paracetamolCaffeine_ca.paa);
+        picture = QPATHTOF(data\icons\painCaffeine_ca.paa);
+        model = QPATHTOF(data\models\medicine\paincaffeine.p3d);
         scope = 2;
     };
 
     class CLASS(clozapineBox): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 8;
         descriptionShort = CSTRING(ClozapineBox_Description);
         displayName = CSTRING(ClozapineBox_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\clozapine_ca.paa);
+        picture = QPATHTOF(data\icons\clozapine_ca.paa);
+        model = QPATHTOF(data\models\medicine\clozapine.p3d);
         scope = 2;
     };
 
-    class CLASS(antiparasitic): CLASS(FakeMagazine) {
+    class CLASS(antiparasitics): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
-        count = 16;
+        count = 8;
         descriptionShort = CSTRING(Antiparasitic_Description);
         displayName = CSTRING(Antiparasitic_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\antiparasitics_ca.paa);
+        picture = QPATHTOF(data\icons\a3\antiparasitics_ca.paa);
+        model = "a3\props_f_oldman\items\antimalaricum_01_f.p3d";
         scope = 2;
     };
 
-    class CLASS(antibiotic): CLASS(FakeMagazine) {
+    class CLASS(antibiotics): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 8;
         descriptionShort = CSTRING(Antibiotic_Description);
         displayName = CSTRING(Antibiotic_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\antibiotics_ca.paa);
+        picture = QPATHTOF(data\icons\a3\antibiotics_ca.paa);
+        model = "a3\structures_f_epa\items\medical\antibiotic_f.p3d";
+        scope = 2;
+    };
+
+    class CLASS(vitamins): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
+        CLASSACE(isMedicalItem) = 1;
+        count = 25;
+        descriptionShort = CSTRING(Caffeine_Description);
+        displayName = CSTRING(Vitamins_DisplayName);
+        mass = 2;
+        picture = QPATHTOF(data\icons\a3\vitamins_ca.paa);
+        model = "a3\structures_f_epa\items\medical\vitaminbottle_f.p3d";
         scope = 2;
     };
 
     class CLASS(deconKit): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 6;
         descriptionShort = CSTRING(DeconKit_Description);
         displayName = CSTRING(DeconKit_DisplayName);
         mass = 10;
         model = "\a3\props_f_enoch\military\decontamination\deconkit_01_f.p3d";
-        picture = QPATHTOEF(medical,icons\deconKit_ca.paa);
+        picture = QPATHTOF(data\icons\a3\deconKit_ca.paa);
         scope = 2;
     };
 
     class CLASS(sleepingPills): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 8;
         descriptionShort = CSTRING(SleepPack_Description);
         displayName = CSTRING(SleepPack_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\sleepingpills_ca.paa);
+        picture = QPATHTOF(data\icons\sleepingpills_ca.paa);
+        model = QPATHTOF(data\models\medicine\sleepingpills.p3d);
         scope = 2;
     };
 
     class CLASS(potassiumIodate): CLASS(FakeMagazine) {
+        CLASSACE(asItem) = 1;
         CLASSACE(isMedicalItem) = 1;
         count = 16;
         descriptionShort = CSTRING(PotassiumIodate_Description);
         displayName = CSTRING(PotassiumIodate_DisplayName);
         mass = 2;
-        picture = QPATHTOEF(medical,icons\potassiumIodate_ca.paa);
+        picture = QPATHTOF(data\icons\potassiumIodate_ca.paa);
+        model = QPATHTOF(data\models\medicine\potassiumIodate.p3d);
         scope = 2;
     };
 
     class CLASS(lighter): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 100;
         descriptionShort = CSTRING(Lighter_Description);
         displayName = CSTRING(Lighter_DisplayName);
         mass = 5;
-        model = QPATHTOF(data\models\lighter.p3d);
+        model = QPATHTOF(data\models\lighter\lighter.p3d);
         picture = QPATHTOF(data\icons\lighter.paa);
         scope = 2;
     };
 
     class CLASS(matchBox): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         descriptionShort = CSTRING(MatchBox_Description);
         displayName = CSTRING(MatchBox_DisplayName);
         mass = 1;
         model = "a3\structures_f_epa\items\tools\matches_f.p3d";
-        picture = QPATHTOF(data\icons\matchBox.paa);
-        scope = 2;
-    };
-
-    class CLASS(boxNails): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        count = 20;
-        descriptionShort = CSTRING(BoxNails_Description);
-        displayName = CSTRING(BoxNails_DisplayName);
-        mass = 2;
-        picture = QPATHTOF(data\icons\boxnails.paa);
-        scope = 2;
-    };
-
-    class CLASS(electricHandsaw): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        count = 10;
-        descriptionShort = CSTRING(ElectricHandSaw_Description);
-        displayName = CSTRING(ElectricHandSaw_DisplayName);
-        mass = 25;
-        picture = QPATHTOF(data\icons\electrichandcircularsaw.paa);
+        picture = QPATHTOF(data\icons\a3\matches_ca.paa);
         scope = 2;
     };
 
     class CLASS(chainsaw): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 25;
         descriptionShort = CSTRING(Chainsaw_Description);
         displayName = CSTRING(Chainsaw_DisplayName);
         mass = 100;
-        model = QPATHTOF(data\models\chainsaw.p3d);
+        model = QPATHTOF(data\models\chainsaw\chainsaw.p3d);
         picture = QPATHTOF(data\icons\chainsaw_ca.paa);
         scope = 2;
     };
 
     class CLASS(sawFuel): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 100;
         descriptionShort = CSTRING(SawFuel_Description);
         displayName = CSTRING(SawFuel_DisplayName);
@@ -207,6 +247,8 @@ class CfgMagazines {
 
     class CLASS(autoBattery): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 100;
         descriptionShort = CSTRING(AutoBattery_Description);
         displayName = CSTRING(AutoBattery_DisplayName);
@@ -218,6 +260,8 @@ class CfgMagazines {
 
     class CLASS(autoBattery_Heavy): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 100;
         descriptionShort = CSTRING(AutoBatteryHeavy_Description);
         displayName = CSTRING(AutoBatteryHeavy_DisplayName);
@@ -229,51 +273,62 @@ class CfgMagazines {
 
     class CLASS(cigarettePack): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 20;
         descriptionShort = CSTRING(CigarettePack_Description);
         displayName = CSTRING(CigarettePack_DisplayName);
         mass = 2;
-        model = QPATHTOF(data\models\cigarettes.p3d);
-        picture = QPATHTOF(data\icons\cigpack.paa);
+        model = QPATHTOF(data\models\smoking\cigarettes.p3d);
+        picture = QPATHTOF(data\icons\cigarettepack_ca.paa);
         scope = 2;
     };
 
-    class CLASS(cigar): CLASS(FakeMagazine) {
+    class CLASS(cigarilloPack): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
-        count = 4;
-        descriptionShort = CSTRING(Cigar_Description);
-        displayName = CSTRING(Cigar_DisplayName);
-        mass = 1;
-        picture = QPATHTOF(data\icons\cigar.paa);
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 10;
+        descriptionShort = CSTRING(CigarilloPack_Description);
+        displayName = CSTRING(CigarilloPack_DisplayName);
+        mass = 2;
+        model = QPATHTOF(data\models\smoking\cigarillos.p3d);
+        picture = QPATHTOF(data\icons\cigarillopack_ca.paa);
         scope = 2;
     };
 
     class CLASS(wolfBeer): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 4;
         descriptionShort = CSTRING(WolfBeer_Description);
         displayName = CSTRING(WolfBeer_DisplayName);
-        hiddenSelectionsMaterials[] = {QPATHTOF(data\rvmats\beer.rvmat)};
+        hiddenSelectionsMaterials[] = {QPATHTOF(data\models\beer\material\glass.rvmat)};
         mass = 20;
-        model = QPATHTOF(data\models\beer.p3d);
+        model = QPATHTOF(data\models\beer\beer.p3d);
         picture = QPATHTOF(data\icons\wolfbeer.paa);
         scope = 2;
     };
 
     class CLASS(vodka): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 8;
         descriptionShort = CSTRING(Vodka_Description);
         displayName = CSTRING(Vodka_DisplayName);
-        hiddenSelectionsMaterials[] = {QPATHTOF(data\rvmats\vodka.rvmat)};
+        hiddenSelectionsMaterials[] = {QPATHTOF(data\models\vodka\material\glass.rvmat)};
         mass = 35;
-        model = QPATHTOF(data\models\vodka.p3d);
+        model = QPATHTOF(data\models\vodka\vodka.p3d);
         picture = QPATHTOF(data\icons\vodka.paa);
         scope = 2;
     };
 
     class CLASS(canteen_Purified): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 8;
         descriptionShort = CSTRING(CanteenPurified_Description);
         displayName = CSTRING(CanteenPurified_DisplayName);
@@ -285,6 +340,8 @@ class CfgMagazines {
 
     class CLASS(canteen_Clean): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 8;
         descriptionShort = CSTRING(CanteenClean_Description);
         displayName = CSTRING(CanteenClean_DisplayName);
@@ -296,6 +353,8 @@ class CfgMagazines {
 
     class CLASS(canteen_Dirty): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 8;
         descriptionShort = CSTRING(CanteenDirty_Description);
         displayName = CSTRING(CanteenDirty_DisplayName);
@@ -307,6 +366,8 @@ class CfgMagazines {
 
     class CLASS(waterBottle_Purified): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 4;
         descriptionShort = CSTRING(WaterBottlePurified_Description);
         displayName = CSTRING(WaterBottlePurified_DisplayName);
@@ -318,6 +379,8 @@ class CfgMagazines {
 
     class CLASS(waterBottle_Clean): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 4;
         descriptionShort = CSTRING(WaterBottleClean_Description);
         displayName = CSTRING(WaterBottleClean_DisplayName);
@@ -329,6 +392,8 @@ class CfgMagazines {
 
     class CLASS(waterBottle_Dirty): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 4;
         descriptionShort = CSTRING(WaterBottleDirty_Description);
         displayName = CSTRING(WaterBottleDirty_DisplayName);
@@ -340,6 +405,8 @@ class CfgMagazines {
 
     class CLASS(waterJerryCan_Purified): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 20;
         descriptionShort = CSTRING(JerryCanWaterFullPure_Description);
         displayName = CSTRING(JerryCanWaterFullPure_DisplayName);
@@ -351,6 +418,8 @@ class CfgMagazines {
 
     class CLASS(waterJerryCan_Clean): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 20;
         descriptionShort = CSTRING(JerryCanWaterFullClean_Description);
         displayName = CSTRING(JerryCanWaterFullClean_DisplayName);
@@ -362,6 +431,8 @@ class CfgMagazines {
 
     class CLASS(waterJerryCan_Dirty): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
         count = 20;
         descriptionShort = CSTRING(JerryCanWaterFullDirty_Description);
         displayName = CSTRING(JerryCanWaterFullDirty_DisplayName);
@@ -373,6 +444,8 @@ class CfgMagazines {
 
     class CLASS(jetFuel): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         descriptionShort = CSTRING(FuelGeneric_Description);
         displayName = CSTRING(JetFuel_DisplayName);
@@ -384,6 +457,8 @@ class CfgMagazines {
 
     class CLASS(diesel): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         descriptionShort = CSTRING(FuelGeneric_Description);
         displayName = CSTRING(Diesel_DisplayName);
@@ -395,6 +470,8 @@ class CfgMagazines {
 
     class CLASS(petrol): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         descriptionShort = CSTRING(FuelGeneric_Description);
         displayName = CSTRING(Petrol_DisplayName);
@@ -406,6 +483,8 @@ class CfgMagazines {
 
     class CLASS(coolant): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         displayName = CSTRING(Coolant_DisplayName);
         mass = 120;
@@ -416,6 +495,8 @@ class CfgMagazines {
 
     class CLASS(engineOil): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         displayName = CSTRING(EngineOil_DisplayName);
         mass = 50;
@@ -426,6 +507,8 @@ class CfgMagazines {
 
     class CLASS(metalFabricationKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 5;
         displayName = CSTRING(MetalFabricationKit_DisplayName);
         mass = 150;
@@ -436,6 +519,8 @@ class CfgMagazines {
 
     class CLASS(enginePartsKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         displayName = CSTRING(EnginePartsKit_DisplayName);
         mass = 70;
@@ -446,6 +531,8 @@ class CfgMagazines {
 
     class CLASS(fuelSystemKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         displayName = CSTRING(FuelSystemKit_DisplayName);
         mass = 70;
@@ -456,6 +543,8 @@ class CfgMagazines {
 
     class CLASS(electronicRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 20;
         displayName = CSTRING(ElectronicRepairKit_DisplayName);
         mass = 50;
@@ -466,6 +555,8 @@ class CfgMagazines {
 
     class CLASS(glassRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 15;
         displayName = CSTRING(GlassRepairKit_DisplayName);
         mass = 50;
@@ -476,6 +567,8 @@ class CfgMagazines {
 
     class CLASS(tirePatchKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         displayName = CSTRING(TirePatchKit_DisplayName);
         mass = 50;
@@ -486,6 +579,8 @@ class CfgMagazines {
 
     class CLASS(trackRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 4;
         displayName = CSTRING(TrackRepairKit_DisplayName);
         mass = 150;
@@ -496,6 +591,8 @@ class CfgMagazines {
 
     class CLASS(rotorRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 4;
         displayName = CSTRING(RotorRepairKit_DisplayName);
         mass = 150;
@@ -506,6 +603,8 @@ class CfgMagazines {
 
     class CLASS(winchRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         displayName = CSTRING(WinchRepairKit_DisplayName);
         mass = 100;
@@ -516,6 +615,8 @@ class CfgMagazines {
 
     class CLASS(hydraulicRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 5;
         displayName = CSTRING(HydraulicRepairKit_DisplayName);
         mass = 100;
@@ -526,6 +627,8 @@ class CfgMagazines {
 
     class CLASS(aerodynamicControlKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 5;
         displayName = CSTRING(AerodynamicControlKit_DisplayName);
         mass = 100;
@@ -536,6 +639,8 @@ class CfgMagazines {
 
     class CLASS(transmissionRepairKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 5;
         displayName = CSTRING(TransmissionRepairKit_DisplayName);
         mass = 100;
@@ -546,6 +651,8 @@ class CfgMagazines {
 
     class CLASS(landingGearKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 5;
         displayName = CSTRING(LandingGearKit_DisplayName);
         mass = 100;
@@ -556,6 +663,8 @@ class CfgMagazines {
 
     class CLASS(weaponSystemKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         displayName = CSTRING(WeaponSystemKit_DisplayName);
         mass = 150;
@@ -566,6 +675,8 @@ class CfgMagazines {
 
     class CLASS(countermeasureKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 10;
         displayName = CSTRING(CounterMeasureKit_DisplayName);
         mass = 100;
@@ -576,6 +687,8 @@ class CfgMagazines {
 
     class CLASS(thermalRegulationKit): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
         count = 4;
         descriptionShort = CSTRING(FieldThermalRegulationKit_Description);
         displayName = CSTRING(FieldThermalRegulationKit_DisplayName);

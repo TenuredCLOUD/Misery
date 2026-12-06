@@ -10,7 +10,7 @@ class CfgVehicles {
         MACRO_THING_COMMON;
         XEH_ENABLED;
         mapSize = 3;
-        model = QPATHTOF(data\models\forge.p3d);
+        model = QPATHTOF(data\models\forge\forge.p3d);
         textSingular = "Forge";
     };
     class CLASS(anvil): House_F {
@@ -19,7 +19,7 @@ class CfgVehicles {
         displayName = CSTRING(Anvil_DisplayName);
         MACRO_HOUSE_COMMON;
         mapSize = 2;
-        model = QPATHTOF(data\models\medievalanvil.p3d);
+        model = QPATHTOF(data\models\anvil\medievalanvil.p3d);
         textSingular = "Anvil";
     };
     class CLASS(detectorProxy): Land_HelipadEmpty_F {

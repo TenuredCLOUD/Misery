@@ -11,3 +11,4 @@ Modifications Made:
 - Altered logo's to Isaac's "Firepop" & "Yum" branding ~ https://github.com/WoahIsaac
 - Added hidden textures to model properties
 - Added a taller model for energy drink variants
+- Textures were made with the assistance of AI

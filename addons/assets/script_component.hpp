@@ -6,24 +6,27 @@
     QCLASS(money_case), \
     QCLASS(shpKit), \
     QCLASS(fallout_glass), \
-    QCLASS(18vBattery), \
-    QCLASS(9vBattery), \
+    QCLASS(battery), \
     QCLASS(amethyst), \
     QCLASS(antidote), \
     QCLASS(anvilHammer), \
     QCLASS(bakedBeans), \
     QCLASS(rice), \
     QCLASS(coffeeRation), \
-    QCLASS(boneSaw), \
+    QCLASS(brokenAltimeter), \
+    QCLASS(brokenWatch), \
+    QCLASS(camera), \
+    QCLASS(carpenterSaw), \
     QCLASS(camoNet), \
     QCLASS(cannedBacon), \
+    QCLASS(cannedBacon_1), \
     QCLASS(canOpener), \
     QCLASS(canteen_Empty), \
     QCLASS(cbrn_parts), \
     QCLASS(cereal), \
     QCLASS(chainsaw_Empty), \
-    QCLASS(circuitBoard), \
     QCLASS(haloperidol), \
+    QCLASS(handycam), \
     QCLASS(coalOre), \
     QCLASS(plasticCup), \
     QCLASS(cocaine), \
@@ -31,12 +34,9 @@
     QCLASS(cookedFish), \
     QCLASS(coolantEmpty), \
     QCLASS(copperWire), \
-    QCLASS(craftingHammer), \
     QCLASS(diamond), \
     QCLASS(dieselEmpty), \
-    QCLASS(dragonVase), \
     QCLASS(ductTape), \
-    QCLASS(electricHandSaw_NoBattery), \
     QCLASS(emerald), \
     QCLASS(emptyToolKit), \
     QCLASS(energyDrink), \
@@ -48,7 +48,6 @@
     QCLASS(goldIngot), \
     QCLASS(goldOre), \
     QCLASS(goldPiece), \
-    QCLASS(guttingKnife), \
     QCLASS(heatpack), \
     QCLASS(ironIngot), \
     QCLASS(ironOre), \
@@ -56,22 +55,18 @@
     QCLASS(ItemCore), \
     QCLASS(jetFuelEmpty), \
     QCLASS(leadContainer_Open), \
-    QCLASS(lithiumBattery), \
     QCLASS(lockKit), \
     QCLASS(malachite), \
-    QCLASS(matryoshka), \
-    QCLASS(needleThread), \
     QCLASS(oilEmpty), \
-    QCLASS(oldWatch), \
+    QCLASS(oldBrokenPhone), \
+    QCLASS(oldPhone), \
     QCLASS(orange), \
     QCLASS(petrolEmpty), \
     QCLASS(phillipsScrewdriver), \
-    QCLASS(phone), \
     QCLASS(photos), \
-    QCLASS(pickaxe_Broken), \
-    QCLASS(pickaxeHead), \
     QCLASS(pliers), \
     QCLASS(powderedMilk), \
+    QCLASS(powderedMilk_1), \
     QCLASS(randomMedication), \
     QCLASS(fish), \
     QCLASS(rawFish), \
@@ -88,32 +83,31 @@
     QCLASS(rawSnake), \
     QCLASS(cookedSnake), \
     QCLASS(ruby), \
+    QCLASS(sampleKit_T1), \
+    QCLASS(sampleKit_T2), \
+    QCLASS(sampleKit_T3), \
     QCLASS(sapphire), \
-    QCLASS(sledgehammer), \
+    QCLASS(smartBrokenPhone), \
+    QCLASS(smartPhone), \
     QCLASS(soda_1), \
     QCLASS(soda_2), \
     QCLASS(spareTire), \
+    QCLASS(specimenCrate_T1), \
+    QCLASS(specimenCrate_T2), \
+    QCLASS(specimenCrate_T3), \
     QCLASS(stoneChunk), \
+    QCLASS(tablet), \
+    QCLASS(tabletBroken), \
     QCLASS(thrombomodulin), \
     QCLASS(thrombomodulin_Stimpack), \
     QCLASS(tinContainer), \
     QCLASS(tinder), \
-    QCLASS(toySoldier), \
-    QCLASS(vintageShipBottle), \
     QCLASS(waterBottle_Empty), \
     QCLASS(waterJerryCan_Empty), \
-    QCLASS(woodaxe), \
     QCLASS(woodenlog), \
     QCLASS(woodensticks), \
     QCLASS(woodplank), \
-    QCLASS(worms), \
-    QCLASS(wrench), \
-    QCLASS(zombie_Brain), \
-    QCLASS(zombie_Eye), \
-    QCLASS(zombie_Foot), \
-    QCLASS(zombie_Hand), \
-    QCLASS(zombie_Head), \
-    QCLASS(zombie_Skin)
+    QCLASS(worm)
 
 #define MACRO_VEHICLES \
     QCLASS(forge), \

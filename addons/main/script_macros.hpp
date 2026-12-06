@@ -513,6 +513,7 @@ QEGVAR(animations,candybar)
 #define UI_MACRO_COLINC (UI_MACRO_BUTTON_W + UI_MACRO_SPACE)
 #define UI_MACRO_ROWINC (UI_MACRO_BUTTON_H + UI_MACRO_SPACE)
 #define UI_MACRO_TEXTSIZE 0.7 * GUI_GRID_H
+#define UI_MACRO_TEXTSIZEBIG 1 * GUI_GRID_H
 #define UI_MACRO_FONT "PuristaMedium"
 #define UI_MACRO_BUTTON_COLOR "#(argb,8,8,3)color(1,1,1,1)"
 #define UI_MACRO_BUTTON_COLOR0 "#(argb,8,8,3)color(1,1,1,0)"

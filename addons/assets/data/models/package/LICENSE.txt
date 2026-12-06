@@ -10,4 +10,5 @@ Modifications Made:
 - Removed MRE branding
 - Added hiddenSelectionTextures
 - Added Coldpack & Heatpack textures
-
+- Added Instant Coffee textures
+- Textures were made with the assistance of AI

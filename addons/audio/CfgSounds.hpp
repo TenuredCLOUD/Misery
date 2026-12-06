@@ -163,7 +163,6 @@ class CfgSounds {
     MACRO_SOUNDS(crinklingPlastic,items);
     MACRO_SOUNDS(drink,items);
     MACRO_SOUNDS(eat,items);
-    MACRO_SOUNDS(electricSaw,items);
     MACRO_SOUNDS(hammerSound,items);
     MACRO_SOUNDS(hammerWood,items);
     MACRO_SOUNDS(pillBottleOpen,items);
