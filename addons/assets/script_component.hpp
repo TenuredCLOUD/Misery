@@ -14,6 +14,12 @@
     QCLASS(rice), \
     QCLASS(coffeeRation), \
     QCLASS(brokenAltimeter), \
+    QCLASS(brokenATragMX), \
+    QCLASS(brokenDAGR), \
+    QCLASS(brokengeiger), \
+    QCLASS(brokenHuntIR), \
+    QCLASS(brokenKestrel), \
+    QCLASS(brokenmicroDAGR), \
     QCLASS(brokenWatch), \
     QCLASS(camera), \
     QCLASS(carpenterSaw), \
@@ -33,7 +39,6 @@
     QCLASS(coldpack), \
     QCLASS(cookedFish), \
     QCLASS(coolantEmpty), \
-    QCLASS(copperWire), \
     QCLASS(diamond), \
     QCLASS(dieselEmpty), \
     QCLASS(ductTape), \
@@ -43,7 +48,6 @@
     QCLASS(firewood), \
     QCLASS(fishingPole), \
     QCLASS(flatheadScrewdriver), \
-    QCLASS(geiger_dead), \
     QCLASS(geiger), \
     QCLASS(goldIngot), \
     QCLASS(goldOre), \
@@ -57,6 +61,7 @@
     QCLASS(leadContainer_Open), \
     QCLASS(lockKit), \
     QCLASS(malachite), \
+    QCLASS(metalwire), \
     QCLASS(oilEmpty), \
     QCLASS(oldBrokenPhone), \
     QCLASS(oldPhone), \
@@ -72,6 +77,8 @@
     QCLASS(rawFish), \
     QCLASS(rawBeef), \
     QCLASS(cookedBeef), \
+    QCLASS(rawPork), \
+    QCLASS(cookedPork), \
     QCLASS(rawMutton), \
     QCLASS(cookedMutton), \
     QCLASS(rawGoat), \
@@ -82,6 +89,12 @@
     QCLASS(cookedRabbit), \
     QCLASS(rawSnake), \
     QCLASS(cookedSnake), \
+    QCLASS(rawCrab), \
+    QCLASS(cookedCrab), \
+    QCLASS(rawBushmeat), \
+    QCLASS(cookedBushmeat), \
+    QCLASS(rawHuman), \
+    QCLASS(cookedHuman), \
     QCLASS(ruby), \
     QCLASS(sampleKit_T1), \
     QCLASS(sampleKit_T2), \

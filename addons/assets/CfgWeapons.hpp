@@ -504,7 +504,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedFish_DisplayName);
         descriptionShort = CSTRING(CookedFish_Description);
-        picture = QPATHTOF(data\icons\cookedfish_ca.paa);
+        picture = QPATHTOF(data\icons\cookedFish_ca.paa);
         model = QPATHTOF(data\models\meat\meat_medium.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -524,7 +524,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawFish_DisplayName);
         descriptionShort = CSTRING(RawFish_Description);
-        picture = QPATHTOF(data\icons\rawfish_ca.paa);
+        picture = QPATHTOF(data\icons\rawFish_ca.paa);
         model = QPATHTOF(data\models\meat\meat_medium.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -558,7 +558,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawBeef_DisplayName);
         descriptionShort = CSTRING(RawBeef_Description);
-        picture = QPATHTOF(data\icons\rawBeef_ca.paa);
+        picture = QPATHTOF(data\icons\rawRedMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -578,7 +578,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedBeef_DisplayName);
         descriptionShort = CSTRING(CookedBeef_Description);
-        picture = QPATHTOF(data\icons\cookedBeef_ca.paa);
+        picture = QPATHTOF(data\icons\cookedRedMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -594,11 +594,51 @@ class CfgWeapons {
         };
     };
 
+    class CLASS(rawPork): CLASS(ItemCore) {
+        CLASSACE(isFieldRationItem) = 1;
+        displayName = CSTRING(RawPork_DisplayName);
+        descriptionShort = CSTRING(RawPork_Description);
+        picture = QPATHTOF(data\icons\rawRedMeat_ca.paa);
+        model = QPATHTOF(data\models\meat\meat.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\rawpork_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 5;
+        };
+    };
+
+    class CLASS(cookedPork): CLASS(ItemCore) {
+        CLASSACE(isFieldRationItem) = 1;
+        displayName = CSTRING(CookedPork_DisplayName);
+        descriptionShort = CSTRING(CookedPork_Description);
+        picture = QPATHTOF(data\icons\cookedRedMeat_ca.paa);
+        model = QPATHTOF(data\models\meat\meat.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\cookedpork_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 5;
+        };
+    };
+
     class CLASS(rawMutton): CLASS(ItemCore) {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawMutton_DisplayName);
         descriptionShort = CSTRING(RawMutton_Description);
-        picture = QPATHTOF(data\icons\rawMutton_ca.paa);
+        picture = QPATHTOF(data\icons\rawRedMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -618,7 +658,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedMutton_DisplayName);
         descriptionShort = CSTRING(CookedMutton_Description);
-        picture = QPATHTOF(data\icons\cookedMutton_ca.paa);
+        picture = QPATHTOF(data\icons\cookedRedMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -638,13 +678,13 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawGoat_DisplayName);
         descriptionShort = CSTRING(RawGoat_Description);
-        picture = QPATHTOF(data\icons\rawGoat_ca.paa);
+        picture = QPATHTOF(data\icons\rawRedMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat.p3d);
 
         hiddenSelections[] = {"camo1"};
         hiddenSelectionsTextures[] =
         {
-            QPATHTOF(data\models\meat\textures\rawgoat_ca.paa)
+            QPATHTOF(data\models\meat\textures\rawmutton_ca.paa)
         };
         scope = 2;
         scopeCurator = 2;
@@ -658,13 +698,13 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedGoat_DisplayName);
         descriptionShort = CSTRING(CookedGoat_Description);
-        picture = QPATHTOF(data\icons\cookedGoat_ca.paa);
+        picture = QPATHTOF(data\icons\cookedRedMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat.p3d);
 
         hiddenSelections[] = {"camo1"};
         hiddenSelectionsTextures[] =
         {
-            QPATHTOF(data\models\meat\textures\cookedgoat_ca.paa)
+            QPATHTOF(data\models\meat\textures\cookedmutton_ca.paa)
         };
         scope = 2;
         scopeCurator = 2;
@@ -678,7 +718,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawChicken_DisplayName);
         descriptionShort = CSTRING(RawChicken_Description);
-        picture = QPATHTOF(data\icons\rawChicken_ca.paa);
+        picture = QPATHTOF(data\icons\rawLeanMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat_medium.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -698,7 +738,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedChicken_DisplayName);
         descriptionShort = CSTRING(CookedChicken_Description);
-        picture = QPATHTOF(data\icons\cookedChicken_ca.paa);
+        picture = QPATHTOF(data\icons\cookedLeanMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat_medium.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -718,7 +758,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawRabbit_DisplayName);
         descriptionShort = CSTRING(RawRabbit_Description);
-        picture = QPATHTOF(data\icons\rawRabbit_ca.paa);
+        picture = QPATHTOF(data\icons\rawLeanMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat_small.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -738,7 +778,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedRabbit_DisplayName);
         descriptionShort = CSTRING(CookedRabbit_Description);
-        picture = QPATHTOF(data\icons\cookedRabbit_ca.paa);
+        picture = QPATHTOF(data\icons\cookedLeanMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat_small.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -758,7 +798,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(RawSnake_DisplayName);
         descriptionShort = CSTRING(RawSnake_Description);
-        picture = QPATHTOF(data\icons\rawSnake_ca.paa);
+        picture = QPATHTOF(data\icons\rawLeanMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat_strip.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -778,7 +818,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CookedSnake_DisplayName);
         descriptionShort = CSTRING(CookedSnake_Description);
-        picture = QPATHTOF(data\icons\cookedSnake_ca.paa);
+        picture = QPATHTOF(data\icons\cookedLeanMeat_ca.paa);
         model = QPATHTOF(data\models\meat\meat_strip.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -791,6 +831,124 @@ class CfgWeapons {
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
             mass = 1;
+        };
+    };
+
+    class CLASS(rawCrab): CLASS(ItemCore) {
+        CLASSACE(isFieldRationItem) = 1;
+        displayName = CSTRING(RawCrab_DisplayName);
+        descriptionShort = CSTRING(RawCrab_Description);
+        picture = QPATHTOF(data\icons\rawLeanMeat_ca.paa);
+        model = QPATHTOF(data\models\meat\meat_small.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\rawchicken_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 1.5;
+        };
+    };
+
+    class CLASS(cookedCrab): CLASS(ItemCore) {
+        CLASSACE(isFieldRationItem) = 1;
+        displayName = CSTRING(CookedCrab_DisplayName);
+        descriptionShort = CSTRING(CookedCrab_Description);
+        picture = QPATHTOF(data\icons\cookedLeanMeat_ca.paa);
+        model = QPATHTOF(data\models\meat\meat_small.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\cookedchicken_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 1.5;
+        };
+    };
+
+    class CLASS(rawBushmeat): CLASS(ItemCore) {
+        CLASSACE(isFieldRationItem) = 1;
+        displayName = CSTRING(RawBushmeat_DisplayName);
+        descriptionShort = CSTRING(RawBushmeat_Description);
+        picture = QPATHTOF(data\icons\rawBushmeat_ca.paa);
+        model = QPATHTOF(data\models\meat\meat.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\rawbushmeat_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 4;
+        };
+    };
+
+    class CLASS(cookedBushmeat): CLASS(ItemCore) {
+        CLASSACE(isFieldRationItem) = 1;
+        displayName = CSTRING(CookedBushmeat_DisplayName);
+        descriptionShort = CSTRING(CookedBushmeat_Description);
+        picture = QPATHTOF(data\icons\cookedBushmeat_ca.paa);
+        model = QPATHTOF(data\models\meat\meat.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\cookedbushmeat_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 4;
+        };
+    };
+
+    class CLASS(rawHuman): CLASS(ItemCore) {
+        displayName = CSTRING(RawHuman_DisplayName);
+        descriptionShort = CSTRING(RawHuman_Description);
+        picture = QPATHTOF(data\icons\rawHuman_ca.paa);
+        model = QPATHTOF(data\models\meat\meat.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\rawhuman_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 4;
+        };
+    };
+
+    class CLASS(cookedHuman): CLASS(ItemCore) {
+        displayName = CSTRING(CookedHuman_DisplayName);
+        descriptionShort = CSTRING(CookedHuman_Description);
+        picture = QPATHTOF(data\icons\cookedHuman_ca.paa);
+        model = QPATHTOF(data\models\meat\meat.p3d);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] =
+        {
+            QPATHTOF(data\models\meat\textures\cookedhuman_ca.paa)
+        };
+        scope = 2;
+        scopeCurator = 2;
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 4;
         };
     };
 

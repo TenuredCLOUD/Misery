@@ -1197,6 +1197,38 @@
             <Chinesesimp>熟牛肉</Chinesesimp>
             <Turkish>Pişmiş Sığır Eti</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_CookedBushmeat_Description">
+            <English>Cooked bush meat</English>
+            <Czech>Uvařené maso z divočiny</Czech>
+            <French>Viande de brousse cuite</French>
+            <Spanish>Carne de monte cocida</Spanish>
+            <Italian>Carne di selvaggina cotta</Italian>
+            <Polish>Ugotowana dziczyna</Polish>
+            <Portuguese>Carne de caça cozida</Portuguese>
+            <Russian>Приготовленное мясо дичи</Russian>
+            <German>Gekochtes Wildfleisch</German>
+            <Korean>익힌 야생고기</Korean>
+            <Japanese>調理済みのジビエ肉</Japanese>
+            <Chinese>熟野味肉</Chinese>
+            <Chinesesimp>熟野味肉</Chinesesimp>
+            <Turkish>Pişmiş av eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_CookedBushmeat_DisplayName">
+            <English>Cooked Bushmeat</English>
+            <Czech>Uvařené maso z divočiny</Czech>
+            <French>Viande de brousse cuite</French>
+            <Spanish>Carne de monte cocida</Spanish>
+            <Italian>Carne di selvaggina cotta</Italian>
+            <Polish>Ugotowana dziczyna</Polish>
+            <Portuguese>Carne de caça cozida</Portuguese>
+            <Russian>Приготовленное мясо дичи</Russian>
+            <German>Gekochtes Wildfleisch</German>
+            <Korean>익힌 야생고기</Korean>
+            <Japanese>調理済みのジビエ肉</Japanese>
+            <Chinese>熟野味肉</Chinese>
+            <Chinesesimp>熟野味肉</Chinesesimp>
+            <Turkish>Pişmiş Av Eti</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_CookedChicken_Description">
             <English>Cooked chicken</English>
             <Czech>Uvařené kuřecí maso</Czech>
@@ -1228,6 +1260,38 @@
             <Chinese>熟鸡肉</Chinese>
             <Chinesesimp>熟鸡肉</Chinesesimp>
             <Turkish>Pişmiş Tavuk Eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_CookedCrab_Description">
+            <English>Cooked crab meat</English>
+            <Czech>Uvařené krabí maso</Czech>
+            <French>Chair de crabe cuite</French>
+            <Spanish>Carne de cangrejo cocida</Spanish>
+            <Italian>Polpa di granchio cotta</Italian>
+            <Polish>Ugotowane mięso kraba</Polish>
+            <Portuguese>Carne de caranguejo cozida</Portuguese>
+            <Russian>Приготовленное крабовое мясо</Russian>
+            <German>Gekochtes Krabbenfleisch</German>
+            <Korean>익힌 게살</Korean>
+            <Japanese>調理済みのカニ肉</Japanese>
+            <Chinese>熟蟹肉</Chinese>
+            <Chinesesimp>熟蟹肉</Chinesesimp>
+            <Turkish>Pişmiş yengeç eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_CookedCrab_DisplayName">
+            <English>Cooked Crab</English>
+            <Czech>Uvařený krab</Czech>
+            <French>Crabe cuit</French>
+            <Spanish>Cangrejo cocido</Spanish>
+            <Italian>Granchio cotto</Italian>
+            <Polish>Ugotowany krab</Polish>
+            <Portuguese>Caranguejo cozido</Portuguese>
+            <Russian>Приготовленный краб</Russian>
+            <German>Gekochte Krabbe</German>
+            <Korean>익힌 게</Korean>
+            <Japanese>調理済みのカニ</Japanese>
+            <Chinese>熟蟹肉</Chinese>
+            <Chinesesimp>熟蟹肉</Chinesesimp>
+            <Turkish>Pişmiş Yengeç</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_CookedFish_Description">
             <English>Fish that's been cooked</English>
@@ -1293,6 +1357,38 @@
             <Chinesesimp>熟山羊肉</Chinesesimp>
             <Turkish>Pişmiş Keçi Eti</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_CookedHuman_Description">
+            <English>Cooked human flesh. Meat is meat, if you close your eyes...</English>
+            <Czech>Uvařené lidské maso. Maso jako maso, když zavřeš oči...</Czech>
+            <French>Chair humaine cuite. De la viande reste de la viande, si on ferme les yeux...</French>
+            <Spanish>Carne humana cocida. Carne es carne, si cierras los ojos...</Spanish>
+            <Italian>Carne umana cotta. La carne è pur sempre carne, se chiudi gli occhi...</Italian>
+            <Polish>Ugotowane ludzkie mięso. Mięso to mięso, jeśli zamkniesz oczy...</Polish>
+            <Portuguese>Carne humana cozida. Carne é carne, se você fechar os olhos...</Portuguese>
+            <Russian>Приготовленное человеческое мясо. Мясо есть мясо, если закрыть глаза...</Russian>
+            <German>Gekochtes Menschenfleisch. Fleisch ist Fleisch, wenn man die Augen schließt...</German>
+            <Korean>익힌 인육. 눈을 질끈 감으면 고기는 그저 고기일 뿐이다...</Korean>
+            <Japanese>調理済みの人間の肉。目を閉じれば、肉はただの肉だ…</Japanese>
+            <Chinese>熟人肉。只要閉上眼睛，肉終究只是肉…</Chinese>
+            <Chinesesimp>熟人肉。只要闭上眼睛，肉终究只是肉…</Chinesesimp>
+            <Turkish>Pişmiş insan eti. Gözlerini kapatırsan et ettir...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_CookedHuman_DisplayName">
+            <English>Cooked Human Meat</English>
+            <Czech>Uvařené lidské maso</Czech>
+            <French>Chair humaine cuite</French>
+            <Spanish>Carne humana cocida</Spanish>
+            <Italian>Carne umana cotta</Italian>
+            <Polish>Ugotowane ludzkie mięso</Polish>
+            <Portuguese>Carne humana cozida</Portuguese>
+            <Russian>Приготовленное человеческое мясо</Russian>
+            <German>Gekochtes Menschenfleisch</German>
+            <Korean>익힌 인육</Korean>
+            <Japanese>調理済みの人間の肉</Japanese>
+            <Chinese>熟人肉</Chinese>
+            <Chinesesimp>熟人肉</Chinesesimp>
+            <Turkish>Pişmiş İnsan Eti</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_CookedMutton_Description">
             <English>Cooked mutton</English>
             <Czech>Uvařené skopové maso</Czech>
@@ -1324,6 +1420,38 @@
             <Chinese>熟羊肉</Chinese>
             <Chinesesimp>熟羊肉</Chinesesimp>
             <Turkish>Pişmiş Koyun Eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_CookedPork_Description">
+            <English>Cooked pork</English>
+            <Czech>Uvařené vepřové maso</Czech>
+            <French>Porc cuit</French>
+            <Spanish>Carne de cerdo cocida</Spanish>
+            <Italian>Maiale cotto</Italian>
+            <Polish>Ugotowana wieprzowina</Polish>
+            <Portuguese>Carne de porco cozida</Portuguese>
+            <Russian>Приготовленная свинина</Russian>
+            <German>Gekochtes Schweinefleisch</German>
+            <Korean>익힌 돼지고기</Korean>
+            <Japanese>調理済みの豚肉</Japanese>
+            <Chinese>熟豬肉</Chinese>
+            <Chinesesimp>熟猪肉</Chinesesimp>
+            <Turkish>Pişmiş domuz eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_CookedPork_DisplayName">
+            <English>Cooked Pork</English>
+            <Czech>Uvařené vepřové</Czech>
+            <French>Porc cuit</French>
+            <Spanish>Carne de cerdo cocida</Spanish>
+            <Italian>Maiale cotto</Italian>
+            <Polish>Ugotowana wieprzowina</Polish>
+            <Portuguese>Carne de porco cozida</Portuguese>
+            <Russian>Приготовленная свинина</Russian>
+            <German>Gekochtes Schweinefleisch</German>
+            <Korean>익힌 돼지고기</Korean>
+            <Japanese>調理済みの豚肉</Japanese>
+            <Chinese>熟豬肉</Chinese>
+            <Chinesesimp>熟猪肉</Chinesesimp>
+            <Turkish>Pişmiş Domuz Eti</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_CookedRabbit_Description">
             <English>Cooked rabbit</English>
@@ -3305,6 +3433,38 @@
             <Chinesesimp>生牛肉</Chinesesimp>
             <Turkish>Çiğ Sığır Eti</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_RawBushmeat_Description">
+            <English>Raw bush meat, needs to be cooked</English>
+            <Czech>Syrové maso z divočiny, je třeba uvařit</Czech>
+            <French>Viande de brousse crue, doit être cuite</French>
+            <Spanish>Carne de monte cruda, debe cocinarse</Spanish>
+            <Italian>Carne di selvaggina cruda, deve essere cotta</Italian>
+            <Polish>Surowa dziczyna, musi zostać ugotowana</Polish>
+            <Portuguese>Carne de caça crua, precisa ser cozida</Portuguese>
+            <Russian>Сырое мясо дичи, его нужно приготовить</Russian>
+            <German>Rohes Wildfleisch, muss gekocht werden</German>
+            <Korean>익히지 않은 야생고기, 조리해야 합니다</Korean>
+            <Japanese>生のジビエ肉、調理が必要です</Japanese>
+            <Chinese>生野味肉，需要煮熟</Chinese>
+            <Chinesesimp>生野味肉，需要煮熟</Chinesesimp>
+            <Turkish>Çiğ av eti, pişirilmesi gerekiyor</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_RawBushmeat_DisplayName">
+            <English>Raw Bushmeat</English>
+            <Czech>Syrové maso z divočiny</Czech>
+            <French>Viande de brousse crue</French>
+            <Spanish>Carne de monte cruda</Spanish>
+            <Italian>Carne di selvaggina cruda</Italian>
+            <Polish>Surowa dziczyna</Polish>
+            <Portuguese>Carne de caça crua</Portuguese>
+            <Russian>Сырое мясо дичи</Russian>
+            <German>Rohes Wildfleisch</German>
+            <Korean>생 야생고기</Korean>
+            <Japanese>生のジビエ肉</Japanese>
+            <Chinese>生野味肉</Chinese>
+            <Chinesesimp>生野味肉</Chinesesimp>
+            <Turkish>Çiğ Av Eti</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_RawChicken_Description">
             <English>Raw chicken, needs to be cooked</English>
             <Czech>Syrové kuřecí maso, je třeba uvařit</Czech>
@@ -3336,6 +3496,38 @@
             <Chinese>生鸡肉</Chinese>
             <Chinesesimp>生鸡肉</Chinesesimp>
             <Turkish>Çiğ Tavuk Eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_RawCrab_Description">
+            <English>Raw crab meat, needs to be cooked</English>
+            <Czech>Syrové krabí maso, je třeba uvařit</Czech>
+            <French>Chair de crabe crue, doit être cuite</French>
+            <Spanish>Carne de cangrejo cruda, debe cocinarse</Spanish>
+            <Italian>Polpa di granchio cruda, deve essere cotta</Italian>
+            <Polish>Surowe mięso kraba, musi zostać ugotowane</Polish>
+            <Portuguese>Carne de caranguejo crua, precisa ser cozida</Portuguese>
+            <Russian>Сырое крабовое мясо, его нужно приготовить</Russian>
+            <German>Rohes Krabbenfleisch, muss gekocht werden</German>
+            <Korean>익히지 않은 게살, 조리해야 합니다</Korean>
+            <Japanese>生のカニ肉、調理が必要です</Japanese>
+            <Chinese>生蟹肉，需要煮熟</Chinese>
+            <Chinesesimp>生蟹肉，需要煮熟</Chinesesimp>
+            <Turkish>Çiğ yengeç eti, pişirilmesi gerekiyor</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_RawCrab_DisplayName">
+            <English>Raw Crab</English>
+            <Czech>Syrový krab</Czech>
+            <French>Crabe cru</French>
+            <Spanish>Cangrejo crudo</Spanish>
+            <Italian>Granchio crudo</Italian>
+            <Polish>Surowy krab</Polish>
+            <Portuguese>Caranguejo cru</Portuguese>
+            <Russian>Сырой краб</Russian>
+            <German>Rohe Krabbe</German>
+            <Korean>생 게</Korean>
+            <Japanese>生のカニ</Japanese>
+            <Chinese>生蟹肉</Chinese>
+            <Chinesesimp>生蟹肉</Chinesesimp>
+            <Turkish>Çiğ Yengeç</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_RawFish_Description">
             <English>Raw fish, needs to be cooked</English>
@@ -3401,6 +3593,38 @@
             <Chinesesimp>生山羊肉</Chinesesimp>
             <Turkish>Çiğ Keçi Eti</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_RawHuman_Description">
+            <English>Raw human flesh. Cold, heavy, and unmistakably human...</English>
+            <Czech>Syrové lidské maso. Studené, těžké a nezaměnitelně lidské...</Czech>
+            <French>Chair humaine crue. Froide, lourde et indéniablement humaine...</French>
+            <Spanish>Carne humana cruda. Fría, pesada e inconfundiblemente humana...</Spanish>
+            <Italian>Carne umana cruda. Fredda, pesante e inconfondibilmente umana...</Italian>
+            <Polish>Surowe ludzkie mięso. Zimne, ciężkie i niezaprzeczalnie ludzkie...</Polish>
+            <Portuguese>Carne humana crua. Fria, pesada e inconfundivelmente humana...</Portuguese>
+            <Russian>Сырое человеческое мясо. Холодное, тяжёлое и безошибочно человеческое...</Russian>
+            <German>Rohes Menschenfleisch. Kalt, schwer und unverkennbar menschlich...</German>
+            <Korean>익히지 않은 인육. 차갑고 무거우며, 명백히 인간의 것이다...</Korean>
+            <Japanese>生の人間の肉。冷たく、重く、紛れもなく人間のものだ…</Japanese>
+            <Chinese>生人肉。冰冷、沉重，而且無疑屬於人類…</Chinese>
+            <Chinesesimp>生人肉。冰冷、沉重，而且无疑属于人类…</Chinesesimp>
+            <Turkish>Çiğ insan eti. Soğuk, ağır ve şüphesiz insana ait...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_RawHuman_DisplayName">
+            <English>Raw Human Meat</English>
+            <Czech>Syrové lidské maso</Czech>
+            <French>Chair humaine crue</French>
+            <Spanish>Carne humana cruda</Spanish>
+            <Italian>Carne umana cruda</Italian>
+            <Polish>Surowe ludzkie mięso</Polish>
+            <Portuguese>Carne humana crua</Portuguese>
+            <Russian>Сырое человеческое мясо</Russian>
+            <German>Rohes Menschenfleisch</German>
+            <Korean>생 인육</Korean>
+            <Japanese>生の人間の肉</Japanese>
+            <Chinese>生人肉</Chinese>
+            <Chinesesimp>生人肉</Chinesesimp>
+            <Turkish>Çiğ İnsan Eti</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_RawMutton_Description">
             <English>Raw mutton, needs to be cooked</English>
             <Czech>Syrové skopové maso, je třeba uvařit</Czech>
@@ -3432,6 +3656,38 @@
             <Chinese>生羊肉</Chinese>
             <Chinesesimp>生羊肉</Chinesesimp>
             <Turkish>Çiğ Koyun Eti</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_RawPork_Description">
+            <English>Raw pork, needs to be cooked</English>
+            <Czech>Syrové vepřové maso, je třeba uvařit</Czech>
+            <French>Porc cru, doit être cuit</French>
+            <Spanish>Carne de cerdo cruda, debe cocinarse</Spanish>
+            <Italian>Maiale crudo, deve essere cotto</Italian>
+            <Polish>Surowa wieprzowina, musi zostać ugotowana</Polish>
+            <Portuguese>Carne de porco crua, precisa ser cozida</Portuguese>
+            <Russian>Сырая свинина, её нужно приготовить</Russian>
+            <German>Rohes Schweinefleisch, muss gekocht werden</German>
+            <Korean>익히지 않은 돼지고기, 조리해야 합니다</Korean>
+            <Japanese>生の豚肉、調理が必要です</Japanese>
+            <Chinese>生豬肉，需要煮熟</Chinese>
+            <Chinesesimp>生猪肉，需要煮熟</Chinesesimp>
+            <Turkish>Çiğ domuz eti, pişirilmesi gerekiyor</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_RawPork_DisplayName">
+            <English>Raw Pork</English>
+            <Czech>Syrové vepřové</Czech>
+            <French>Porc cru</French>
+            <Spanish>Carne de cerdo cruda</Spanish>
+            <Italian>Maiale crudo</Italian>
+            <Polish>Surowa wieprzowina</Polish>
+            <Portuguese>Carne de porco crua</Portuguese>
+            <Russian>Сырая свинина</Russian>
+            <German>Rohes Schweinefleisch</German>
+            <Korean>생돼지고기</Korean>
+            <Japanese>生の豚肉</Japanese>
+            <Chinese>生豬肉</Chinese>
+            <Chinesesimp>生猪肉</Chinesesimp>
+            <Turkish>Çiğ Domuz Eti</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_RawRabbit_Description">
             <English>Raw rabbit, needs to be cooked</English>
