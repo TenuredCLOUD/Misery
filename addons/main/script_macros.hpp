@@ -441,10 +441,10 @@ QEGVAR(animations,candybar)
 [QUOTE(rvg_Chicken_Meat_Cooked), QCLASS(cookedChicken)], \
 [QUOTE(rvg_Sheep_Meat), QCLASS(rawMutton)], \
 [QUOTE(rvg_Sheep_Meat_Cooked), QCLASS(cookedMutton)], \
-[QUOTE(rvg_Boar_Meat), QCLASS(rawBeef)], \
-[QUOTE(rvg_Boar_Meat_Cooked), QCLASS(cookedBeef)], \
-[QUOTE(rvg_Buffalo_Meat), QCLASS(rawBeef)], \
-[QUOTE(rvg_Buffalo_Meat_Cooked), QCLASS(cookedBeef)], \
+[QUOTE(rvg_Boar_Meat), QCLASS(rawPork)], \
+[QUOTE(rvg_Boar_Meat_Cooked), QCLASS(cookedPork)], \
+[QUOTE(rvg_Buffalo_Meat), QCLASS(rawBushmeat)], \
+[QUOTE(rvg_Buffalo_Meat_Cooked), QCLASS(cookedBushmeat)], \
 [QUOTE(rvg_spirit), QCLASS(soda_2)], \
 [QUOTE(rvg_franta), QCLASS(soda_1)], \
 [QUOTE(rvg_plasticBottle), QCLASS(waterBottle_Dirty)], \
