@@ -1,0 +1,17 @@
+Copyright (C) 2026 John "TenuredCLOUD" Shepherd
+
+Asset Name: "Vodka Bottle"
+Author: Generated asset (procedural / computer-generated, AI-assisted)
+Source URL: N/A
+License: GNU General Public License v2 (or later) - the same terms as
+          Misery itself. A copy of the license is in /LICENSE.txt at the
+          root of this repository.
+
+Note:
+This asset is entirely generated. The 3D model (vodka.p3d), the textures
+(M_vodka_albedo, vodka_glass_ca, vodka_glass_nohq, vodka_glass_smdi and vodka_cork_ca), and the
+materials (label.rvmat, cork.rvmat and glass.rvmat) were produced procedurally for Misery
+directed and curated by TenuredCLOUD.
+
+This asset falls under the "AI-Assisted Content & Asset Notices" policy of the project's root
+LICENSE.txt and is distributed under the project's primary license terms (GPLv2).
