@@ -7,7 +7,7 @@ if !(hasInterface) exitWith {};
     private _geigerMenu = [
         QGVAR(geiger_menu),
         localize ECSTRING(assets,GeigerCounter_DisplayName),
-        QPATHTOEF(assets,data\icons\personalgeiger.paa),
+        QPATHTOF(ui\geiger_ca.paa),
         {},
         {
             [[QCLASS(geiger)]] call EFUNC(common,hasItem) || [[QCLASS(geiger_NoBattery)]] call EFUNC(common,hasItem)

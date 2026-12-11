@@ -13,7 +13,7 @@ if !(hasInterface) exitWith {};
     private _shpMenu = [
         QGVAR(shp_menu),
         localize ECSTRING(assets,SHP_DisplayName),
-        QPATHTOEF(assets,data\icons\toolkit.paa),
+        QPATHTOEF(assets,data\icons\a3\plasticCaseCBRN_ca.paa),
         {},
         {
             [[QCLASS(shpKit)]] call EFUNC(common,hasItem)

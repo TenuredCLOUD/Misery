@@ -42,7 +42,8 @@ private _displayHandle = [{
 
     if (!isNull _display) then {
         private _textControl = _display displayCtrl 1000;
-        private _radReading = format ["%1", [_radiation * 10000, 1, 2, true] call CBA_fnc_formatNumber];
+        private _clampedRad = ((_radiation max 0) min 0.999999) * 10000; // clamp at 0.999999 so geiger doesn't get cut off on UI
+        private _radReading = [_clampedRad, 1, 2, true] call CBA_fnc_formatNumber;
         _textControl ctrlSetText _radReading;
     };
 
