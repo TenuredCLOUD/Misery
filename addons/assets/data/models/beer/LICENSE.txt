@@ -1,11 +1,19 @@
-Asset Name: "Dusty Beer Bottle"
-Author: Coozy
-Source URL: https://skfb.ly/oyRHX
-License: Creative Commons Attribution 4.0 International (CC BY 4.0)
-License URL: http://creativecommons.org/licenses/by/4.0/
+Copyright (C) 2026 John "TenuredCLOUD" Shepherd
 
-Modifications Made:
-- Converted to .p3d format for Arma 3
-- Re-mapped textures to .paa format
-- Modified bottle logo
+Asset Name: "Beer Bottle"
+Author: Generated asset (procedural / computer-generated, AI-assisted)
+Source URL: N/A
+License: GNU General Public License v2 (or later) - the same terms as
+          Misery itself. A copy of the license is in /LICENSE.txt at the
+          root of this repository.
 
+Note:
+This asset is generated. The 3D model (beer.p3d), the textures
+(beer1, beer_glass_ca, beer_glass_nohq, beer_glass_smdi and beer_cork_ca), and the materials
+(label.rvmat, cork.rvmat and glass.rvmat) were produced procedurally for Misery directed and
+curated by TenuredCLOUD.
+
+The wolf logo is from the older model, contributed by - Marko "ReasonUNKNOWN" Ristić [razlognepoznat] (https://github.com/RZNUNKNWN)
+
+This asset falls under the "AI-Assisted Content & Asset Notices" policy of the project's root
+LICENSE.txt and is distributed under the project's primary license terms (GPLv2).

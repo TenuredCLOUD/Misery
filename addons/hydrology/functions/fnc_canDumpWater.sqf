@@ -21,6 +21,12 @@ private _dumpContainers = [
     QCLASS(waterBottle_Purified),
     QCLASS(waterBottle_Clean),
     QCLASS(waterBottle_Dirty),
+    QCLASS(wolfBeer_Purified),
+    QCLASS(wolfBeer_Clean),
+    QCLASS(wolfBeer_Dirty),
+    QCLASS(vodka_Purified),
+    QCLASS(vodka_Clean),
+    QCLASS(vodka_Dirty),
     QCLASS(waterJerryCan_Purified),
     QCLASS(waterJerryCan_Clean),
     QCLASS(waterJerryCan_Dirty)

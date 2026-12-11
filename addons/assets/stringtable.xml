@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="MISERY">
     <Package name="Assets">
+        <Key ID="STR_MISERY_Assets_AerodynamicControlKit_Description">
+            <English>Aerodynamic controls kit with rigging tools, cables, actuators, fasteners and surface repair stock for control surfaces and linkages.</English>
+            <Czech>Sada pro opravu aerodynamických ovládacích prvků s nástroji pro lanoví, lanky, aktuátory, spojovacím materiálem a materiálem pro opravy povrchů ovládacích ploch a táhel.</Czech>
+            <French>Kit de commandes aérodynamiques avec outils de câblage, câbles, actionneurs, fixations et matériaux de réparation des surfaces pour les gouvernes et les tringleries.</French>
+            <Spanish>Kit de controles aerodinámicos con herramientas de cableado, cables, actuadores, fijaciones y material de reparación de superficies para superficies de control y enlaces.</Spanish>
+            <Italian>Kit dei comandi aerodinamici con utensili per cavi, cavi, attuatori, dispositivi di fissaggio e materiale di riparazione delle superfici per organi di governo e collegamenti.</Italian>
+            <Polish>Zestaw sterowania aerodynamicznego z narzędziami do linkowania, linkami, siłownikami, elementami złącznymi i materiałem naprawczym powierzchni sterujących i cięgieł.</Polish>
+            <Portuguese>Kit de controles aerodinâmicos com ferramentas de cabos, cabos, atuadores, fixadores e material de reparo de superfícies para superfícies de controle e ligações.</Portuguese>
+            <Russian>Набор аэродинамического управления с инструментом для тросов, тросами, приводами, крепежом и ремонтным материалом поверхностей для рулевых поверхностей и тяг.</Russian>
+            <German>Aerodynamik-Steuerungs-Kit mit Seilwerkzeug, Seilen, Aktuatoren, Befestigungen und Oberflächen-Reparaturmaterial für Steuerflächen und Gestänge.</German>
+            <Korean>케이블 도구, 케이블, 액추에이터, 고정 장치와 표면 수리 재료로 조종면과 링크를 수리하는 공력 제어 키트입니다.</Korean>
+            <Japanese>ケーブル工具、ケーブル、アクチュエーター、締結具、表面修理材を備え、操縦面やリンク機構の修理を行う空力制御キット。</Japanese>
+            <Chinese>氣動控制套件，含索具工具、鋼索、作動器、緊固件和表面修理材料，用於操縱面和連桿的維修。</Chinese>
+            <Chinesesimp>气动控制套件，含索具工具、钢索、作动器、紧固件和表面修理材料，用于操纵面和连杆的维修。</Chinesesimp>
+            <Turkish>Halat aletleri, halatlar, aktüatörler, bağlantı elemanları ve yüzey onarım malzemesiyle kumanda yüzeylerini ve bağlantılarını onarmak için aerodinamik kumanda kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_AerodynamicControlKit_DisplayName">
             <English>Aerodynamic controls kit</English>
             <Czech>Sada aerodynamického ovládání</Czech>
@@ -941,70 +957,6 @@
             <Chinesesimp>链锯</Chinesesimp>
             <Turkish>Motorlu testere</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Assets_CigarettePack_Description">
-            <English>Pack of cigarettes, helps take the edge off any situation...</English>
-            <Czech>Krabička cigaret, pomáhá uklidnit v jakékoli situaci...</Czech>
-            <French>Paquet de cigarettes, aide à détendre l'atmosphère dans n'importe quelle situation...</French>
-            <Spanish>Paquete de cigarrillos, ayuda a calmar los nervios en cualquier situación...</Spanish>
-            <Italian>Pacchetto di sigarette, aiuta a smorzare la tensione in qualsiasi situazione...</Italian>
-            <Polish>Paczka papierosów, pomaga złagodzić napięcie w każdej sytuacji...</Polish>
-            <Portuguese>Maço de cigarros, ajuda a aliviar a tensão em qualquer situação...</Portuguese>
-            <Russian>Пачка сигарет, помогает снять напряжение в любой ситуации...</Russian>
-            <German>Packung Zigaretten, hilft in jeder Lage, die Nerven zu beruhigen...</German>
-            <Korean>담배 한 갑, 어떤 상황에서든 긴장을 푸는 데 도움이 됩니다...</Korean>
-            <Japanese>たばこの箱。どんな状況でも緊張を和らげるのに役立つ...</Japanese>
-            <Chinese>一包香菸，有助於緩和任何緊張局勢...</Chinese>
-            <Chinesesimp>一包香烟，有助于缓解任何紧张局势...</Chinesesimp>
-            <Turkish>Bir paket sigara, her durumda stresi azaltmaya yardımcı olur...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_CigarettePack_DisplayName">
-            <English>Pack of cigarettes</English>
-            <Czech>Krabička cigaret</Czech>
-            <French>Paquet de cigarettes</French>
-            <Spanish>Paquete de cigarrillos</Spanish>
-            <Italian>Pacchetto di sigarette</Italian>
-            <Polish>Paczka papierosów</Polish>
-            <Portuguese>Maço de cigarros</Portuguese>
-            <Russian>Пачка сигарет</Russian>
-            <German>Packung Zigaretten</German>
-            <Korean>담배 한 갑</Korean>
-            <Japanese>たばこの箱</Japanese>
-            <Chinese>一包香菸</Chinese>
-            <Chinesesimp>一包香烟</Chinesesimp>
-            <Turkish>Bir paket sigara</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_CigarilloPack_Description">
-            <English>Pack of cigarillos, smooth rolled tobacco, much stronger than your average cigarette...</English>
-            <Czech>Krabička doutníčků, jemně balený tabák, mnohem silnější než běžná cigareta...</Czech>
-            <French>Paquet de cigarillos, tabac roulé doux, bien plus fort qu'une cigarette ordinaire...</French>
-            <Spanish>Caja de puritos, tabaco enrollado suave, mucho más fuerte que un cigarrillo común...</Spanish>
-            <Italian>Pacchetto di sigaretti, tabacco arrotolato morbido, molto più forte di una normale sigaretta...</Italian>
-            <Polish>Paczka cygaretek, gładko zwijany tytoń, znacznie mocniejszy niż zwykły papieros...</Polish>
-            <Portuguese>Maço de cigarrilhas, tabaco enrolado suave, muito mais forte do que um cigarro comum...</Portuguese>
-            <Russian>Пачка сигарилл, мягкий скрученный табак, намного крепче обычной сигареты...</Russian>
-            <German>Packung Zigarillos, fein gerollter Tabak, deutlich stärker als eine gewöhnliche Zigarette...</German>
-            <Korean>시가릴로 한 갑, 부드럽게 말린 담배로 일반 담배보다 훨씬 독합니다...</Korean>
-            <Japanese>シガリロの箱。滑らかに巻かれたタバコで、普通のタバコよりはるかに強い...</Japanese>
-            <Chinese>一盒小雪茄，捲製順滑的菸草，比一般香菸濃烈得多...</Chinese>
-            <Chinesesimp>一盒小雪茄，卷制顺滑的烟草，比一般香烟浓烈得多...</Chinesesimp>
-            <Turkish>Bir paket sigarillo, yumuşak sarımlı tütün, sıradan bir sigaradan çok daha sert...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_CigarilloPack_DisplayName">
-            <English>Pack of cigarillos</English>
-            <Czech>Krabička doutníčků</Czech>
-            <French>Paquet de cigarillos</French>
-            <Spanish>Caja de puritos</Spanish>
-            <Italian>Pacchetto di sigaretti</Italian>
-            <Polish>Paczka cygaretek</Polish>
-            <Portuguese>Maço de cigarrilhas</Portuguese>
-            <Russian>Пачка сигарилл</Russian>
-            <German>Packung Zigarillos</German>
-            <Korean>시가릴로 한 갑</Korean>
-            <Japanese>シガリロの箱</Japanese>
-            <Chinese>一盒小雪茄</Chinese>
-            <Chinesesimp>一盒小雪茄</Chinesesimp>
-            <Turkish>Bir paket sigarillo</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Assets_ClozapineBox_Description">
             <English>Contains Clozapine pills</English>
             <Czech>Obsahuje tablety Clozapine</Czech>
@@ -1533,6 +1485,22 @@
             <Chinesesimp>冷却液（5加仑 / 20升）</Chinesesimp>
             <Turkish>Motor soğutma sıvısı (5 Galon / 20L)</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_CounterMeasureKit_Description">
+            <English>Countermeasure kit with dispenser tools, flare and chaff cartridges, wiring and fasteners for servicing countermeasure systems.</English>
+            <Czech>Sada pro protiopatření s nástroji pro zásobníky, náboji světlic a klamných cílů, elektroinstalací a spojovacím materiálem pro servis systémů protiopatření.</Czech>
+            <French>Kit de contre-mesures avec outils pour lance-leurres, cartouches de leurres et de paillettes, câblage et fixations pour l'entretien des systèmes de contre-mesures.</French>
+            <Spanish>Kit de contramedidas con herramientas para dispensadores, cartuchos de bengalas y chaff, cableado y fijaciones para dar servicio a sistemas de contramedidas.</Spanish>
+            <Italian>Kit di contromisure con utensili per lanciatori, cartucce di bengala e chaff, cablaggi e dispositivi di fissaggio per la manutenzione dei sistemi di contromisure.</Italian>
+            <Polish>Zestaw środków zaradczych z narzędziami do wyrzutników, nabojami rac i flar, okablowaniem i elementami mocującymi do obsługi systemów zaradczych.</Polish>
+            <Portuguese>Kit de contramedidas com ferramentas para lançadores, cartuchos de sinalizadores e chaff, fiação e fixadores para manutenção de sistemas de contramedidas.</Portuguese>
+            <Russian>Набор средств противодействия с инструментом для пусковых установок, патронами ловушек и диполей, проводкой и крепежом для обслуживания систем противодействия.</Russian>
+            <German>Gegenmaßnahmen-Kit mit Werferwerkzeug, Täuschkörper- und Düppelpatronen, Verkabelung und Befestigungen für die Wartung von Gegenmaßnahmensystemen.</German>
+            <Korean>디스펜서 도구, 플레어와 채프 카트리지, 배선과 고정 장치로 대응 시스템을 정비하는 대응책 키트입니다.</Korean>
+            <Japanese>ディスペンサー工具、フレア・チャフカートリッジ、配線、締結具を備え、対抗システムの整備を行うカウンターメジャーキット。</Japanese>
+            <Chinese>對抗措施套件，含發射器工具、干擾彈和金屬箔條藥筒、線束和緊固件，用於保養對抗系統。</Chinese>
+            <Chinesesimp>对抗措施套件，含发射器工具、干扰弹和金属箔条药筒、线束和紧固件，用于保养对抗系统。</Chinesesimp>
+            <Turkish>Atıcı aletleri, fişek ve chaff kartuşları, kablolama ve bağlantı elemanlarıyla karşı tedbir sistemlerinin bakımı için karşı tedbir kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_CounterMeasureKit_DisplayName">
             <English>Counter measure kit</English>
             <Czech>Sada protiopatření</Czech>
@@ -1677,6 +1645,22 @@
             <Chinesesimp>胶带</Chinesesimp>
             <Turkish>Koli Bandı</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_ElectronicRepairKit_Description">
+            <English>Electronics kit with precision tools, soldering wire, spare circuitry, connectors and diagnostic gear for repairing electrical systems and devices.</English>
+            <Czech>Sada pro opravu elektroniky s přesným nářadím, pájecím cínem, náhradními obvody, konektory a diagnostickým vybavením pro opravy elektrických systémů a zařízení.</Czech>
+            <French>Kit de réparation électronique avec outils de précision, fil de soudure, circuits de rechange, connecteurs et équipement de diagnostic pour réparer les systèmes électriques et les appareils.</French>
+            <Spanish>Kit de reparación electrónica con herramientas de precisión, hilo de soldar, circuitos de repuesto, conectores y equipo de diagnóstico para reparar sistemas eléctricos y dispositivos.</Spanish>
+            <Italian>Kit di riparazione elettronica con utensili di precisione, filo saldante, circuiti di ricambio, connettori e apparecchiature diagnostiche per riparare sistemi elettrici e dispositivi.</Italian>
+            <Polish>Zestaw do naprawy elektroniki z precyzyjnymi narzędziami, drutem lutowniczym, zapasowymi obwodami, złączami i sprzętem diagnostycznym do naprawy układów elektrycznych i urządzeń.</Polish>
+            <Portuguese>Kit de reparo eletrônico com ferramentas de precisão, fio de solda, circuitos de reposição, conectores e equipamento de diagnóstico para reparar sistemas elétricos e dispositivos.</Portuguese>
+            <Russian>Набор для ремонта электроники с прецизионным инструментом, припоем, запасными схемами, разъемами и диагностическим оборудованием для ремонта электрических систем и устройств.</Russian>
+            <German>Elektronik-Reparatur-Kit mit Präzisionswerkzeug, Lötdraht, Ersatzschaltkreisen, Steckern und Diagnoseausrüstung zur Reparatur elektrischer Systeme und Geräte.</German>
+            <Korean>정밀 도구, 납땜 와이어, 예비 회로, 커넥터와 진단 장비로 전기 시스템과 장치를 수리하는 전자 수리 키트입니다.</Korean>
+            <Japanese>精密工具、はんだ線、予備回路、コネクタ、診断機材を備え、電気系統や電子機器の修理を行う電子修理キット。</Japanese>
+            <Chinese>電子維修套件，含精密工具、焊錫絲、備用電路、接頭和診斷設備，用於維修電氣系統和電子裝置。</Chinese>
+            <Chinesesimp>电子维修套件，含精密工具、焊锡丝、备用电路、接头和诊断设备，用于维修电气系统和电子装置。</Chinesesimp>
+            <Turkish>Hassas aletler, lehim teli, yedek devreler, konektörler ve tanı ekipmanıyla elektrik sistemlerini ve cihazları onarmak için elektronik onarım kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_ElectronicRepairKit_DisplayName">
             <English>Electronics repair kit</English>
             <Czech>Sada na opravu elektroniky</Czech>
@@ -1820,6 +1804,22 @@
             <Chinese>發動機油 (5加侖 / 20升)</Chinese>
             <Chinesesimp>发动机油 (5加仑 / 20升)</Chinesesimp>
             <Turkish>Motor yağı (5Gal / 20L)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_EnginePartsKit_Description">
+            <English>Engine bay kit with socket sets, gaskets, hoses, filters, belts and common spare components for servicing and repairing engines.</English>
+            <Czech>Sada pro motorové části s nástrčnými klíči, těsněními, hadicemi, filtry, řemeny a běžnými náhradními díly pro servis a opravy motorů.</Czech>
+            <French>Kit de pièces moteur avec douilles, joints, durites, filtres, courroies et composants de rechange courants pour l'entretien et la réparation des moteurs.</French>
+            <Spanish>Kit de piezas de motor con llaves de vaso, juntas, mangueras, filtros, correas y componentes de repuesto comunes para el mantenimiento y la reparación de motores.</Spanish>
+            <Italian>Kit di parti del motore con chiavi a bussola, guarnizioni, tubi flessibili, filtri, cinghie e componenti di ricambio comuni per la manutenzione e la riparazione dei motori.</Italian>
+            <Polish>Zestaw części silnika z nasadkami, uszczelkami, wężami, filtrami, paskami i typowymi częściami zamiennymi do obsługi i naprawy silników.</Polish>
+            <Portuguese>Kit de peças do motor com soquetes, juntas, mangueiras, filtros, correias e componentes de reposição comuns para manutenção e reparo de motores.</Portuguese>
+            <Russian>Набор деталей двигателя с торцевыми ключами, прокладками, шлангами, фильтрами, ремнями и обычными запчастями для обслуживания и ремонта двигателей.</Russian>
+            <German>Motoren-Kit mit Steckschlüsseln, Dichtungen, Schläuchen, Filtern, Riemen und gängigen Ersatzteilen für Wartung und Reparatur von Motoren.</German>
+            <Korean>소켓 세트, 개스킷, 호스, 필터, 벨트와 일반적인 예비 부품으로 엔진을 정비하고 수리하는 엔진 부품 키트입니다.</Korean>
+            <Japanese>ソケットセット、ガスケット、ホース、フィルター、ベルト、一般的な予備部品を備え、エンジンの整備・修理を行うエンジン部品キット。</Japanese>
+            <Chinese>引擎零件套件，含套筒、墊片、軟管、濾芯、皮帶和常見備件，用於保養和維修引擎。</Chinese>
+            <Chinesesimp>引擎零件套件，含套筒、垫片、软管、滤芯、皮带和常见备件，用于保养和维修引擎。</Chinesesimp>
+            <Turkish>Soket takımları, contalar, hortumlar, filtreler, kayışlar ve yaygın yedek parçalar ile motorların bakımı ve onarımı için motor parça kiti.</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_EnginePartsKit_DisplayName">
             <English>Engine parts kit</English>
@@ -2137,6 +2137,22 @@
             <Chinesesimp>装有燃料的燃料罐</Chinesesimp>
             <Turkish>Yakıt içeren yakıt bidonu</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_FuelSystemKit_Description">
+            <English>Fuel system kit with line tools, clamps, filters, pumps, sealant and spare fittings for repairing leaks and servicing fuel systems.</English>
+            <Czech>Sada palivového systému s nářadím na vedení, svorkami, filtry, čerpadly, těsnicí hmotou a náhradními armaturami pro opravy netěsností a servis palivových systémů.</Czech>
+            <French>Kit de système d'alimentation avec outils pour conduites, colliers, filtres, pompes, produit d'étanchéité et raccords de rechange pour réparer les fuites et entretenir les systèmes d'alimentation.</French>
+            <Spanish>Kit del sistema de combustible con herramientas para líneas, abrazaderas, filtros, bombas, sellador y accesorios de repuesto para reparar fugas y dar servicio a los sistemas de combustible.</Spanish>
+            <Italian>Kit del sistema di alimentazione con utensili per linee, fascette, filtri, pompe, sigillante e raccordi di ricambio per riparare perdite e sottoporre a manutenzione gli impianti di alimentazione.</Italian>
+            <Polish>Zestaw układu paliwowego z narzędziami do przewodów, opaskami, filtrami, pompami, uszczelniaczem i złączkami zapasowymi do naprawy wycieków i obsługi układów paliwowych.</Polish>
+            <Portuguese>Kit do sistema de combustível com ferramentas para linhas, abraçadeiras, filtros, bombas, vedante e conexões de reposição para reparar vazamentos e manter sistemas de combustível.</Portuguese>
+            <Russian>Набор топливной системы с инструментом для магистралей, хомутами, фильтрами, насосами, герметиком и запасной арматурой для устранения течей и обслуживания топливных систем.</Russian>
+            <German>Kraftstoffsystem-Kit mit Leitungswerkzeug, Schellen, Filtern, Pumpen, Dichtmittel und Ersatzarmaturen zur Behebung von Undichtigkeiten und Wartung von Kraftstoffsystemen.</German>
+            <Korean>라인 도구, 클램프, 필터, 펌프, 실란트, 예비 피팅으로 연료 누출을 수리하고 연료 시스템을 정비하는 연료 시스템 키트입니다.</Korean>
+            <Japanese>配管工具、クランプ、フィルター、ポンプ、シーラント、予備継手を備え、燃料漏れの修理や燃料系統の整備を行う燃料系統キット。</Japanese>
+            <Chinese>燃油系統套件，含管路工具、卡箍、濾芯、泵、密封膠和備用接頭，用於修復洩漏和保養燃油系統。</Chinese>
+            <Chinesesimp>燃油系统套件，含管路工具、卡箍、滤芯、泵、密封胶和备用接头，用于修复泄漏和保养燃油系统。</Chinesesimp>
+            <Turkish>Hat aletleri, kelepçeler, filtreler, pompalar, sızdırmazlık maddesi ve yedek bağlantılar ile yakıt sızıntılarını onarmak ve yakıt sistemlerine bakım yapmak için yakıt sistemi kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_FuelSystemKit_DisplayName">
             <English>Fuel system kit</English>
             <Czech>Sada palivového systému</Czech>
@@ -2248,6 +2264,22 @@
             <Chinese>報廢的蓋革計數器</Chinese>
             <Chinesesimp>报废的盖革计数器</Chinesesimp>
             <Turkish>Ölü Geiger</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_GlassRepairKit_Description">
+            <English>Glass repair kit with cutting and fitting tools, sealant, glazing film and spare panes for repairing windows and armored glass.</English>
+            <Czech>Sada pro opravu skla s nástroji pro řezání a osazování, těsnicí hmotou, zasklívací fólií a náhradními skly pro opravy oken a pancéřovaného skla.</Czech>
+            <French>Kit de réparation de vitres avec outils de découpe et de pose, produit d'étanchéité, film de vitrage et vitres de rechange pour réparer les fenêtres et les vitres blindées.</French>
+            <Spanish>Kit de reparación de cristales con herramientas de corte e instalación, sellador, lámina para vidrios y cristales de repuesto para reparar ventanas y cristales blindados.</Spanish>
+            <Italian>Kit di riparazione dei vetri con utensili da taglio e montaggio, sigillante, pellicola per vetri e lastre di ricambio per riparare finestre e vetri blindati.</Italian>
+            <Polish>Zestaw do naprawy szyb z narzędziami do cięcia i montażu, uszczelniaczem, folią szybową i zapasowymi szybami do naprawy okien i szyb pancernych.</Polish>
+            <Portuguese>Kit de reparo de vidros com ferramentas de corte e instalação, vedante, película para vidros e vidros de reposição para reparar janelas e vidros blindados.</Portuguese>
+            <Russian>Набор для ремонта стекол с инструментом для резки и установки, герметиком, пленкой и запасными стеклами для ремонта окон и бронированных стекол.</Russian>
+            <German>Glasreparatur-Kit mit Schneid- und Einbauwerkzeug, Dichtmittel, Verglasungsfolie und Ersatzscheiben zur Reparatur von Fenstern und Panzerglas.</German>
+            <Korean>절단 및 장착 도구, 실란트, 유리 필름과 예비 유리로 창문과 장갑 유리를 수리하는 유리 수리 키트입니다.</Korean>
+            <Japanese>切断・取付工具、シーラント、ガラスフィルム、予備ガラスを備え、窓や装甲ガラスの修理を行うガラス修理キット。</Japanese>
+            <Chinese>玻璃維修套件，含切割和安裝工具、密封膠、玻璃膜和備用玻璃，用於維修車窗和裝甲玻璃。</Chinese>
+            <Chinesesimp>玻璃维修套件，含切割和安装工具、密封胶、玻璃膜和备用玻璃，用于维修车窗和装甲玻璃。</Chinesesimp>
+            <Turkish>Kesme ve montaj aletleri, sızdırmazlık maddesi, cam filmi ve yedek camlar ile pencereleri ve zırhlı camları onarmak için cam onarım kiti.</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_GlassRepairKit_DisplayName">
             <English>Glass repair kit</English>
@@ -2456,6 +2488,22 @@
             <Chinese>暖寶寶</Chinese>
             <Chinesesimp>暖宝宝</Chinesesimp>
             <Turkish>Isı paketi</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_HydraulicRepairKit_Description">
+            <English>Hydraulic repair kit with line tools, seals, fittings, spare hoses and hydraulic fluid for repairing leaks and actuators.</English>
+            <Czech>Sada pro opravu hydrauliky s nástroji na vedení, těsněními, armaturami, náhradními hadicemi a hydraulickou kapalinou pro opravy netěsností a aktuátorů.</Czech>
+            <French>Kit de réparation hydraulique avec outils pour conduites, joints, raccords, flexibles de rechange et fluide hydraulique pour réparer les fuites et les vérins.</French>
+            <Spanish>Kit de reparación hidráulica con herramientas para líneas, juntas, accesorios, mangueras de repuesto y fluido hidráulico para reparar fugas y actuadores.</Spanish>
+            <Italian>Kit di riparazione idraulica con utensili per linee, guarnizioni, raccordi, tubi flessibili di ricambio e fluido idraulico per riparare perdite e attuatori.</Italian>
+            <Polish>Zestaw do naprawy hydrauliki z narzędziami do przewodów, uszczelkami, złączkami, zapasowymi wężami i płynem hydraulicznym do naprawy wycieków i siłowników.</Polish>
+            <Portuguese>Kit de reparo hidráulico com ferramentas para linhas, vedações, conexões, mangueiras de reposição e fluido hidráulico para reparar vazamentos e atuadores.</Portuguese>
+            <Russian>Набор для ремонта гидравлики с инструментом для магистралей, уплотнениями, арматурой, запасными шлангами и гидравлической жидкостью для устранения течей и ремонта приводов.</Russian>
+            <German>Hydraulik-Reparatur-Kit mit Leitungswerkzeug, Dichtungen, Armaturen, Ersatzschläuchen und Hydraulikflüssigkeit zur Behebung von Undichtigkeiten und Reparatur von Aktuatoren.</German>
+            <Korean>라인 도구, 씰, 피팅, 예비 호스와 유압유로 누출과 액추에이터를 수리하는 유압 수리 키트입니다.</Korean>
+            <Japanese>配管工具、シール、継手、予備ホース、作動油を備え、漏れやアクチュエーターの修理を行う油圧修理キット。</Japanese>
+            <Chinese>液壓維修套件，含管路工具、密封件、接頭、備用軟管和液壓油，用於修復洩漏和執行器。</Chinese>
+            <Chinesesimp>液压维修套件，含管路工具、密封件、接头、备用软管和液压油，用于修复泄漏和执行器。</Chinesesimp>
+            <Turkish>Hat aletleri, contalar, bağlantılar, yedek hortumlar ve hidrolik sıvı ile sızıntıları ve aktüatörleri onarmak için hidrolik onarım kiti.</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_HydraulicRepairKit_DisplayName">
             <English>Hydraulic repair kit</English>
@@ -2729,6 +2777,22 @@
             <Chinesesimp>航空燃油 (5加仑 / 20升)</Chinesesimp>
             <Turkish>Jet Yakıtı (5 Galon / 20L)</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_LandingGearKit_Description">
+            <English>Landing gear kit with strut tools, seals, actuators, pins and hydraulic fittings for servicing wheels, struts and gear mechanisms.</English>
+            <Czech>Sada pro podvozky s nástroji na vzpěry, těsněními, aktuátory, čepy a hydraulickými armaturami pro servis kol, vzpěr a mechanismů podvozku.</Czech>
+            <French>Kit de train d'atterrissage avec outils pour jambes, joints, actionneurs, axes et raccords hydrauliques pour l'entretien des roues, jambes et mécanismes de train.</French>
+            <Spanish>Kit de tren de aterrizaje con herramientas para puntales, juntas, actuadores, pasadores y accesorios hidráulicos para dar servicio a ruedas, puntales y mecanismos del tren.</Spanish>
+            <Italian>Kit del carrello di atterraggio con utensili per puntoni, guarnizioni, attuatori, perni e raccordi idraulici per la manutenzione di ruote, puntoni e meccanismi del carrello.</Italian>
+            <Polish>Zestaw podwozia z narzędziami do goleni, uszczelkami, siłownikami, sworzniami i złączkami hydraulicznymi do obsługi kół, goleni i mechanizmów podwozia.</Polish>
+            <Portuguese>Kit de trem de pouso com ferramentas para pernas, vedações, atuadores, pinos e conexões hidráulicas para manutenção de rodas, pernas e mecanismos do trem.</Portuguese>
+            <Russian>Набор для ремонта шасси с инструментом для стоек, уплотнениями, приводами, пальцами и гидравлической арматурой для обслуживания колес, стоек и механизмов шасси.</Russian>
+            <German>Fahrwerks-Kit mit Federbein-Werkzeug, Dichtungen, Aktuatoren, Bolzen und Hydraulikarmaturen für Wartung von Rädern, Federbeinen und Fahrwerksmechanismen.</German>
+            <Korean>스트럿 도구, 씰, 액추에이터, 핀과 유압 피팅으로 바퀴, 스트럿과 랜딩 기어 기구를 정비하는 랜딩 기어 키트입니다.</Korean>
+            <Japanese>ストラット工具、シール、アクチュエーター、ピン、油圧継手を備え、車輪・ストラット・脚機構の整備を行うランディングギアキット。</Japanese>
+            <Chinese>起落架套件，含支柱工具、密封件、作動器、銷軸和液壓接頭，用於保養機輪、支柱和起落架機構。</Chinese>
+            <Chinesesimp>起落架套件，含支柱工具、密封件、作动器、销轴和液压接头，用于保养机轮、支柱和起落架机构。</Chinesesimp>
+            <Turkish>Dikme aletleri, contalar, aktüatörler, pimler ve hidrolik bağlantılarla tekerleklerin, dikmelerin ve iniş takımı mekanizmalarının bakımı için iniş takımı kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_LandingGearKit_DisplayName">
             <English>Landing gear kit</English>
             <Czech>Sada podvozku</Czech>
@@ -2809,38 +2873,6 @@
             <Chinesesimp>衬铅容器 (开启)</Chinesesimp>
             <Turkish>Kurşun Kaplı konteyner (açık)</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Assets_Lighter_Description">
-            <English>Pocket lighter</English>
-            <Czech>Kapesní zapalovač</Czech>
-            <French>Briquet de poche</French>
-            <Spanish>Encendedor de bolsillo</Spanish>
-            <Italian>Accendino da tasca</Italian>
-            <Polish>Zapalniczka kieszonkowa</Polish>
-            <Portuguese>Isqueiro de bolso</Portuguese>
-            <Russian>Карманная зажигалка</Russian>
-            <German>Taschenfeuerzeug</German>
-            <Korean>포켓 라이터</Korean>
-            <Japanese>ポケットライター</Japanese>
-            <Chinese>口袋打火機</Chinese>
-            <Chinesesimp>口袋打火机</Chinesesimp>
-            <Turkish>Cep çakmağı</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_Lighter_DisplayName">
-            <English>Lighter</English>
-            <Czech>Zapalovač</Czech>
-            <French>Briquet</French>
-            <Spanish>Encendedor</Spanish>
-            <Italian>Accendino</Italian>
-            <Polish>Zapalniczka</Polish>
-            <Portuguese>Isqueiro</Portuguese>
-            <Russian>Зажигалка</Russian>
-            <German>Feuerzeug</German>
-            <Korean>라이터</Korean>
-            <Japanese>ライター</Japanese>
-            <Chinese>打火機</Chinese>
-            <Chinesesimp>打火机</Chinesesimp>
-            <Turkish>Çakmak</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Assets_LockKit_Description">
             <English>electronic door locking kit, prevents unauthorized entry once installed</English>
             <Czech>Elektronická sada pro uzamčení dveří, po instalaci zabraňuje neoprávněnému vjezdu či vstupu.</Czech>
@@ -2905,37 +2937,21 @@
             <Chinesesimp>孔雀石</Chinesesimp>
             <Turkish>Malakit</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Assets_MatchBox_Description">
-            <English>box of weathered matches</English>
-            <Czech>krabička zvětralých zápalek</Czech>
-            <French>boîte d'allumettes patinées</French>
-            <Spanish>caja de cerillas desgastadas</Spanish>
-            <Italian>scatola di fiammiferi stagionati</Italian>
-            <Polish>pudełko zwietrzałych zapałek</Polish>
-            <Portuguese>caixa de fósforos desgastados</Portuguese>
-            <Russian>коробок обветренных спичек</Russian>
-            <German>Schachtel mit verwitterten Streichhölzern</German>
-            <Korean>풍화된 성냥 상자</Korean>
-            <Japanese>風化したマッチの箱</Japanese>
-            <Chinese>一盒風化的火柴</Chinese>
-            <Chinesesimp>一盒风化的火柴</Chinesesimp>
-            <Turkish>yıpranmış kibrit kutusu</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_MatchBox_DisplayName">
-            <English>Match Box</English>
-            <Czech>Match Box</Czech>
-            <French>Boîte d'allumettes</French>
-            <Spanish>Caja de cerillas</Spanish>
-            <Italian>Scatola di fiammiferi</Italian>
-            <Polish>Pudełko zapałek</Polish>
-            <Portuguese>Caixa de fósforos</Portuguese>
-            <Russian>Спичечный коробок</Russian>
-            <German>Streichholzschachtel</German>
-            <Korean>성냥갑</Korean>
-            <Japanese>マッチ箱</Japanese>
-            <Chinese>火柴盒</Chinese>
-            <Chinesesimp>火柴盒</Chinesesimp>
-            <Turkish>Kibrit Kutusu</Turkish>
+        <Key ID="STR_MISERY_Assets_MetalFabricationKit_Description">
+            <English>Fabrication kit with welding and cutting gear, clamps, plate stock, rivets and fasteners for cutting, shaping and joining metal.</English>
+            <Czech>Sada pro zpracování kovů s vybavením pro svařování a řezání, svorkami, plechem, nýty a spojovacím materiálem pro řezání, tvarování a spojování kovů.</Czech>
+            <French>Kit de fabrication métallique avec équipement de soudage et de découpe, pinces, stock de plaques, rivets et fixations pour couper, façonner et assembler le métal.</French>
+            <Spanish>Kit de fabricación de metal con equipo de soldadura y corte, abrazaderas, planchas de metal, remaches y fijaciones para cortar, dar forma y unir metal.</Spanish>
+            <Italian>Kit di fabbricazione in metallo con attrezzature per saldatura e taglio, morsetti, piastre metalliche, rivetti e dispositivi di fissaggio per tagliare, modellare e unire il metallo.</Italian>
+            <Polish>Zestaw do obróbki metali z wyposażeniem do spawania i cięcia, zaciskami, blachą, nitami i elementami złącznymi do cięcia, kształtowania i łączenia metalu.</Polish>
+            <Portuguese>Kit de fabricação de metal com equipamento de soldagem e corte, grampos, chapas de metal, rebites e fixadores para cortar, moldar e unir metal.</Portuguese>
+            <Russian>Набор для металлообработки со сварочным и режущим оборудованием, струбцинами, листовым металлом, заклепками и крепежом для резки, формовки и соединения металла.</Russian>
+            <German>Metallbau-Kit mit Schweiß- und Schneidwerkzeug, Klemmen, Blechmaterial, Nieten und Befestigungen zum Schneiden, Formen und Verbinden von Metall.</German>
+            <Korean>용접 및 절단 장비, 클램프, 판금 재료, 리벳과 고정 장치로 금속을 절단, 성형 및 접합하는 금속 가공 키트입니다.</Korean>
+            <Japanese>溶接・切断工具、クランプ、板金材、リベット、締結具を備え、金属の切断・成形・接合を行う金属加工キット。</Japanese>
+            <Chinese>金屬加工套件，含焊接和切割設備、夾具、板材、鉚釘和緊固件，用於切割、成型和連接金屬。</Chinese>
+            <Chinesesimp>金属加工套件，含焊接和切割设备、夹具、板材、铆钉和紧固件，用于切割、成型和连接金属。</Chinesesimp>
+            <Turkish>Kaynak ve kesim ekipmanı, kelepçeler, sac malzeme, perçinler ve bağlantı elemanları ile metali kesmek, şekillendirmek ve birleştirmek için metal imalat kiti.</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_MetalFabricationKit_DisplayName">
             <English>Metal fabrication kit</English>
@@ -3769,6 +3785,22 @@
             <Chinesesimp>大米口粮</Chinesesimp>
             <Turkish>Pirinç Rasyonu</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_RotorRepairKit_Description">
+            <English>Rotor repair kit with blade tools, balancing gear, fasteners and hydraulic fittings for servicing helicopter rotors.</English>
+            <Czech>Sada pro opravu rotorů s nástroji na listy, vyvažovacím vybavením, spojovacím materiálem a hydraulickými armaturami pro servis rotorů vrtulníků.</Czech>
+            <French>Kit de réparation de rotors avec outils pour pales, équipement d'équilibrage, fixations et raccords hydrauliques pour l'entretien des rotors d'hélicoptère.</French>
+            <Spanish>Kit de reparación de rotores con herramientas para aspas, equipo de equilibrado, fijaciones y accesorios hidráulicos para dar servicio a los rotores de helicópteros.</Spanish>
+            <Italian>Kit di riparazione dei rotori con utensili per pale, attrezzatura di bilanciamento, dispositivi di fissaggio e raccordi idraulici per la manutenzione dei rotori di elicotteri.</Italian>
+            <Polish>Zestaw do naprawy wirników z narzędziami do łopat, sprzętem do wyważania, elementami złącznymi i złączkami hydraulicznymi do obsługi wirników helikopterów.</Polish>
+            <Portuguese>Kit de reparo de rotores com ferramentas para pás, equipamento de balanceamento, fixadores e conexões hidráulicas para manutenção de rotores de helicóptero.</Portuguese>
+            <Russian>Набор для ремонта роторов с инструментом для лопастей, балансировочным оборудованием, крепежом и гидравлической арматурой для обслуживания вертолетных роторов.</Russian>
+            <German>Rotor-Reparatur-Kit mit Blattwerkzeug, Auswuchtgerät, Befestigungen und Hydraulikarmaturen für die Wartung von Hubschrauberrotoren.</German>
+            <Korean>블레이드 도구, 밸런싱 장비, 고정 장치와 유압 피팅으로 헬리콥터 로터를 정비하는 로터 수리 키트입니다.</Korean>
+            <Japanese>ブレード工具、バランス調整機材、締結具、油圧継手を備え、ヘリコプターのローター整備を行うローター修理キット。</Japanese>
+            <Chinese>旋翼維修套件，含槳葉工具、平衡設備、緊固件和液壓接頭，用於保養直升機旋翼。</Chinese>
+            <Chinesesimp>旋翼维修套件，含桨叶工具、平衡设备、紧固件和液压接头，用于保养直升机旋翼。</Chinesesimp>
+            <Turkish>Kanat aletleri, balans ekipmanı, bağlantı elemanları ve hidrolik bağlantılar ile helikopter rotorlarının bakımı için rotor onarım kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_RotorRepairKit_DisplayName">
             <English>Rotor repair kit</English>
             <Czech>Sada na opravu rotoru</Czech>
@@ -4345,6 +4377,22 @@
             <Chinesesimp>引火物</Chinesesimp>
             <Turkish>Çıra</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_TirePatchKit_Description">
+            <English>Patch kit with tire irons, plugs, patches, vulcanizing fluid and an inflator for repairing punctures and damaged tires.</English>
+            <Czech>Sada na opravu pneumatik s montážními pákami, zátkami, záplatami, vulkanizační tekutinou a hustilkou pro opravy propíchnutí a poškozených pneumatik.</Czech>
+            <French>Kit de réparation de pneus avec démontage-pneus, mèches, rustines, fluide de vulcanisation et gonfleur pour réparer les crevaisons et les pneus endommagés.</French>
+            <Spanish>Kit de parches para neumáticos con desmontables, tapones, parches, fluido vulcanizante e inflador para reparar pinchazos y neumáticos dañados.</Spanish>
+            <Italian>Kit di riparazione pneumatici con leve smontagomme, tappi, toppe, fluido vulcanizzante e gonfiapneumatici per riparare forature e pneumatici danneggiati.</Italian>
+            <Polish>Zestaw do naprawy opon z łyżkami do opon, korkami, łatkami, płynem wulkanizacyjnym i pompką do naprawy przebić i uszkodzonych opon.</Polish>
+            <Portuguese>Kit de reparo de pneus com espátulas, tampões, remendos, fluido vulcanizante e insuflador para reparar furos e pneus danificados.</Portuguese>
+            <Russian>Набор для ремонта шин с монтажными лопатками, жгутами, заплатами, вулканизирующей жидкостью и насосом для ремонта проколов и поврежденных шин.</Russian>
+            <German>Reifenreparatur-Kit mit Montiereisen, Stopfen, Flicken, Vulkanisierflüssigkeit und Luftpumpe zur Reparatur von Reifenpannen und beschädigten Reifen.</German>
+            <Korean>타이어 레버, 플러그, 패치, 가황액과 인플레이터로 펑크와 손상된 타이어를 수리하는 타이어 패치 키트입니다.</Korean>
+            <Japanese>タイヤレバー、プラグ、パッチ、加硫液、インフレーターを備え、パンクや損傷したタイヤの修理を行うタイヤパッチキット。</Japanese>
+            <Chinese>輪胎補胎套件，含撬棒、膠塞、補片、硫化液和充氣器，用於修復扎胎和損壞的輪胎。</Chinese>
+            <Chinesesimp>轮胎补胎套件，含撬棒、胶塞、补片、硫化液和充气器，用于修复扎胎和损坏的轮胎。</Chinesesimp>
+            <Turkish>Lastik levyesi, tıkaçlar, yamalar, vulkanizasyon sıvısı ve şişirme aletiyle patlakları ve hasarlı lastikleri onarmak için lastik yama kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_TirePatchKit_DisplayName">
             <English>Tire patch kit</English>
             <Czech>Sada na opravu pneumatik</Czech>
@@ -4361,6 +4409,22 @@
             <Chinesesimp>补胎套件</Chinesesimp>
             <Turkish>Lastik yama kiti</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_TrackRepairKit_Description">
+            <English>Track repair kit with heavy links, pins, tensioning tools and grease for repairing and retensioning damaged tracks.</English>
+            <Czech>Sada pro opravu pásů s těžkými články, čepy, nástroji pro napínání a mazivem pro opravy a napínání poškozených pásů.</Czech>
+            <French>Kit de réparation de chenilles avec maillons lourds, axes, outils de tension et graisse pour réparer et retendre les chenilles endommagées.</French>
+            <Spanish>Kit de reparación de orugas con eslabones pesados, pasadores, herramientas de tensión y grasa para reparar y tensar orugas dañadas.</Spanish>
+            <Italian>Kit di riparazione dei cingoli con maglie pesanti, perni, utensili di tensionamento e grasso per riparare e tendere i cingoli danneggiati.</Italian>
+            <Polish>Zestaw do naprawy gąsienic z ciężkimi ogniwami, sworzniami, narzędziami napinającymi i smarem do naprawy i napinania uszkodzonych gąsienic.</Polish>
+            <Portuguese>Kit de reparo de esteiras com elos pesados, pinos, ferramentas de tensionamento e graxa para reparar e tensionar esteiras danificadas.</Portuguese>
+            <Russian>Набор для ремонта гусениц с тяжелыми звеньями, пальцами, натяжным инструментом и смазкой для ремонта и натяжения поврежденных гусениц.</Russian>
+            <German>Kettenreparatur-Kit mit schweren Gliedern, Bolzen, Spannwerkzeug und Fett zur Reparatur und Nachspannung beschädigter Ketten.</German>
+            <Korean>무거운 링크, 핀, 장력 도구와 그리스로 손상된 궤도를 수리하고 재장전하는 궤도 수리 키트입니다.</Korean>
+            <Japanese>重量リンク、ピン、張力工具、グリースを備え、損傷したキャタピラの修理・再張力を行うキャタピラ修理キット。</Japanese>
+            <Chinese>履帶維修套件，含重型履帶板、銷軸、張緊工具和潤滑脂，用於修復和張緊損壞的履帶。</Chinese>
+            <Chinesesimp>履带维修套件，含重型履带板、销轴、张紧工具和润滑脂，用于修复和张紧损坏的履带。</Chinesesimp>
+            <Turkish>Ağır baklalar, pimler, gergi aletleri ve gres ile hasarlı paletleri onarmak ve yeniden germek için palet onarım kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_TrackRepairKit_DisplayName">
             <English>Track repair kit</English>
             <Czech>Sada na opravu kolejí</Czech>
@@ -4376,6 +4440,22 @@
             <Chinese>履帶維修套件</Chinese>
             <Chinesesimp>履带维修套件</Chinesesimp>
             <Turkish>Palet tamir takımı</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_TransmissionRepairKit_Description">
+            <English>Transmission kit with pullers, seals, clutch components, gears and transmission fluid for servicing and repairing gearboxes.</English>
+            <Czech>Sada pro opravu převodovek se stahováky, těsněními, součástmi spojky, ozubenými koly a převodovou kapalinou pro servis a opravy převodovek.</Czech>
+            <French>Kit de réparation de transmissions avec extracteurs, joints, composants d'embrayage, engrenages et fluide de transmission pour l'entretien et la réparation des boîtes de vitesses.</French>
+            <Spanish>Kit de reparación de transmisiones con extractores, juntas, componentes de embrague, engranajes y fluido de transmisión para dar servicio y reparar cajas de cambios.</Spanish>
+            <Italian>Kit di riparazione delle trasmissioni con estrattori, guarnizioni, componenti della frizione, ingranaggi e fluido di trasmissione per la manutenzione e la riparazione dei cambi.</Italian>
+            <Polish>Zestaw do naprawy skrzyń biegów ze ściągaczami, uszczelkami, elementami sprzęgła, kołami zębatymi i płynem przekładniowym do obsługi i naprawy skrzyń biegów.</Polish>
+            <Portuguese>Kit de reparo de transmissões com extratores, vedações, componentes de embreagem, engrenagens e fluido de transmissão para manutenção e reparo de caixas de câmbio.</Portuguese>
+            <Russian>Набор для ремонта трансмиссий со съемниками, уплотнениями, деталями сцепления, шестернями и трансмиссионной жидкостью для обслуживания и ремонта коробок передач.</Russian>
+            <German>Getriebereparatur-Kit mit Abziehern, Dichtungen, Kupplungsteilen, Zahnrädern und Getriebeflüssigkeit für Wartung und Reparatur von Getrieben.</German>
+            <Korean>풀러, 씰, 클러치 부품, 기어와 변속기유로 기어를 정비하고 수리하는 변속기 수리 키트입니다.</Korean>
+            <Japanese>プーラー、シール、クラッチ部品、ギア、トランスミッションオイルを備え、変速機の整備・修理を行う変速機修理キット。</Japanese>
+            <Chinese>變速箱維修套件，含拉馬、密封件、離合器部件、齒輪和變速箱油，用於保養和維修變速箱。</Chinese>
+            <Chinesesimp>变速箱维修套件，含拉马、密封件、离合器部件、齿轮和变速箱油，用于保养和维修变速箱。</Chinesesimp>
+            <Turkish>Çektirmeler, contalar, debriyaj parçaları, dişliler ve şanzıman yağıyla şanzıman bakımı ve onarımı için şanzıman onarım kiti.</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_TransmissionRepairKit_DisplayName">
             <English>Transmission repair kit</English>
@@ -4408,6 +4488,134 @@
             <Chinese>維生素</Chinese>
             <Chinesesimp>维生素</Chinesesimp>
             <Turkish>Vitaminler</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaClean_Description">
+            <English>This vodka bottle is filled with boiled water. It's free from biological contaminants, but might still contain radiation</English>
+            <Czech>Tato láhev na vodku je naplněna převařenou vodou. Neobsahuje biologické kontaminanty, ale může obsahovat radiaci</Czech>
+            <French>Cette bouteille de vodka est remplie d'eau bouillie. Elle est exempte de contaminants biologiques, mais peut encore contenir des radiations</French>
+            <Spanish>Esta botella de vodka está llena de agua hervida. Está libre de contaminantes biológicos, pero aún puede contener radiación</Spanish>
+            <Italian>Questa bottiglia di vodka è piena di acqua bollita. È priva di contaminanti biologici, ma potrebbe ancora contenere radiazioni</Italian>
+            <Polish>Ta butelka na wódkę jest wypełniona przegotowaną wodą. Jest wolna od zanieczyszczeń biologicznych, ale nadal może zawierać promieniowanie</Polish>
+            <Portuguese>Esta garrafa de vodka está cheia de água fervida. Ela está livre de contaminantes biológicos, mas ainda pode conter radiação</Portuguese>
+            <Russian>Эта бутылка из-под водки наполнена кипяченой водой. Она не содержит биологических загрязнений, но может содержать радиацию</Russian>
+            <German>Diese Wodkaflasche ist mit abgekochtem Wasser gefüllt. Sie ist frei von biologischen Verunreinigungen, kann aber noch Strahlung enthalten</German>
+            <Korean>이 보드카병은 끓인 물로 채워져 있습니다. 생물학적 오염 물질은 없지만 방사능이 포함되어 있을 수 있습니다</Korean>
+            <Japanese>このウォッカ瓶には沸騰したお湯が入っている。生物学的汚染物質は含まれていないが、放射線が含まれている可能性がある。</Japanese>
+            <Chinese>這個伏特加瓶裝滿了開水。它沒有生物污染物，但可能仍含有輻射</Chinese>
+            <Chinesesimp>这个伏特加瓶装满了开水。它没有生物污染物，但可能仍含有辐射</Chinesesimp>
+            <Turkish>Bu votka şişesi kaynamış su ile doldurulmuştur. Biyolojik kirleticilerden arındırılmıştır, ancak yine de radyasyon içerebilir</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaClean_DisplayName">
+            <English>Vodka Bottle (Clean)</English>
+            <Czech>Láhev na vodku (čistá)</Czech>
+            <French>Bouteille de vodka (propre)</French>
+            <Spanish>Botella de vodka (limpia)</Spanish>
+            <Italian>Bottiglia di vodka (pulita)</Italian>
+            <Polish>Butelka na wódkę (czysta)</Polish>
+            <Portuguese>Garrafa de vodka (limpa)</Portuguese>
+            <Russian>Бутылка из-под водки (чистая)</Russian>
+            <German>Wodkaflasche (sauber)</German>
+            <Korean>보드카병(깨끗한)</Korean>
+            <Japanese>ウォッカ瓶（清潔なもの）</Japanese>
+            <Chinese>伏特加瓶 (乾淨)</Chinese>
+            <Chinesesimp>伏特加瓶 (干净)</Chinesesimp>
+            <Turkish>Votka Şişesi (Temiz)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaDirty_Description">
+            <English>This vodka bottle contains water straight from the environment, it has a foul strong odor...</English>
+            <Czech>Tato láhev na vodku obsahuje vodu přímo z přírody, má nepříjemný silný zápach...</Czech>
+            <French>Cette bouteille de vodka contient de l'eau provenant directement de l'environnement, elle a une odeur forte et nauséabonde...</French>
+            <Spanish>Esta botella de vodka contiene agua directamente del medio ambiente, tiene un olor fuerte y desagradable...</Spanish>
+            <Italian>Questa bottiglia di vodka contiene acqua direttamente dall'ambiente, ha un odore forte e sgradevole...</Italian>
+            <Polish>Ta butelka na wódkę zawiera wodę bezpośrednio ze środowiska, ma nieprzyjemny, silny zapach...</Polish>
+            <Portuguese>Esta garrafa de vodka contém água diretamente do meio ambiente e tem um odor forte e desagradável...</Portuguese>
+            <Russian>Эта бутылка из-под водки содержит воду прямо из окружающей среды, она имеет неприятный сильный запах...</Russian>
+            <German>Diese Wodkaflasche enthält Wasser direkt aus der Umwelt, es hat einen fauligen, starken Geruch...</German>
+            <Korean>이 보드카병에는 환경에서 바로 나온 물이 들어 있으며 악취가 강합니다 ...</Korean>
+            <Japanese>このウォッカ瓶は環境から直接採水しているため、悪臭が強い。</Japanese>
+            <Chinese>這口伏特加瓶裡裝著直接取自環境的水，有一種強烈的臭味...</Chinese>
+            <Chinesesimp>这口伏特加瓶里装着直接取自环境的水，有一种强烈的臭味...</Chinesesimp>
+            <Turkish>Bu votka şişesi doğrudan çevreden gelen suyu içerir, kötü ve güçlü bir kokusu vardır...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaDirty_DisplayName">
+            <English>Vodka Bottle (Dirty)</English>
+            <Czech>Láhev na vodku (špinavá)</Czech>
+            <French>Bouteille de vodka (sale)</French>
+            <Spanish>Botella de vodka (sucia)</Spanish>
+            <Italian>Bottiglia di vodka (sporca)</Italian>
+            <Polish>Butelka na wódkę (brudna)</Polish>
+            <Portuguese>Garrafa de vodka (suja)</Portuguese>
+            <Russian>Бутылка из-под водки (грязная)</Russian>
+            <German>Wodkaflasche (schmutzig)</German>
+            <Korean>보드카병(더러운)</Korean>
+            <Japanese>ウォッカ瓶（汚れている）</Japanese>
+            <Chinese>伏特加瓶 (髒)</Chinese>
+            <Chinesesimp>伏特加瓶 (脏)</Chinesesimp>
+            <Turkish>Votka Şişesi (Kirli)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaEmpty_Description">
+            <English>An empty vodka bottle</English>
+            <Czech>Prázdná láhev na vodku</Czech>
+            <French>Une bouteille de vodka vide</French>
+            <Spanish>Una botella de vodka vacía</Spanish>
+            <Italian>Una bottiglia di vodka vuota</Italian>
+            <Polish>Pusta butelka na wódkę</Polish>
+            <Portuguese>Uma garrafa de vodka vazia</Portuguese>
+            <Russian>Пустая бутылка из-под водки</Russian>
+            <German>Eine leere Wodkaflasche</German>
+            <Korean>빈 보드카병</Korean>
+            <Japanese>空のウォッカ瓶</Japanese>
+            <Chinese>一個空伏特加瓶</Chinese>
+            <Chinesesimp>一个空伏特加瓶</Chinesesimp>
+            <Turkish>Boş bir votka şişesi</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaEmpty_DisplayName">
+            <English>Vodka Bottle (Empty)</English>
+            <Czech>Láhev na vodku (prázdná)</Czech>
+            <French>Bouteille de vodka (vide)</French>
+            <Spanish>Botella de vodka (vacía)</Spanish>
+            <Italian>Bottiglia di vodka (vuota)</Italian>
+            <Polish>Butelka na wódkę (pusta)</Polish>
+            <Portuguese>Garrafa de vodka (vazia)</Portuguese>
+            <Russian>Бутылка из-под водки (пустая)</Russian>
+            <German>Wodkaflasche (leer)</German>
+            <Korean>보드카병(빈)</Korean>
+            <Japanese>ウォッカ瓶（空）</Japanese>
+            <Chinese>伏特加瓶 (空)</Chinese>
+            <Chinesesimp>伏特加瓶 (空)</Chinesesimp>
+            <Turkish>Votka Şişesi (Boş)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaPurified_Description">
+            <English>This vodka bottle holds water treated with purification tablets, removing all traces of radiation and biological contaminants</English>
+            <Czech>Tato láhev na vodku obsahuje vodu ošetřenou čisticími tabletami, které odstraňují všechny stopy radiace a biologických kontaminantů</Czech>
+            <French>Cette bouteille de vodka contient de l'eau qui a été traitée avec des comprimés de purification, éliminant toute trace de radiation et de contaminants biologiques</French>
+            <Spanish>Esta botella de vodka contiene agua tratada con pastillas purificadoras que eliminan todo rastro de radiación y contaminantes biológicos</Spanish>
+            <Italian>Questa bottiglia di vodka contiene acqua trattata con pastiglie purificanti che rimuovono ogni traccia di radiazioni e contaminanti biologici</Italian>
+            <Polish>Ta butelka na wódkę zawiera wodę oczyszczoną za pomocą tabletek oczyszczających, usuwając wszelkie ślady promieniowania i zanieczyszczeń biologicznych</Polish>
+            <Portuguese>Esta garrafa de vodka contém água que foi tratada com pastilhas de purificação, removendo todos os traços de radiação e contaminantes biológicos</Portuguese>
+            <Russian>Эта бутылка из-под водки содержит воду, обработанную очищающими таблетками, которые удаляют все следы радиации и биологических загрязнений</Russian>
+            <German>Diese Wodkaflasche enthält Wasser, das mit Reinigungstabletten behandelt wurde, die alle Spuren von Strahlung und biologischen Verunreinigungen entfernen</German>
+            <Korean>이 보드카병에는 정수 정제로 처리된 물이 들어 있어 방사능과 생물학적 오염 물질의 흔적을 모두 제거합니다</Korean>
+            <Japanese>このウォッカ瓶には、浄化錠剤で処理され、放射能や生物学的汚染物質を除去した水が入っている。</Japanese>
+            <Chinese>這個伏特加瓶裝的是經過淨水片處理的水，除去所有輻射和生物污染物的痕跡</Chinese>
+            <Chinesesimp>这个伏特加瓶装的是经过净水片处理的水，除去所有辐射和生物污染物的痕迹</Chinesesimp>
+            <Turkish>Bu votka şişesi, radyasyon ve biyolojik kirleticilerin tüm izlerini ortadan kaldıran arıtma tabletleri ile işlenmiş suyu tutar</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_VodkaPurified_DisplayName">
+            <English>Vodka Bottle (Purified)</English>
+            <Czech>Láhev na vodku (vyčištěná)</Czech>
+            <French>Bouteille de vodka (purifiée)</French>
+            <Spanish>Botella de vodka (purificada)</Spanish>
+            <Italian>Bottiglia di vodka (purificata)</Italian>
+            <Polish>Butelka na wódkę (oczyszczona)</Polish>
+            <Portuguese>Garrafa de vodka (purificada)</Portuguese>
+            <Russian>Бутылка из-под водки (очищенная)</Russian>
+            <German>Wodkaflasche (gereinigt)</German>
+            <Korean>보드카병(정수)</Korean>
+            <Japanese>ウォッカ瓶（精製水）</Japanese>
+            <Chinese>伏特加瓶 (已淨化)</Chinese>
+            <Chinesesimp>伏特加瓶 (已净化)</Chinesesimp>
+            <Turkish>Votka Şişesi (Arıtılmış)</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_Vodka_Description">
             <English>Premium Vodka, distilled somewhere in Chernarus</English>
@@ -4565,6 +4773,22 @@
             <Chinesesimp>水瓶 (已净化)</Chinesesimp>
             <Turkish>Su Şişesi (Arıtılmış)</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_WeaponSystemKit_Description">
+            <English>Weapon system kit with armorer's tools, gauges, cleaning gear and spare mounts for maintaining and repairing vehicle weapon systems.</English>
+            <Czech>Sada pro opravu zbraňových systémů s puškařským nářadím, měřidly, čisticím vybavením a náhradními úchyty pro údržbu a opravy vozidlových zbraňových systémů.</Czech>
+            <French>Kit de systèmes d'armes avec outils d'armurier, jauges, matériel de nettoyage et montages de rechange pour l'entretien et la réparation des systèmes d'armes embarqués.</French>
+            <Spanish>Kit de sistemas de armas con herramientas de armero, calibres, equipo de limpieza y montajes de repuesto para mantener y reparar sistemas de armas de vehículos.</Spanish>
+            <Italian>Kit per sistemi d'arma con utensili da armiere, calibri, attrezzatura di pulizia e supporti di ricambio per la manutenzione e la riparazione dei sistemi d'arma veicolari.</Italian>
+            <Polish>Zestaw systemów uzbrojenia z narzędziami rusznikarskimi, miernikami, sprzętem czyszczącym i zapasowymi mocowaniami do konserwacji i naprawy systemów uzbrojenia pojazdów.</Polish>
+            <Portuguese>Kit de sistemas de armas com ferramentas de armeiro, calibradores, equipamento de limpeza e montagens de reposição para manutenção e reparo de sistemas de armas veiculares.</Portuguese>
+            <Russian>Набор оружейных систем с оружейным инструментом, измерителями, чистящим оборудованием и запасными креплениями для обслуживания и ремонта оружейных систем техники.</Russian>
+            <German>Waffensystem-Kit mit Büchsenmacherwerkzeug, Messgeräten, Reinigungsausrüstung und Ersatzhalterungen für Wartung und Reparatur von Fahrzeug-Waffensystemen.</German>
+            <Korean>군수공 도구, 게이지, 청소 장비와 예비 마운트로 차량 무기 시스템을 유지·수리하는 무기 시스템 키트입니다.</Korean>
+            <Japanese>ガンスミス工具、ゲージ、清掃機材、予備マウントを備え、車両用武器システムの整備・修理を行う武器システムキット。</Japanese>
+            <Chinese>武器系統套件，含槍匠工具、量具、清潔設備和備用支架，用於維護和維修車載武器系統。</Chinese>
+            <Chinesesimp>武器系统套件，含枪匠工具、量具、清洁设备和备用支架，用于维护和维修车载武器系统。</Chinesesimp>
+            <Turkish>Silahçı aletleri, göstergeler, temizlik ekipmanı ve yedek montajlarla araç silah sistemlerinin bakımı ve onarımı için silah sistemi kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_WeaponSystemKit_DisplayName">
             <English>Weapon system kit</English>
             <Czech>Sada zbraňového systému</Czech>
@@ -4581,6 +4805,22 @@
             <Chinesesimp>武器系统套件</Chinesesimp>
             <Turkish>Silah sistemi kiti</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Assets_WinchRepairKit_Description">
+            <English>Winch repair kit with cable, pulleys, hooks, clamps and drive tools for repairing winches and recovery gear.</English>
+            <Czech>Sada pro opravu navijáků s lanem, kladkami, háky, svorkami a nástroji pohonu pro opravy navijáků a vyprošťovací techniky.</Czech>
+            <French>Kit de réparation de treuils avec câble, poulies, crochets, pinces et outils d'entraînement pour réparer les treuils et le matériel de récupération.</French>
+            <Spanish>Kit de reparación de cabrestantes con cable, poleas, ganchos, abrazaderas y herramientas de accionamiento para reparar cabrestantes y equipo de recuperación.</Spanish>
+            <Italian>Kit di riparazione dei verricelli con cavo, pulegge, ganci, morsetti e utensili di azionamento per riparare verricelli e attrezzature di recupero.</Italian>
+            <Polish>Zestaw do naprawy wciągarek z liną, bloczkami, hakami, zaciskami i narzędziami napędowymi do naprawy wciągarek i sprzętu ewakuacyjnego.</Polish>
+            <Portuguese>Kit de reparo de guinchos com cabo, roldanas, ganchos, grampos e ferramentas de acionamento para reparar guinchos e equipamentos de resgate.</Portuguese>
+            <Russian>Набор для ремонта лебедок с тросом, блоками, крюками, зажимами и приводным инструментом для ремонта лебедок и эвакуационного оборудования.</Russian>
+            <German>Winden-Reparatur-Kit mit Seil, Umlenkrollen, Haken, Klemmen und Antriebswerkzeug zur Reparatur von Winden und Bergerät.</German>
+            <Korean>케이블, 풀리, 후크, 클램프와 구동 도구로 윈치와 견인 장비를 수리하는 윈치 수리 키트입니다.</Korean>
+            <Japanese>ケーブル、プーリー、フック、クランプ、駆動工具を備え、ウインチや牽引機材の修理を行うウインチ修理キット。</Japanese>
+            <Chinese>絞車維修套件，含鋼纜、滑輪、掛鉤、夾具和驅動工具，用於維修絞車和救援設備。</Chinese>
+            <Chinesesimp>绞车维修套件，含钢缆、滑轮、挂钩、夹具和驱动工具，用于维修绞车和救援设备。</Chinesesimp>
+            <Turkish>Halat, makaralar, kancalar, kelepçeler ve tahrik aletleriyle vinçleri ve kurtarma ekipmanını onarmak için vinç onarım kiti.</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Assets_WinchRepairKit_DisplayName">
             <English>Winch repair kit</English>
             <Czech>Sada na opravu navijáku</Czech>
@@ -4596,6 +4836,134 @@
             <Chinese>絞盤維修套件</Chinese>
             <Chinesesimp>绞盘维修套件</Chinesesimp>
             <Turkish>Vinç tamir takımı</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerClean_Description">
+            <English>This beer bottle is filled with boiled water. It's free from biological contaminants, but might still contain radiation</English>
+            <Czech>Tato láhev na pivo je naplněna převařenou vodou. Neobsahuje biologické kontaminanty, ale může obsahovat radiaci</Czech>
+            <French>Cette bouteille de bière est remplie d'eau bouillie. Elle est exempte de contaminants biologiques, mais peut encore contenir des radiations</French>
+            <Spanish>Esta botella de cerveza está llena de agua hervida. Está libre de contaminantes biológicos, pero aún puede contener radiación</Spanish>
+            <Italian>Questa bottiglia di birra è piena di acqua bollita. È priva di contaminanti biologici, ma potrebbe ancora contenere radiazioni</Italian>
+            <Polish>Ta butelka na piwo jest wypełniona przegotowaną wodą. Jest wolna od zanieczyszczeń biologicznych, ale nadal może zawierać promieniowanie</Polish>
+            <Portuguese>Esta garrafa de cerveja está cheia de água fervida. Ela está livre de contaminantes biológicos, mas ainda pode conter radiação</Portuguese>
+            <Russian>Эта бутылка из-под пива наполнена кипяченой водой. Она не содержит биологических загрязнений, но может содержать радиацию</Russian>
+            <German>Diese Bierflasche ist mit abgekochtem Wasser gefüllt. Sie ist frei von biologischen Verunreinigungen, kann aber noch Strahlung enthalten</German>
+            <Korean>이 맥주병은 끓인 물로 채워져 있습니다. 생물학적 오염 물질은 없지만 방사능이 포함되어 있을 수 있습니다</Korean>
+            <Japanese>このビール瓶には沸騰したお湯が入っている。生物学的汚染物質は含まれていないが、放射線が含まれている可能性がある。</Japanese>
+            <Chinese>這個啤酒瓶裝滿了開水。它沒有生物污染物，但可能仍含有輻射</Chinese>
+            <Chinesesimp>这个啤酒瓶装满了开水。它没有生物污染物，但可能仍含有辐射</Chinesesimp>
+            <Turkish>Bu bira şişesi kaynamış su ile doldurulmuştur. Biyolojik kirleticilerden arındırılmıştır, ancak yine de radyasyon içerebilir</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerClean_DisplayName">
+            <English>Beer Bottle (Clean)</English>
+            <Czech>Láhev na pivo (čistá)</Czech>
+            <French>Bouteille de bière (propre)</French>
+            <Spanish>Botella de cerveza (limpia)</Spanish>
+            <Italian>Bottiglia di birra (pulita)</Italian>
+            <Polish>Butelka na piwo (czysta)</Polish>
+            <Portuguese>Garrafa de cerveja (limpa)</Portuguese>
+            <Russian>Бутылка из-под пива (чистая)</Russian>
+            <German>Bierflasche (sauber)</German>
+            <Korean>맥주병(깨끗한)</Korean>
+            <Japanese>ビール瓶（清潔なもの）</Japanese>
+            <Chinese>啤酒瓶 (乾淨)</Chinese>
+            <Chinesesimp>啤酒瓶 (干净)</Chinesesimp>
+            <Turkish>Bira Şişesi (Temiz)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerDirty_Description">
+            <English>This beer bottle contains water straight from the environment, it has a foul strong odor...</English>
+            <Czech>Tato láhev na pivo obsahuje vodu přímo z přírody, má nepříjemný silný zápach...</Czech>
+            <French>Cette bouteille de bière contient de l'eau provenant directement de l'environnement, elle a une odeur forte et nauséabonde...</French>
+            <Spanish>Esta botella de cerveza contiene agua directamente del medio ambiente, tiene un olor fuerte y desagradable...</Spanish>
+            <Italian>Questa bottiglia di birra contiene acqua direttamente dall'ambiente, ha un odore forte e sgradevole...</Italian>
+            <Polish>Ta butelka na piwo zawiera wodę bezpośrednio ze środowiska, ma nieprzyjemny, silny zapach...</Polish>
+            <Portuguese>Esta garrafa de cerveja contém água diretamente do meio ambiente e tem um odor forte e desagradável...</Portuguese>
+            <Russian>Эта бутылка из-под пива содержит воду прямо из окружающей среды, она имеет неприятный сильный запах...</Russian>
+            <German>Diese Bierflasche enthält Wasser direkt aus der Umwelt, es hat einen fauligen, starken Geruch...</German>
+            <Korean>이 맥주병에는 환경에서 바로 나온 물이 들어 있으며 악취가 강합니다 ...</Korean>
+            <Japanese>このビール瓶は環境から直接採水しているため、悪臭が強い。</Japanese>
+            <Chinese>這口啤酒瓶裡裝著直接取自環境的水，有一種強烈的臭味...</Chinese>
+            <Chinesesimp>这口啤酒瓶里装着直接取自环境的水，有一种强烈的臭味...</Chinesesimp>
+            <Turkish>Bu bira şişesi doğrudan çevreden gelen suyu içerir, kötü ve güçlü bir kokusu vardır...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerDirty_DisplayName">
+            <English>Beer Bottle (Dirty)</English>
+            <Czech>Láhev na pivo (špinavá)</Czech>
+            <French>Bouteille de bière (sale)</French>
+            <Spanish>Botella de cerveza (sucia)</Spanish>
+            <Italian>Bottiglia di birra (sporca)</Italian>
+            <Polish>Butelka na piwo (brudna)</Polish>
+            <Portuguese>Garrafa de cerveja (suja)</Portuguese>
+            <Russian>Бутылка из-под пива (грязная)</Russian>
+            <German>Bierflasche (schmutzig)</German>
+            <Korean>맥주병(더러운)</Korean>
+            <Japanese>ビール瓶（汚れている）</Japanese>
+            <Chinese>啤酒瓶 (髒)</Chinese>
+            <Chinesesimp>啤酒瓶 (脏)</Chinesesimp>
+            <Turkish>Bira Şişesi (Kirli)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerEmpty_Description">
+            <English>An empty beer bottle</English>
+            <Czech>Prázdná láhev na pivo</Czech>
+            <French>Une bouteille de bière vide</French>
+            <Spanish>Una botella de cerveza vacía</Spanish>
+            <Italian>Una bottiglia di birra vuota</Italian>
+            <Polish>Pusta butelka na piwo</Polish>
+            <Portuguese>Uma garrafa de cerveja vazia</Portuguese>
+            <Russian>Пустая бутылка из-под пива</Russian>
+            <German>Eine leere Bierflasche</German>
+            <Korean>빈 맥주병</Korean>
+            <Japanese>空のビール瓶</Japanese>
+            <Chinese>一個空啤酒瓶</Chinese>
+            <Chinesesimp>一个空啤酒瓶</Chinesesimp>
+            <Turkish>Boş bir bira şişesi</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerEmpty_DisplayName">
+            <English>Beer Bottle (Empty)</English>
+            <Czech>Láhev na pivo (prázdná)</Czech>
+            <French>Bouteille de bière (vide)</French>
+            <Spanish>Botella de cerveza (vacía)</Spanish>
+            <Italian>Bottiglia di birra (vuota)</Italian>
+            <Polish>Butelka na piwo (pusta)</Polish>
+            <Portuguese>Garrafa de cerveja (vazia)</Portuguese>
+            <Russian>Бутылка из-под пива (пустая)</Russian>
+            <German>Bierflasche (leer)</German>
+            <Korean>맥주병(빈)</Korean>
+            <Japanese>ビール瓶（空）</Japanese>
+            <Chinese>啤酒瓶 (空)</Chinese>
+            <Chinesesimp>啤酒瓶 (空)</Chinesesimp>
+            <Turkish>Bira Şişesi (Boş)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerPurified_Description">
+            <English>This beer bottle holds water treated with purification tablets, removing all traces of radiation and biological contaminants</English>
+            <Czech>Tato láhev na pivo obsahuje vodu ošetřenou čisticími tabletami, které odstraňují všechny stopy radiace a biologických kontaminantů</Czech>
+            <French>Cette bouteille de bière contient de l'eau qui a été traitée avec des comprimés de purification, éliminant toute trace de radiation et de contaminants biologiques</French>
+            <Spanish>Esta botella de cerveza contiene agua tratada con pastillas purificadoras que eliminan todo rastro de radiación y contaminantes biológicos</Spanish>
+            <Italian>Questa bottiglia di birra contiene acqua trattata con pastiglie purificanti che rimuovono ogni traccia di radiazioni e contaminanti biologici</Italian>
+            <Polish>Ta butelka na piwo zawiera wodę oczyszczoną za pomocą tabletek oczyszczających, usuwając wszelkie ślady promieniowania i zanieczyszczeń biologicznych</Polish>
+            <Portuguese>Esta garrafa de cerveja contém água que foi tratada com pastilhas de purificação, removendo todos os traços de radiação e contaminantes biológicos</Portuguese>
+            <Russian>Эта бутылка из-под пива содержит воду, обработанную очищающими таблетками, которые удаляют все следы радиации и биологических загрязнений</Russian>
+            <German>Diese Bierflasche enthält Wasser, das mit Reinigungstabletten behandelt wurde, die alle Spuren von Strahlung und biologischen Verunreinigungen entfernen</German>
+            <Korean>이 맥주병에는 정수 정제로 처리된 물이 들어 있어 방사능과 생물학적 오염 물질의 흔적을 모두 제거합니다</Korean>
+            <Japanese>このビール瓶には、浄化錠剤で処理され、放射能や生物学的汚染物質を除去した水が入っている。</Japanese>
+            <Chinese>這個啤酒瓶裝的是經過淨水片處理的水，除去所有輻射和生物污染物的痕跡</Chinese>
+            <Chinesesimp>这个啤酒瓶装的是经过净水片处理的水，除去所有辐射和生物污染物的痕迹</Chinesesimp>
+            <Turkish>Bu bira şişesi, radyasyon ve biyolojik kirleticilerin tüm izlerini ortadan kaldıran arıtma tabletleri ile işlenmiş suyu tutar</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WolfBeerPurified_DisplayName">
+            <English>Beer Bottle (Purified)</English>
+            <Czech>Láhev na pivo (vyčištěná)</Czech>
+            <French>Bouteille de bière (purifiée)</French>
+            <Spanish>Botella de cerveza (purificada)</Spanish>
+            <Italian>Bottiglia di birra (purificata)</Italian>
+            <Polish>Butelka na piwo (oczyszczona)</Polish>
+            <Portuguese>Garrafa de cerveja (purificada)</Portuguese>
+            <Russian>Бутылка из-под пива (очищенная)</Russian>
+            <German>Bierflasche (gereinigt)</German>
+            <Korean>맥주병(정수)</Korean>
+            <Japanese>ビール瓶（精製水）</Japanese>
+            <Chinese>啤酒瓶 (已淨化)</Chinese>
+            <Chinesesimp>啤酒瓶 (已净化)</Chinesesimp>
+            <Turkish>Bira Şişesi (Arıtılmış)</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_WolfBeer_Description">
             <English>Dark ale brewed in pre-war microbreweries, the bottle features a faded, wolf logo</English>
@@ -4724,6 +5092,38 @@
             <Chinese>木棍</Chinese>
             <Chinesesimp>木棍</Chinesesimp>
             <Turkish>Tahta çubuklar</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WoodworkingKit_Description">
+            <English>Woodworking kit with saws, chisels, planes, rasps, clamps, nails, screws, glue and sandpaper for shaping, joining and repairing wood.</English>
+            <Czech>Dřevařská sada s pilami, dláty, hoblíky, rašplemi, svorkami, hřebíky, šrouby, lepidlem a brusným papírem pro tvarování, spojování a opravy dřeva.</Czech>
+            <French>Kit de menuiserie avec scies, ciseaux à bois, rabots, râpes, serre-joints, clous, vis, colle et papier de verre pour façonner, assembler et réparer le bois.</French>
+            <Spanish>Kit de carpintería con sierras, formones, cepillos, escofinas, sargentos, clavos, tornillos, pegamento y papel de lija para dar forma, unir y reparar madera.</Spanish>
+            <Italian>Kit da falegnameria con seghe, scalpelli, pialle, raspe, morsetti, chiodi, viti, colla e carta vetrata per modellare, unire e riparare il legno.</Italian>
+            <Polish>Zestaw stolarski z piłami, dłutami, strugami, tarnikami, ściskami, gwoździami, wkrętami, klejem i papierem ściernym do obróbki, łączenia i naprawy drewna.</Polish>
+            <Portuguese>Kit de carpintaria com serras, formões, plainas, grosas, grampos, pregos, parafusos, cola e lixa para moldar, unir e reparar madeira.</Portuguese>
+            <Russian>Столярный набор с пилами, стамесками, рубанками, напильниками, струбцинами, гвоздями, шурупами, клеем и наждачной бумагой для обработки, соединения и ремонта дерева.</Russian>
+            <German>Holzbearbeitungs-Kit mit Sägen, Stemmeisen, Hobeln, Raspeln, Klemmen, Nägeln, Schrauben, Leim und Schleifpapier zum Formen, Verbinden und Reparieren von Holz.</German>
+            <Korean>톱, 끌, 대패, 줄, 클램프, 못, 나사, 접착제와 사포로 목재를 가공, 접합하고 수리하는 목공 키트입니다.</Korean>
+            <Japanese>鋸、ノミ、カンナ、ヤスリ、クランプ、釘、ネジ、接着剤、サンドペーパーを備え、木材の成形・接合・修理を行う木工キット。</Japanese>
+            <Chinese>木工套件，含鋸子、鑿子、刨子、銼刀、夾具、釘子、螺絲、膠水和砂紙，用於加工、接合和修復木材。</Chinese>
+            <Chinesesimp>木工套件，含锯子、凿子、刨子、锉刀、夹具、钉子、螺丝、胶水和砂纸，用于加工、接合和修复木材。</Chinesesimp>
+            <Turkish>Ahşabı şekillendirmek, birleştirmek ve onarmak için testereler, keski takımı, rendeler, törpüler, işkenceler, çiviler, vidalar, tutkal ve zımpara içeren ahşap işleme kiti.</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Assets_WoodworkingKit_DisplayName">
+            <English>Woodworking kit</English>
+            <Czech>Dřevařská sada</Czech>
+            <French>Kit de menuiserie</French>
+            <Spanish>Kit de carpintería</Spanish>
+            <Italian>Kit da falegnameria</Italian>
+            <Polish>Zestaw stolarski</Polish>
+            <Portuguese>Kit de carpintaria</Portuguese>
+            <Russian>Столярный набор</Russian>
+            <German>Holzbearbeitungs-Kit</German>
+            <Korean>목공 키트</Korean>
+            <Japanese>木工キット</Japanese>
+            <Chinese>木工套件</Chinese>
+            <Chinesesimp>木工套件</Chinesesimp>
+            <Turkish>Ahşap işleme kiti</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_Worm_Description">
             <English>Might be useful as bait</English>

@@ -82,5 +82,5 @@ class Stage7 {
 	};
 };
 class StageTI {
-	texture = "a3\data_f\default_vehicle_ti_ca.paa";
+	texture = "a3\data_f\default_ti_ca.paa";
 };

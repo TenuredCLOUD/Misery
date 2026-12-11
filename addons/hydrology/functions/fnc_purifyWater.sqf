@@ -26,7 +26,11 @@ private _containerData = [
     [QCLASS(canteen_Dirty), QCLASS(canteen_Purified), 2],
     [QCLASS(canteen_Clean), QCLASS(canteen_Purified), 2],
     [QCLASS(waterBottle_Dirty), QCLASS(waterBottle_Purified), 1],
-    [QCLASS(waterBottle_Clean), QCLASS(waterBottle_Purified), 1]
+    [QCLASS(waterBottle_Clean), QCLASS(waterBottle_Purified), 1],
+    [QCLASS(wolfBeer_Dirty), QCLASS(wolfBeer_Purified), 1],
+    [QCLASS(wolfBeer_Clean), QCLASS(wolfBeer_Purified), 1],
+    [QCLASS(vodka_Dirty), QCLASS(vodka_Purified), 2],
+    [QCLASS(vodka_Clean), QCLASS(vodka_Purified), 2]
 ];
 
 private _targetContainer = [];

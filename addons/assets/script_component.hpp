@@ -117,6 +117,8 @@
     QCLASS(tinder), \
     QCLASS(waterBottle_Empty), \
     QCLASS(waterJerryCan_Empty), \
+    QCLASS(wolfBeer_Empty), \
+    QCLASS(vodka_Empty), \
     QCLASS(woodenlog), \
     QCLASS(woodensticks), \
     QCLASS(woodplank), \

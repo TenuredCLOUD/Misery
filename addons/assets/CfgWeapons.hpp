@@ -147,7 +147,8 @@ class CfgWeapons {
         CLASSACE(isMedicalItem) = 1;
         displayName = CSTRING(RandomMedication_DisplayName);
         descriptionShort = CSTRING(RandomMedication_Description);
-        picture = QPATHTOF(data\icons\medication.paa);
+        picture = QPATHTOF(data\icons\medication_ca.paa);
+        model = QPATHTOF(data\models\medicine\randommedbox.p3d);
         scope = 2;
         scopeCurator = 2;
 
@@ -180,7 +181,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(Soda_DisplayName);
         descriptionShort = CSTRING(Soda_Description);
-        picture = QPATHTOF(data\icons\soda_1.paa);
+        picture = QPATHTOF(data\icons\soda_1_ca.paa);
         model = QPATHTOF(data\models\soda\soda.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -200,7 +201,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(Soda_DisplayName);
         descriptionShort = CSTRING(Soda_Description);
-        picture = QPATHTOF(data\icons\soda_2.paa);
+        picture = QPATHTOF(data\icons\soda_2_ca.paa);
         model = QPATHTOF(data\models\soda\soda.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -250,11 +251,39 @@ class CfgWeapons {
         author = "TenuredCLOUD";
         displayName = CSTRING(WaterBottleEmpty_DisplayName);
         descriptionShort = CSTRING(WaterBottleEmpty_Description);
-        picture = QPATHTOF(data\icons\waterbottle.paa);
+        picture = QPATHTOF(data\icons\waterbottle_ca.paa);
         model = "a3\structures_f_epa\items\food\bottleplastic_v2_f.p3d";
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
             mass = 15;
+        };
+    };
+
+    class CLASS(wolfBeer_Empty): CLASS(ItemCore) {
+        CLASSACE(isTool) = 1;
+        scope = 2;
+        author = "TenuredCLOUD";
+        displayName = CSTRING(WolfBeerEmpty_DisplayName);
+        descriptionShort = CSTRING(WolfBeerEmpty_Description);
+        picture = QPATHTOF(data\icons\beer_ca.paa);
+        model = QPATHTOF(data\models\beer\beer.p3d);
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 20;
+        };
+    };
+
+    class CLASS(vodka_Empty): CLASS(ItemCore) {
+        CLASSACE(isTool) = 1;
+        scope = 2;
+        author = "TenuredCLOUD";
+        displayName = CSTRING(VodkaEmpty_DisplayName);
+        descriptionShort = CSTRING(VodkaEmpty_Description);
+        picture = QPATHTOF(data\icons\vodka_ca.paa);
+        model = QPATHTOF(data\models\vodka\vodka.p3d);
+
+        class ItemInfo: CBA_MiscItem_ItemInfo {
+            mass = 35;
         };
     };
 
@@ -290,7 +319,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(PowderedMilk_DisplayName);
         descriptionShort = CSTRING(PowderedMilk_Description);
-        picture = QPATHTOF(data\icons\drymilk.paa);
+        picture = QPATHTOF(data\icons\drymilk_ca.paa);
         model = QPATHTOF(data\models\can\can.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -324,7 +353,7 @@ class CfgWeapons {
         CLASSACE(isFieldRationItem) = 1;
         displayName = CSTRING(CannedBacon_DisplayName);
         descriptionShort = CSTRING(CannedBacon_Description);
-        picture = QPATHTOF(data\icons\CannedBacon.paa);
+        picture = QPATHTOF(data\icons\cannedbacon_ca.paa);
         model = QPATHTOF(data\models\can\can.p3d);
 
         hiddenSelections[] = {"camo1"};
@@ -420,13 +449,23 @@ class CfgWeapons {
     class CLASS(fallout_glass): CLASS(ItemCore) {
         displayName = CSTRING(FalloutGlass_DisplayName);
         descriptionShort = CSTRING(FalloutGlass_Description);
-        picture = QPATHTOF(data\icons\artifact09.paa);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
+        picture = QPATHTOF(data\icons\artifact09_ca.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_fallout_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_fallout_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_glass.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 3;
+            mass = 4;
         };
     };
 
@@ -476,7 +515,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(JerryCanWaterEmpty_DisplayName);
         descriptionShort = CSTRING(JerryCanWaterEmpty_Description);
-        picture = QPATHTOF(data\icons\CanisterWater.paa);
+        picture = QPATHTOF(data\icons\canisterwater_ca.paa);
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -984,7 +1023,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(Phillips_DisplayName);
         descriptionShort = CSTRING(Phillips_Description);
-        picture = QPATHTOF(data\icons\phillips.paa);
+        picture = QPATHTOF(data\icons\phillips_ca.paa);
         model = "a3\structures_f\items\tools\screwdriver_v2_f.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -998,7 +1037,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(Flathead_DisplayName);
         descriptionShort = CSTRING(Flathead_Description);
-        picture = QPATHTOF(data\icons\flathead.paa);
+        picture = QPATHTOF(data\icons\flathead_ca.paa);
         model = "a3\structures_f\items\tools\screwdriver_v1_f.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1308,7 +1347,7 @@ class CfgWeapons {
         CLASSACE(isUnique) = 1;
         displayName = CSTRING(Photos_DisplayName);
         descriptionShort = CSTRING(Photos_Description);
-        picture = QPATHTOF(data\icons\Photos.paa);
+        picture = QPATHTOF(data\icons\photos_ca.paa);
         model = "a3\structures_f\items\documents\filephotos_f.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1504,7 +1543,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(WoodPlank_DisplayName);
         descriptionShort = CSTRING(WoodPlank_Description);
-        picture = QPATHTOF(data\icons\woodplank.paa);
+        picture = QPATHTOF(data\icons\woodplank_ca.paa);
         model = QPATHTOF(data\models\woodplank\woodplank.p3d);
         hiddenSelectionsMaterials[] = {QPATHTOF(data\models\woodplank\material\wood.rvmat)};
         scope = 2;
@@ -1564,7 +1603,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(AnvilHammer_DisplayName);
         descriptionShort = CSTRING(AnvilHammer_Description);
-        picture = QPATHTOF(data\icons\anvilhammer.paa);
+        picture = QPATHTOF(data\icons\anvilhammer_ca.paa);
         model = QPATHTOF(data\models\anvilhammer\anvilhammer.p3d);
         scope = 2;
         scopeCurator = 2;
@@ -1578,7 +1617,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(JetFuelEmpty_DisplayName);
         descriptionShort = CSTRING(FuelGenericEmpty_Description);
-        picture = QPATHTOF(data\icons\CanisterJetFuel.paa);
+        picture = QPATHTOF(data\icons\canisterjetfuel_ca.paa);
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1592,7 +1631,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(DieselEmpty_DisplayName);
         descriptionShort = CSTRING(FuelGenericEmpty_Description);
-        picture = QPATHTOF(data\icons\CanisterDiesel.paa);
+        picture = QPATHTOF(data\icons\canisterdiesel_ca.paa);
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1606,7 +1645,7 @@ class CfgWeapons {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(PetrolEmpty_DisplayName);
         descriptionShort = CSTRING(FuelGenericEmpty_Description);
-        picture = QPATHTOF(data\icons\CanisterPetrol.paa);
+        picture = QPATHTOF(data\icons\canisterpetrol_ca.paa);
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1619,7 +1658,7 @@ class CfgWeapons {
     class CLASS(oilEmpty): CLASS(ItemCore) {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(EngineOilEmpty_DisplayName);
-        picture = QPATHTOF(data\icons\CanisterDiesel.paa);
+        picture = QPATHTOF(data\icons\canisterdiesel_ca.paa);
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1632,7 +1671,7 @@ class CfgWeapons {
     class CLASS(coolantEmpty): CLASS(ItemCore) {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(EngineCoolant_DisplayName);
-        picture = QPATHTOF(data\icons\CanisterWater.paa);
+        picture = QPATHTOF(data\icons\canisterwater_ca.paa);
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
         scope = 2;
         scopeCurator = 2;
@@ -1707,179 +1746,307 @@ class CfgWeapons {
         displayName = CSTRING(StoneChunk_DisplayName);
         descriptionShort = CSTRING(StoneChunk_Description);
         model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\stonepieces.paa);
+        picture = QPATHTOF(data\icons\stonepieces_ca.paa);
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 18;
         };
     };
 
     class CLASS(ironIngot): CLASS(ItemCore) {
         displayName = CSTRING(IronIngot_DisplayName);
         descriptionShort = CSTRING(IronIngot_Description);
-        picture = QPATHTOF(data\icons\ironingot.paa);
+        model = QPATHTOF(data\models\ingots\ingot.p3d);
+        picture = QPATHTOF(data\icons\ironingot_ca.paa);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\ingots\textures\iron_ca.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\ingots\material\iron.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 10;
         };
     };
 
     class CLASS(ironOre): CLASS(ItemCore) {
         displayName = CSTRING(IronOre_DisplayName);
         descriptionShort = CSTRING(IronOre_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\ironore.paa);
+        model = QPATHTOF(data\models\mining\ore.p3d);
+        picture = QPATHTOF(data\icons\ironore_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\ore_iron_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\ore_iron_vein_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\rock.rvmat),
+            QPATHTOF(data\models\mining\material\iron_ore.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 30;
         };
     };
 
     class CLASS(ironPiece): CLASS(ItemCore) {
         displayName = CSTRING(IronPiece_DisplayName);
         descriptionShort = CSTRING(IronPiece_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\ironpiece.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\ironpiece_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\piece_iron_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\piece_iron_metal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\rock.rvmat),
+            QPATHTOF(data\models\mining\material\iron_ore.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 10;
         };
     };
 
     class CLASS(goldIngot): CLASS(ItemCore) {
         displayName = CSTRING(GoldIngot_DisplayName);
         descriptionShort = CSTRING(GoldIngot_Description);
-        picture = QPATHTOF(data\icons\goldingot.paa);
+        model = QPATHTOF(data\models\ingots\ingot.p3d);
+        picture = QPATHTOF(data\icons\goldingot_ca.paa);
+
+        hiddenSelections[] = {"camo1"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\ingots\textures\gold_ca.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\ingots\material\gold.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 15;
         };
     };
 
     class CLASS(goldOre): CLASS(ItemCore) {
         displayName = CSTRING(GoldOre_DisplayName);
         descriptionShort = CSTRING(GoldOre_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\goldore.paa);
+        model = QPATHTOF(data\models\mining\ore.p3d);
+        picture = QPATHTOF(data\icons\goldore_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\ore_gold_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\ore_gold_vein_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\rock.rvmat),
+            QPATHTOF(data\models\mining\material\gold_ore.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 38;
         };
     };
 
     class CLASS(goldPiece): CLASS(ItemCore) {
         displayName = CSTRING(GoldPiece_DisplayName);
         descriptionShort = CSTRING(GoldPiece_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\goldpiece.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\goldpiece_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\piece_gold_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\piece_gold_metal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\rock.rvmat),
+            QPATHTOF(data\models\mining\material\gold_ore.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 13;
         };
     };
 
     class CLASS(coalOre): CLASS(ItemCore) {
         displayName = CSTRING(CoalOre_DisplayName);
         descriptionShort = CSTRING(CoalOre_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\coalore.paa);
+        model = QPATHTOF(data\models\mining\ore.p3d);
+        picture = QPATHTOF(data\icons\coalore_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\ore_coal_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\ore_coal_vein_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\rock.rvmat),
+            QPATHTOF(data\models\mining\material\coal.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 22;
         };
     };
 
     class CLASS(malachite): CLASS(ItemCore) {
         displayName = CSTRING(Malachite_DisplayName);
         descriptionShort = CSTRING(Malachite_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\malachite.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\malachite_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_malachite_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_malachite_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_rough.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 3;
         };
     };
 
     class CLASS(ruby): CLASS(ItemCore) {
         displayName = CSTRING(Ruby_DisplayName);
         descriptionShort = CSTRING(Ruby_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\ruby.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\ruby_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_ruby_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_ruby_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_crystal.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 2;
         };
     };
 
     class CLASS(sapphire): CLASS(ItemCore) {
         displayName = CSTRING(Sapphire_DisplayName);
         descriptionShort = CSTRING(Sapphire_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\sapphire.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\sapphire_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_sapphire_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_sapphire_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_crystal.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 2;
         };
     };
 
     class CLASS(amethyst): CLASS(ItemCore) {
         displayName = CSTRING(Amethyst_DisplayName);
         descriptionShort = CSTRING(Amethyst_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\amethyst.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\amethyst_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_amethyst_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_amethyst_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_crystal.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 2;
         };
     };
 
     class CLASS(diamond): CLASS(ItemCore) {
         displayName = CSTRING(Diamond_DisplayName);
         descriptionShort = CSTRING(Diamond_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\diamond.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\diamond_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_diamond_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_diamond_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_diamond.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 1;
         };
     };
 
     class CLASS(emerald): CLASS(ItemCore) {
         displayName = CSTRING(Emerald_DisplayName);
         descriptionShort = CSTRING(Emerald_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
-        picture = QPATHTOF(data\icons\emerald.paa);
+        model = QPATHTOF(data\models\mining\piece.p3d);
+        picture = QPATHTOF(data\icons\emerald_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\gem_emerald_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\gem_emerald_crystal_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\gem_rock.rvmat),
+            QPATHTOF(data\models\mining\material\gem_rough.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 0;
+            mass = 2;
         };
     };
 };

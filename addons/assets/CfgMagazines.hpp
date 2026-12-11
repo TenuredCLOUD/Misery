@@ -188,34 +188,8 @@ class CfgMagazines {
         descriptionShort = CSTRING(PotassiumIodate_Description);
         displayName = CSTRING(PotassiumIodate_DisplayName);
         mass = 2;
-        picture = QPATHTOF(data\icons\potassiumIodate_ca.paa);
+        picture = QPATHTOF(data\icons\potassiumiodate_ca.paa);
         model = QPATHTOF(data\models\medicine\potassiumIodate.p3d);
-        scope = 2;
-    };
-
-    class CLASS(lighter): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        CLASSACE(asItem) = 1;
-        CLASSACE(isTool) = 1;
-        count = 100;
-        descriptionShort = CSTRING(Lighter_Description);
-        displayName = CSTRING(Lighter_DisplayName);
-        mass = 5;
-        model = QPATHTOF(data\models\lighter\lighter.p3d);
-        picture = QPATHTOF(data\icons\lighter.paa);
-        scope = 2;
-    };
-
-    class CLASS(matchBox): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        CLASSACE(asItem) = 1;
-        CLASSACE(isTool) = 1;
-        count = 20;
-        descriptionShort = CSTRING(MatchBox_Description);
-        displayName = CSTRING(MatchBox_DisplayName);
-        mass = 1;
-        model = "a3\structures_f_epa\items\tools\matches_f.p3d";
-        picture = QPATHTOF(data\icons\a3\matches_ca.paa);
         scope = 2;
     };
 
@@ -254,7 +228,7 @@ class CfgMagazines {
         displayName = CSTRING(AutoBattery_DisplayName);
         mass = 110;
         model = "a3\structures_f_bootcamp\items\electronics\carbattery_02_f.p3d";
-        picture = QPATHTOF(data\icons\autobatt.paa);
+        picture = QPATHTOF(data\icons\autobatt_ca.paa);
         scope = 2;
     };
 
@@ -267,33 +241,7 @@ class CfgMagazines {
         displayName = CSTRING(AutoBatteryHeavy_DisplayName);
         mass = 200;
         model = "a3\structures_f_bootcamp\items\electronics\carbattery_01_f.p3d";
-        picture = QPATHTOF(data\icons\autobatt_heavy.paa);
-        scope = 2;
-    };
-
-    class CLASS(cigarettePack): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        CLASSACE(asItem) = 1;
-        CLASSACE(isFieldRationItem) = 1;
-        count = 20;
-        descriptionShort = CSTRING(CigarettePack_Description);
-        displayName = CSTRING(CigarettePack_DisplayName);
-        mass = 2;
-        model = QPATHTOF(data\models\smoking\cigarettes.p3d);
-        picture = QPATHTOF(data\icons\cigarettepack_ca.paa);
-        scope = 2;
-    };
-
-    class CLASS(cigarilloPack): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        CLASSACE(asItem) = 1;
-        CLASSACE(isFieldRationItem) = 1;
-        count = 10;
-        descriptionShort = CSTRING(CigarilloPack_Description);
-        displayName = CSTRING(CigarilloPack_DisplayName);
-        mass = 2;
-        model = QPATHTOF(data\models\smoking\cigarillos.p3d);
-        picture = QPATHTOF(data\icons\cigarillopack_ca.paa);
+        picture = QPATHTOF(data\icons\autobatt_heavy_ca.paa);
         scope = 2;
     };
 
@@ -304,10 +252,9 @@ class CfgMagazines {
         count = 4;
         descriptionShort = CSTRING(WolfBeer_Description);
         displayName = CSTRING(WolfBeer_DisplayName);
-        hiddenSelectionsMaterials[] = {QPATHTOF(data\models\beer\material\glass.rvmat)};
         mass = 20;
         model = QPATHTOF(data\models\beer\beer.p3d);
-        picture = QPATHTOF(data\icons\wolfbeer.paa);
+        picture = QPATHTOF(data\icons\beer_ca.paa);
         scope = 2;
     };
 
@@ -318,10 +265,87 @@ class CfgMagazines {
         count = 8;
         descriptionShort = CSTRING(Vodka_Description);
         displayName = CSTRING(Vodka_DisplayName);
-        hiddenSelectionsMaterials[] = {QPATHTOF(data\models\vodka\material\glass.rvmat)};
         mass = 35;
         model = QPATHTOF(data\models\vodka\vodka.p3d);
-        picture = QPATHTOF(data\icons\vodka.paa);
+        picture = QPATHTOF(data\icons\vodka_ca.paa);
+        scope = 2;
+    };
+
+    class CLASS(wolfBeer_Purified): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 4;
+        descriptionShort = CSTRING(WolfBeerPurified_Description);
+        displayName = CSTRING(WolfBeerPurified_DisplayName);
+        mass = 20;
+        model = QPATHTOF(data\models\beer\beer.p3d);
+        picture = QPATHTOF(data\icons\beer_ca.paa);
+        scope = 2;
+    };
+
+    class CLASS(wolfBeer_Clean): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 4;
+        descriptionShort = CSTRING(WolfBeerClean_Description);
+        displayName = CSTRING(WolfBeerClean_DisplayName);
+        mass = 20;
+        model = QPATHTOF(data\models\beer\beer.p3d);
+        picture = QPATHTOF(data\icons\beer_ca.paa);
+        scope = 2;
+    };
+
+    class CLASS(wolfBeer_Dirty): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 4;
+        descriptionShort = CSTRING(WolfBeerDirty_Description);
+        displayName = CSTRING(WolfBeerDirty_DisplayName);
+        mass = 20;
+        model = QPATHTOF(data\models\beer\beer.p3d);
+        picture = QPATHTOF(data\icons\beer_ca.paa);
+        scope = 2;
+    };
+
+    class CLASS(vodka_Purified): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 8;
+        descriptionShort = CSTRING(VodkaPurified_Description);
+        displayName = CSTRING(VodkaPurified_DisplayName);
+        mass = 35;
+        model = QPATHTOF(data\models\vodka\vodka.p3d);
+        picture = QPATHTOF(data\icons\vodka_ca.paa);
+        scope = 2;
+    };
+
+    class CLASS(vodka_Clean): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 8;
+        descriptionShort = CSTRING(VodkaClean_Description);
+        displayName = CSTRING(VodkaClean_DisplayName);
+        mass = 35;
+        model = QPATHTOF(data\models\vodka\vodka.p3d);
+        picture = QPATHTOF(data\icons\vodka_ca.paa);
+        scope = 2;
+    };
+
+    class CLASS(vodka_Dirty): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isFieldRationItem) = 1;
+        count = 8;
+        descriptionShort = CSTRING(VodkaDirty_Description);
+        displayName = CSTRING(VodkaDirty_DisplayName);
+        mass = 35;
+        model = QPATHTOF(data\models\vodka\vodka.p3d);
+        picture = QPATHTOF(data\icons\vodka_ca.paa);
         scope = 2;
     };
 
@@ -373,7 +397,7 @@ class CfgMagazines {
         displayName = CSTRING(WaterBottlePurified_DisplayName);
         mass = 15;
         model = "a3\structures_f_epa\items\food\bottleplastic_v2_f.p3d";
-        picture = QPATHTOF(data\icons\waterbottle.paa);
+        picture = QPATHTOF(data\icons\waterbottle_ca.paa);
         scope = 2;
     };
 
@@ -386,7 +410,7 @@ class CfgMagazines {
         displayName = CSTRING(WaterBottleClean_DisplayName);
         mass = 15;
         model = "a3\structures_f_epa\items\food\bottleplastic_v2_f.p3d";
-        picture = QPATHTOF(data\icons\waterbottle.paa);
+        picture = QPATHTOF(data\icons\waterbottle_ca.paa);
         scope = 2;
     };
 
@@ -399,7 +423,7 @@ class CfgMagazines {
         displayName = CSTRING(WaterBottleDirty_DisplayName);
         mass = 15;
         model = "a3\structures_f_epa\items\food\bottleplastic_v2_f.p3d";
-        picture = QPATHTOF(data\icons\waterbottle.paa);
+        picture = QPATHTOF(data\icons\waterbottle_ca.paa);
         scope = 2;
     };
 
@@ -412,7 +436,7 @@ class CfgMagazines {
         displayName = CSTRING(JerryCanWaterFullPure_DisplayName);
         mass = 150;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterwater.paa);
+        picture = QPATHTOF(data\icons\canisterwater_ca.paa);
         scope = 2;
     };
 
@@ -425,7 +449,7 @@ class CfgMagazines {
         displayName = CSTRING(JerryCanWaterFullClean_DisplayName);
         mass = 150;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterwater.paa);
+        picture = QPATHTOF(data\icons\canisterwater_ca.paa);
         scope = 2;
     };
 
@@ -438,7 +462,7 @@ class CfgMagazines {
         displayName = CSTRING(JerryCanWaterFullDirty_DisplayName);
         mass = 150;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterwater.paa);
+        picture = QPATHTOF(data\icons\canisterwater_ca.paa);
         scope = 2;
     };
 
@@ -451,7 +475,7 @@ class CfgMagazines {
         displayName = CSTRING(JetFuel_DisplayName);
         mass = 150;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterjetfuel.paa);
+        picture = QPATHTOF(data\icons\canisterjetfuel_ca.paa);
         scope = 2;
     };
 
@@ -464,7 +488,7 @@ class CfgMagazines {
         displayName = CSTRING(Diesel_DisplayName);
         mass = 150;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterdiesel.paa);
+        picture = QPATHTOF(data\icons\canisterdiesel_ca.paa);
         scope = 2;
     };
 
@@ -477,7 +501,7 @@ class CfgMagazines {
         displayName = CSTRING(Petrol_DisplayName);
         mass = 150;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterpetrol.paa);
+        picture = QPATHTOF(data\icons\canisterpetrol_ca.paa);
         scope = 2;
     };
 
@@ -489,7 +513,7 @@ class CfgMagazines {
         displayName = CSTRING(Coolant_DisplayName);
         mass = 120;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterwater.paa);
+        picture = QPATHTOF(data\icons\canisterwater_ca.paa);
         scope = 2;
     };
 
@@ -501,7 +525,7 @@ class CfgMagazines {
         displayName = CSTRING(EngineOil_DisplayName);
         mass = 50;
         model = "\a3\structures_f\Items\Vessels\CanisterFuel_F.p3d";
-        picture = QPATHTOF(data\icons\canisterdiesel.paa);
+        picture = QPATHTOF(data\icons\canisterdiesel_ca.paa);
         scope = 2;
     };
 
@@ -510,6 +534,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 5;
+        descriptionShort = CSTRING(MetalFabricationKit_Description);
         displayName = CSTRING(MetalFabricationKit_DisplayName);
         mass = 150;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -522,6 +547,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 10;
+        descriptionShort = CSTRING(EnginePartsKit_Description);
         displayName = CSTRING(EnginePartsKit_DisplayName);
         mass = 70;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -534,6 +560,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 10;
+        descriptionShort = CSTRING(FuelSystemKit_Description);
         displayName = CSTRING(FuelSystemKit_DisplayName);
         mass = 70;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -546,6 +573,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 20;
+        descriptionShort = CSTRING(ElectronicRepairKit_Description);
         displayName = CSTRING(ElectronicRepairKit_DisplayName);
         mass = 50;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -558,6 +586,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 15;
+        descriptionShort = CSTRING(GlassRepairKit_Description);
         displayName = CSTRING(GlassRepairKit_DisplayName);
         mass = 50;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -570,6 +599,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 10;
+        descriptionShort = CSTRING(TirePatchKit_Description);
         displayName = CSTRING(TirePatchKit_DisplayName);
         mass = 50;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -582,6 +612,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 4;
+        descriptionShort = CSTRING(TrackRepairKit_Description);
         displayName = CSTRING(TrackRepairKit_DisplayName);
         mass = 150;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -594,6 +625,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 4;
+        descriptionShort = CSTRING(RotorRepairKit_Description);
         displayName = CSTRING(RotorRepairKit_DisplayName);
         mass = 150;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -606,6 +638,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 10;
+        descriptionShort = CSTRING(WinchRepairKit_Description);
         displayName = CSTRING(WinchRepairKit_DisplayName);
         mass = 100;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -618,6 +651,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 5;
+        descriptionShort = CSTRING(HydraulicRepairKit_Description);
         displayName = CSTRING(HydraulicRepairKit_DisplayName);
         mass = 100;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -630,6 +664,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 5;
+        descriptionShort = CSTRING(AerodynamicControlKit_Description);
         displayName = CSTRING(AerodynamicControlKit_DisplayName);
         mass = 100;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -642,6 +677,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 5;
+        descriptionShort = CSTRING(TransmissionRepairKit_Description);
         displayName = CSTRING(TransmissionRepairKit_DisplayName);
         mass = 100;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -654,6 +690,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 5;
+        descriptionShort = CSTRING(LandingGearKit_Description);
         displayName = CSTRING(LandingGearKit_DisplayName);
         mass = 100;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -666,6 +703,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 10;
+        descriptionShort = CSTRING(WeaponSystemKit_Description);
         displayName = CSTRING(WeaponSystemKit_DisplayName);
         mass = 150;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -678,6 +716,7 @@ class CfgMagazines {
         CLASSACE(asItem) = 1;
         CLASSACE(isTool) = 1;
         count = 10;
+        descriptionShort = CSTRING(CounterMeasureKit_Description);
         displayName = CSTRING(CounterMeasureKit_DisplayName);
         mass = 100;
         model = "a3\weapons_f\items\toolkit.p3d";
@@ -697,5 +736,19 @@ class CfgMagazines {
         picture = QPATHTOF(data\icons\a3\toolkit_ca.paa);
         scope = 2;
     };
+
+    class CLASS(woodworkingKit): CLASS(FakeMagazine) {
+        CLASSACE(disableRepacking) = 1;
+        CLASSACE(asItem) = 1;
+        CLASSACE(isTool) = 1;
+        count = 5;
+        descriptionShort = CSTRING(WoodworkingKit_Description);
+        displayName = CSTRING(WoodworkingKit_DisplayName);
+        mass = 100;
+        model = "a3\weapons_f\items\toolkit.p3d";
+        picture = QPATHTOF(data\icons\a3\toolkit_ca.paa);
+        scope = 2;
+    };
+
 };
 

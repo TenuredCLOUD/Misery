@@ -82,7 +82,7 @@ class Stage7 {
     };
 };
 class StageTI {
-    texture = z\misery\addons\assets\data\models\UI\default_vehicle_ti_ca.paa";
+    texture = "a3\data_f\default_ti_ca.paa";
 };
 
 */
