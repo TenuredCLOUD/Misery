@@ -50,20 +50,20 @@
             <Turkish>Hayvanların sahada temizlenmesine izin verilsin mi?</Turkish>
         </Key>
         <Key ID="STR_MISERY_Field_Dress_FDAction">
-            <English>Field dress animal</English>
-            <Czech>Vyvrhnout zvíře</Czech>
-            <French>Éviscérer l'animal</French>
-            <Spanish>Despiezar animal</Spanish>
-            <Italian>Eviscera animale</Italian>
-            <Polish>Patrosz zwierzę</Polish>
-            <Portuguese>Limpar animal</Portuguese>
-            <Russian>Разделать животное</Russian>
-            <German>Tier aufbrechen</German>
-            <Korean>동물 해체하기</Korean>
-            <Japanese>動物を解体する</Japanese>
-            <Chinese>剝皮處理動物</Chinese>
-            <Chinesesimp>剥皮处理动物</Chinesesimp>
-            <Turkish>Hayvanı temizle</Turkish>
+            <English>Field dress animal (Harvest meat)</English>
+            <Czech>Vyvrhnout zvíře (Získat maso)</Czech>
+            <French>Éviscérer l'animal (Récolter la viande)</French>
+            <Spanish>Desollar y eviscerar animal (Obtener carne)</Spanish>
+            <Italian>Eviscera animale (Raccogli carne)</Italian>
+            <Polish>Wypatrosz zwierzę (Zdobądź mięso)</Polish>
+            <Portuguese>Limpar animal no campo (Coletar carne)</Portuguese>
+            <Russian>Разделать животное (Добыть мясо)</Russian>
+            <German>Tier aufbrechen (Fleisch gewinnen)</German>
+            <Korean>동물 해체 (고기 채집)</Korean>
+            <Japanese>動物を解体する（肉を採取）</Japanese>
+            <Chinese>現場處理動物（採集肉類）</Chinese>
+            <Chinesesimp>现场处理动物（采集肉类）</Chinesesimp>
+            <Turkish>Hayvanı yüz ve temizle (Et topla)</Turkish>
         </Key>
         <Key ID="STR_MISERY_Field_Dress_Name">
             <English>Field dressing</English>
