@@ -1,0 +1,18 @@
+Copyright (C) 2026 John "TenuredCLOUD" Shepherd
+
+Author: TenuredCLOUD
+License: GNU General Public License v2 (or later) - the same terms as
+          Misery itself. A copy of the license is in /LICENSE.txt at the
+          root of this repository.
+
+These icon renders are either in-game screenshots taken of ported Sketchfab assets, or custom-made renders by Misery contributors.
+
+Some of these renders are based on models ported from Sketchfab. Those models remain under their own licenses (typically Creative Commons Attribution 4.0 International). The original author, source link, and license for each model are documented in the LICENSE.txt file alongside the model in /addons/assets/data/models/.
+
+These icon renders are not to be confused with the Arma 3 assets inside the a3 icon folder, those assets are Bohemia Interactive intellectual property and are covered by the separate LICENSE.txt in that folder.
+
+Contributors to this folder:
+
+- TenuredCLOUD (https://github.com/TenuredCLOUD)
+- Isaac (https://github.com/WoahIsaac)
+- Marko "ReasonUNKNOWN" Ristić [razlognepoznat] (https://github.com/RZNUNKNWN)

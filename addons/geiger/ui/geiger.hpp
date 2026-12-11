@@ -18,8 +18,19 @@ class CLASS(geiger_ui) {
     class Controls {
         class CLASS(geiger_readings): RscText {
             idc = 1000;
-            x = 43.5 * GUI_GRID_W + GUI_GRID_X;
-            y = 23 * GUI_GRID_H + GUI_GRID_Y;
+            x = 43 * GUI_GRID_W + GUI_GRID_X;
+            y = 24.6 * GUI_GRID_H + GUI_GRID_Y;
+            w = 4.5 * GUI_GRID_W;
+            h = 1 * GUI_GRID_H;
+            colorText[] = {0,0,0,0.5};
+            font = UI_MACRO_FONT;
+            sizeEx = UI_MACRO_TEXTSIZEBIG;
+        };
+        class CLASS(geiger_measure): RscText {
+            idc = -1;
+            text = "µSv/h";
+            x = 45.5 * GUI_GRID_W + GUI_GRID_X;
+            y = 25.5 * GUI_GRID_H + GUI_GRID_Y;
             w = 4.5 * GUI_GRID_W;
             h = 1 * GUI_GRID_H;
             colorText[] = {0,0,0,0.5};
@@ -28,4 +39,3 @@ class CLASS(geiger_ui) {
         };
     };
 };
-

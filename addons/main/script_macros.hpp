@@ -437,16 +437,16 @@ QEGVAR(animations,candybar)
 [QUOTE(rvg_milk), QCLASS(powderedMilk)], \
 [QUOTE(rvg_rice), QCLASS(rice)], \
 [QUOTE(rvg_rustyCan), QCLASS(bakedBeans)], \
-[QUOTE(rvg_Rabbit_Meat), QCLASS(rawMeat)], \
-[QUOTE(rvg_Rabbit_Meat_Cooked), QCLASS(cookedMeat)], \
-[QUOTE(rvg_Chicken_Meat), QCLASS(rawMeat)], \
-[QUOTE(rvg_Chicken_Meat_Cooked), QCLASS(cookedMeat)], \
-[QUOTE(rvg_Sheep_Meat), QCLASS(rawMeat)], \
-[QUOTE(rvg_Sheep_Meat_Cooked), QCLASS(cookedMeat)], \
-[QUOTE(rvg_Boar_Meat), QCLASS(rawMeat)], \
-[QUOTE(rvg_Boar_Meat_Cooked), QCLASS(cookedMeat)], \
-[QUOTE(rvg_Buffalo_Meat), QCLASS(rawMeat)], \
-[QUOTE(rvg_Buffalo_Meat_Cooked), QCLASS(cookedMeat)], \
+[QUOTE(rvg_Rabbit_Meat), QCLASS(rawRabbit)], \
+[QUOTE(rvg_Rabbit_Meat_Cooked), QCLASS(cookedRabbit)], \
+[QUOTE(rvg_Chicken_Meat), QCLASS(rawChicken)], \
+[QUOTE(rvg_Chicken_Meat_Cooked), QCLASS(cookedChicken)], \
+[QUOTE(rvg_Sheep_Meat), QCLASS(rawMutton)], \
+[QUOTE(rvg_Sheep_Meat_Cooked), QCLASS(cookedMutton)], \
+[QUOTE(rvg_Boar_Meat), QCLASS(rawPork)], \
+[QUOTE(rvg_Boar_Meat_Cooked), QCLASS(cookedPork)], \
+[QUOTE(rvg_Buffalo_Meat), QCLASS(rawBushmeat)], \
+[QUOTE(rvg_Buffalo_Meat_Cooked), QCLASS(cookedBushmeat)], \
 [QUOTE(rvg_spirit), QCLASS(soda_2)], \
 [QUOTE(rvg_franta), QCLASS(soda_1)], \
 [QUOTE(rvg_plasticBottle), QCLASS(waterBottle_Dirty)], \
@@ -515,6 +515,7 @@ QEGVAR(animations,candybar)
 #define UI_MACRO_COLINC (UI_MACRO_BUTTON_W + UI_MACRO_SPACE)
 #define UI_MACRO_ROWINC (UI_MACRO_BUTTON_H + UI_MACRO_SPACE)
 #define UI_MACRO_TEXTSIZE 0.7 * GUI_GRID_H
+#define UI_MACRO_TEXTSIZEBIG 1 * GUI_GRID_H
 #define UI_MACRO_FONT "PuristaMedium"
 #define UI_MACRO_BUTTON_COLOR "#(argb,8,8,3)color(1,1,1,1)"
 #define UI_MACRO_BUTTON_COLOR0 "#(argb,8,8,3)color(1,1,1,0)"

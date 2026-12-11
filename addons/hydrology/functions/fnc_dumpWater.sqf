@@ -23,6 +23,14 @@ private _dumpData = [
     [QCLASS(waterBottle_Purified), QCLASS(waterBottle_Empty)],
     [QCLASS(waterBottle_Clean), QCLASS(waterBottle_Empty)],
     [QCLASS(waterBottle_Dirty), QCLASS(waterBottle_Empty)],
+    // Beer bottles
+    [QCLASS(wolfBeer_Purified), QCLASS(wolfBeer_Empty)],
+    [QCLASS(wolfBeer_Clean), QCLASS(wolfBeer_Empty)],
+    [QCLASS(wolfBeer_Dirty), QCLASS(wolfBeer_Empty)],
+    // Vodka bottles
+    [QCLASS(vodka_Purified), QCLASS(vodka_Empty)],
+    [QCLASS(vodka_Clean), QCLASS(vodka_Empty)],
+    [QCLASS(vodka_Dirty), QCLASS(vodka_Empty)],
     // Canisters
     [QCLASS(waterJerryCan_Purified), QCLASS(waterJerryCan_Empty)],
     [QCLASS(waterJerryCan_Clean), QCLASS(waterJerryCan_Empty)],
