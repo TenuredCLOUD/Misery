@@ -193,32 +193,6 @@ class CfgMagazines {
         scope = 2;
     };
 
-    class CLASS(chainsaw): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        CLASSACE(asItem) = 1;
-        CLASSACE(isTool) = 1;
-        count = 25;
-        descriptionShort = CSTRING(Chainsaw_Description);
-        displayName = CSTRING(Chainsaw_DisplayName);
-        mass = 100;
-        model = QPATHTOF(data\models\chainsaw\chainsaw.p3d);
-        picture = QPATHTOF(data\icons\chainsaw_ca.paa);
-        scope = 2;
-    };
-
-    class CLASS(sawFuel): CLASS(FakeMagazine) {
-        CLASSACE(disableRepacking) = 1;
-        CLASSACE(asItem) = 1;
-        CLASSACE(isTool) = 1;
-        count = 100;
-        descriptionShort = CSTRING(SawFuel_Description);
-        displayName = CSTRING(SawFuel_DisplayName);
-        mass = 10;
-        model = "a3\structures_f\items\vessels\canisteroil_f.p3d";
-        picture = QPATHTOF(data\icons\a3\sawfuel_ca.paa);
-        scope = 2;
-    };
-
     class CLASS(autoBattery): CLASS(FakeMagazine) {
         CLASSACE(disableRepacking) = 1;
         CLASSACE(asItem) = 1;

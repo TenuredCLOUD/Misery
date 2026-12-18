@@ -1,2 +1,4 @@
 PREP(dash);
-PREP(swapItems);
+PREP(punchHit);
+PREP(registerHitEvents);
+PREP(swingHit);

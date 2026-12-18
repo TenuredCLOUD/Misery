@@ -14,13 +14,13 @@
  *
 */
 
-[ACE_player] call EFUNC(common,nearTree) params ["_found", "_nearestTree", "_damaged", "_hasAxe", "_hasSaw"];
+[ACE_player] call EFUNC(common,nearTree) params ["_found", "_nearestTree", "_damaged", "_hasAxe"];
 
 if !(_found) exitWith {
     [QEGVAR(common,tileText), format [localize LSTRING(NearFoliage)]] call CBA_fnc_localEvent;
 };
 
-if (GVAR(digPositions) findIf {_x distance getPosATL ACE_player < 2.5} isNotEqualTo -1) exitWith {
+if (GVAR(digPositions) findIf {_x distance getPosWorld ACE_player < 2.5} isNotEqualTo -1) exitWith {
     [QEGVAR(common,tileText), localize LSTRING(AreaDug)] call CBA_fnc_localEvent;
 };
 
@@ -31,12 +31,12 @@ if (currentWeapon ACE_player isNotEqualTo "") then {
 };
 
 [localize LSTRING(DiggingWorms),
-15,
-{[ACE_player] call EFUNC(common,nearTree) params ["_found", "", "", "", ""]; _found},
+10,
+{[ACE_player] call EFUNC(common,nearTree) params ["_found", "", "", ""]; _found},
 {
     if ([70] call EFUNC(common,rollChance)) then {
         [QEGVAR(common,tileText), localize LSTRING(FoundWorms)] call CBA_fnc_localEvent;
-        [ACE_player, QCLASS(worms)] call CBA_fnc_addItem;
+        [ACE_player, QCLASS(worm)] call CBA_fnc_addItem;
     } else {
         [QEGVAR(common,tileText), localize LSTRING(FoundNothing)] call CBA_fnc_localEvent;
     };

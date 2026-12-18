@@ -9,7 +9,6 @@
     QCLASS(battery), \
     QCLASS(amethyst), \
     QCLASS(antidote), \
-    QCLASS(anvilHammer), \
     QCLASS(bakedBeans), \
     QCLASS(rice), \
     QCLASS(coffeeRation), \
@@ -30,7 +29,6 @@
     QCLASS(canteen_Empty), \
     QCLASS(cbrn_parts), \
     QCLASS(cereal), \
-    QCLASS(chainsaw_Empty), \
     QCLASS(haloperidol), \
     QCLASS(handycam), \
     QCLASS(coalOre), \

@@ -20,7 +20,7 @@ if (GVAR(specimensEnabled)) then {
         },
         {
             params ["_target", "_player"];
-            !alive _target && [[MACRO_KNIVES]] call EFUNC(common,hasItem);
+            !alive _target && [[MACRO_EDGED_TOOLS]] call EFUNC(common,hasItem);
         },
         {},
         ["_target", "_player"],

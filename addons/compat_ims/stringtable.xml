@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="MISERY">
     <Package name="Compat_IMS">
+        <Key ID="STR_MISERY_Compat_IMS_AnvilHammer_Description">
+            <English>Old striking hammer, has some good weight to it</English>
+            <Czech>Staré kladivo, má dobrou váhu</Czech>
+            <French>Vieux marteau de frappe, assez lourd</French>
+            <Spanish>Martillo antiguo, tiene buen peso</Spanish>
+            <Italian>Vecchio martello, ha un bel peso</Italian>
+            <Polish>Stary młotek, ma słuszną wagę</Polish>
+            <Portuguese>Martelo antigo, tem um bom peso</Portuguese>
+            <Russian>Старый молоток, ощутимо тяжелый</Russian>
+            <German>Alter Schlaghammer, hat ein gutes Gewicht</German>
+            <Korean>오래된 둔기용 망치, 묵직한 무게감이 느껴집니다</Korean>
+            <Japanese>古い金槌。しっかりと重みがある</Japanese>
+            <Chinese>老舊的鍛造錘，分量十足</Chinese>
+            <Chinesesimp>老旧的锻造锤，分量十足</Chinesesimp>
+            <Turkish>Eski vurma çekici, oldukça ağır</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Compat_IMS_AnvilHammer_DisplayName">
+            <English>Striking Hammer</English>
+            <Czech>Ploché kladivo</Czech>
+            <French>Marteau de frappe</French>
+            <Spanish>Martello de golpe</Spanish>
+            <Italian>Martello battente</Italian>
+            <Polish>Młotek do uderzania</Polish>
+            <Portuguese>Martelo de golpe</Portuguese>
+            <Russian>Кувалда</Russian>
+            <German>Schlaghammer</German>
+            <Korean>스트라이킹 해머</Korean>
+            <Japanese>打撃ハンマー</Japanese>
+            <Chinese>敲擊錘</Chinese>
+            <Chinesesimp>敲击锤</Chinesesimp>
+            <Turkish>Vurmalı Çekiç</Turkish>
+        </Key>
         <Key ID="STR_MISERY_Compat_IMS_Component">
             <English>Compat IMS</English>
             <Czech>Kompatibilní s IMS</Czech>
@@ -16,38 +48,6 @@
             <Chinese>相容 IMS</Chinese>
             <Chinesesimp>兼容 IMS</Chinesesimp>
             <Turkish>IMS Uyumlu</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Compat_IMS_SwapEnabled">
-            <English>Enable Item Swapping</English>
-            <Czech>Povolit výměnu předmětů</Czech>
-            <French>Activer l'échange d'objets</French>
-            <Spanish>Habilitar intercambio de objetos</Spanish>
-            <Italian>Abilita scambio oggetti</Italian>
-            <Polish>Włącz wymianę przedmiotów</Polish>
-            <Portuguese>Ativar troca de itens</Portuguese>
-            <Russian>Включить замену предметов</Russian>
-            <German>Gegenstandstausch aktivieren</German>
-            <Korean>아이템 교체 활성화</Korean>
-            <Japanese>アイテムの交換を有効化</Japanese>
-            <Chinese>啟用物品替換</Chinese>
-            <Chinesesimp>启用物品替换</Chinesesimp>
-            <Turkish>Eşya Takasını Etkinleştir</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Compat_IMS_SwapEnabledDesc">
-            <English>Automatically converts items from Misery to IMS melee items</English>
-            <Czech>Automaticky převádí předměty z Misery na blízko zbraně IMS</Czech>
-            <French>Convertit automatiquement les objets de Misery en armes de mêlée IMS</French>
-            <Spanish>Convierte automáticamente objetos de Misery en armas cuerpo a cuerpo de IMS</Spanish>
-            <Italian>Converte automaticamente gli oggetti da Misery in armi da mischia IMS</Italian>
-            <Polish>Automatycznie zamienia przedmioty z Misery na broń białą IMS</Polish>
-            <Portuguese>Converte automaticamente itens do Misery em armas de combate corpo a corpo do IMS</Portuguese>
-            <Russian>Автоматически конвертирует предметы из Misery в ближнее оружие IMS</Russian>
-            <German>Konvertiert Gegenstände aus Misery automatisch in IMS-Nahkampfwaffen</German>
-            <Korean>Misery의 아이템을 IMS 근접 무기로 자동 변환합니다</Korean>
-            <Japanese>MiseryのアイテムをIMS近接武器に自動的に変換します</Japanese>
-            <Chinese>自動將 Misery 物品轉換為 IMS 近戰武器</Chinese>
-            <Chinesesimp>自动将 Misery 物品转换为 IMS 近战武器</Chinesesimp>
-            <Turkish>Misery eşyalarını otomatik olarak IMS yakın dövüş silahlarına dönüştürür</Turkish>
         </Key>
     </Package>
 </Project>

@@ -268,14 +268,15 @@ QCLASSACE(EntrenchingTool), \
 "tsp_meleeWeapon_mpl50_dave", \
 "tsp_meleeWeapon_mpl50", \
 "Shovel_Russian", \
-"Shovel_Russian_Rotated"
+"Shovel_Russian_Rotated", \
+"tsp_meleeWeapon_etool"
 
-// Knifes
-#define MACRO_KNIVES \
-QCLASS(guttingKnife), \
+// Sharp tools
+#define MACRO_EDGED_TOOLS \
 "Weap_melee_knife", \
 "Knife_kukri", \
 "Knife_m3", \
+"Knife_m3_r", \
 "UNSC_Knife", \
 "UNSC_Knife_reversed", \
 "WBK_survival_weapon_4", \
@@ -288,29 +289,21 @@ QCLASS(guttingKnife), \
 "tsp_meleeWeapon_m9", \
 "tsp_meleeWeapon_okc", \
 "tsp_meleeWeapon_socp", \
-"tsp_meleeWeapon_sog" \
-
-//Hammers
-#define MACRO_ANVIL_HAMMERS \
-    QCLASS(craftingHammer), \
-    QCLASS(anvilHammer), \
-    QUOTE(WBK_SmallHammer)
-
-// IMS melee weapons conversion
-#define MACRO_IMS_COMPAT [ \
-    [QCLASS(guttingKnife), QUOTE(Knife_m3)], \
-    [QCLASS(woodaxe), QUOTE(WBK_axe)], \
-    [QCLASS(sledgehammer), QUOTE(WBK_survival_weapon_2)], \
-    [QCLASS(craftingHammer), QUOTE(WBK_SmallHammer)], \
-    [QCLASS(anvilHammer), QUOTE(WBK_SmallHammer)] \
-]
-
-// TSP melee weapons conversion
-#define MACRO_TSP_COMPAT [ \
-    [QCLASS(guttingKnife), QUOTE(tsp_meleeWeapon_kabar)], \
-    [QCLASS(woodaxe), QUOTE(tsp_meleeWeapon_splittingaxe)], \
-    [QCLASS(sledgehammer), QUOTE(tsp_meleeWeapon_sledge_black)] \
-]
+"tsp_meleeWeapon_sog", \
+"tsp_meleeWeapon_saber", \
+"Sashka_Russian", \
+"PHEN_meleeWeapon_fireaxe", \
+"PHEN_GuberAxe", \
+"WBK_axe", \
+"IceAxe", \
+"WBK_Katana", \
+"Weap_melee_knife", \
+"Knife_kukri", \
+"WBK_craftedAxe", \
+"WBK_pipeStyledSword", \
+"PHEN_meleeWeapon_splittingaxe", \
+"WBK_brush_axe", \
+"Axe"
 
 // Axes
 #define MACRO_AXES \
@@ -320,7 +313,10 @@ QCLASS(guttingKnife), \
 "FireAxe", \
 "Axe", \
 "tsp_meleeWeapon_splittingaxe", \
-"tsp_meleeWeapon_fireaxe"
+"tsp_meleeWeapon_fireaxe", \
+"PHEN_meleeWeapon_splittingaxe", \
+"PHEN_meleeWeapon_fireaxe", \
+"PHEN_GuberAxe"
 
 // Fire crafting
 #define MACRO_FIRETYPES "MetalBarrel_burning_F", "Land_Campfire_F", "Campfire_burning_F", "Land_FirePlace_F", "FirePlace_burning_F"

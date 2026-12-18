@@ -19,7 +19,7 @@
 params [["_unit", ACE_player], ["_type", 1], ["_maxDistance", 1.5]];
 
 private _unitPos = eyePos _unit;
-private _unitDir = eyeDirection _unit;
+private _unitDir = getCameraViewDirection _unit;
 private _endPos = _unitPos vectorAdd (_unitDir vectorMultiply _maxDistance);
 
 private _intersections = lineIntersectsSurfaces [_unitPos, _endPos, _unit, objNull, true, -1, "GEOM", "NONE"];
