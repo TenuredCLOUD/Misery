@@ -18,20 +18,6 @@ class CfgWeapons {
         };
     };
 
-    class CLASS(fishingPole): CLASS(ItemCore) {
-        CLASSACE(isTool) = 1;
-        displayName = CSTRING(FishingPole_DisplayName);
-        descriptionShort = CSTRING(FishingPole_Description);
-        picture = QPATHTOF(data\icons\fishingrod_ca.paa);
-        model = QPATHTOF(data\models\fishing\fishingRod.p3d);
-        scope = 2;
-        scopeCurator = 2;
-
-        class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 15;
-        };
-    };
-
     class CLASS(worm): CLASS(ItemCore) {
         displayName = CSTRING(Worm_DisplayName);
         descriptionShort = CSTRING(Worm_Description);
@@ -1525,20 +1511,6 @@ class CfgWeapons {
         };
     };
 
-    class CLASS(chainsaw_Empty): CLASS(ItemCore) {
-        CLASSACE(isTool) = 1;
-        displayName = CSTRING(ChainsawEmpty_DisplayName);
-        descriptionShort = CSTRING(ChainsawEmpty_Description);
-        picture = QPATHTOF(data\icons\chainsaw_ca.paa);
-        model = QPATHTOF(data\models\chainsaw\chainsaw.p3d);
-        scope = 2;
-        scopeCurator = 2;
-
-        class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 100;
-        };
-    };
-
     class CLASS(woodplank): CLASS(ItemCore) {
         CLASSACE(isTool) = 1;
         displayName = CSTRING(WoodPlank_DisplayName);
@@ -1596,20 +1568,6 @@ class CfgWeapons {
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
             mass = 225;
-        };
-    };
-
-    class CLASS(anvilHammer): CLASS(ItemCore) {
-        CLASSACE(isTool) = 1;
-        displayName = CSTRING(AnvilHammer_DisplayName);
-        descriptionShort = CSTRING(AnvilHammer_Description);
-        picture = QPATHTOF(data\icons\anvilhammer_ca.paa);
-        model = QPATHTOF(data\models\anvilhammer\anvilhammer.p3d);
-        scope = 2;
-        scopeCurator = 2;
-
-        class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 35;
         };
     };
 
@@ -1745,8 +1703,18 @@ class CfgWeapons {
     class CLASS(stoneChunk): CLASS(ItemCore) {
         displayName = CSTRING(StoneChunk_DisplayName);
         descriptionShort = CSTRING(StoneChunk_Description);
-        model = "a3\weapons_f\ammo\stone_2.p3d";
+        model = QPATHTOF(data\models\mining\piece.p3d);
         picture = QPATHTOF(data\icons\stonepieces_ca.paa);
+
+        hiddenSelections[] = {"camo1", "camo2"};
+        hiddenSelectionsTextures[] = {
+            QPATHTOF(data\models\mining\textures\ore_iron_rock_co.paa),
+            QPATHTOF(data\models\mining\textures\ore_iron_rock_co.paa)
+        };
+        hiddenSelectionsMaterials[] = {
+            QPATHTOF(data\models\mining\material\rock.rvmat),
+            QPATHTOF(data\models\mining\material\rock.rvmat)
+        };
         scope = 2;
         scopeCurator = 2;
 

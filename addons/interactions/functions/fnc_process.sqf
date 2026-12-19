@@ -42,7 +42,7 @@ if (_maskBlocksUse && {(_gasMask > 0 || _scba > 0)}) exitWith {
     [QEGVAR(common,tileText), [localize LSTRING(MaskEquipped)]] call CBA_fnc_localEvent;
 };
 
-if (_requiresCanOpener && {((items ACE_player + magazines ACE_player) findIf {_x in [MACRO_CANTOOLS]}) isEqualTo -1 && !(currentWeapon ACE_player in [MACRO_KNIVES])}) exitWith {
+if (_requiresCanOpener && {!(([[MACRO_CANTOOLS]] call EFUNC(common,hasItem)) || ([[MACRO_EDGED_TOOLS]] call EFUNC(common,hasItem)))}) exitWith {
     [QEGVAR(common,tileText), [localize LSTRING(MissingTools)]] call CBA_fnc_localEvent;
 };
 

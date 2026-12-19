@@ -119,6 +119,20 @@ private _meatData = switch (true) do {
 
 _meatData params ["_meatCount", "_meatType", "_duration"];
 
+private _heldWeapon = currentWeapon ACE_player;
+
+private _hasKnife = if (_heldWeapon in [MACRO_EDGED_TOOLS]) then {
+    _heldWeapon in [MACRO_KNIVES]
+} else {
+    [[MACRO_KNIVES]] call EFUNC(common,hasItem)
+};
+
+private _meatYield = if (_hasKnife) then {
+    _meatCount + round (random 1)
+} else {
+    ceil (_meatCount / 2)
+};
+
 _animal setVariable [QGVAR(slicing), true, false];
 
 private _sliceStep = {
@@ -143,15 +157,15 @@ private _sliceStep = {
 
 [localize LSTRING(Start),
 _duration,
-{_isNear},
+{true},
 {
     params ["_args"];
-    _args params ["_animal", "_meatCount", "_meatType"];
+    _args params ["_animal", "_meatYield", "_meatType"];
 
     [ACE_player, "", 1] call ACEFUNC(common,doAnimation);
     _animal setVariable [QGVAR(slicing), nil, false];
 
-    for "_i" from 1 to (_meatCount + round (random 1)) do {
+    for "_i" from 1 to _meatYield do {
         [ACE_player, _meatType, true] call CBA_fnc_addItem;
     };
 
@@ -171,7 +185,7 @@ _duration,
     // Reset processing
     _animal setVariable [QGVAR(fieldDressing), nil, true];
 },
-[_animal, _meatCount, _meatType],
+[_animal, _meatYield, _meatType],
 true,
 true,
 true

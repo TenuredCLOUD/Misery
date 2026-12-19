@@ -14,7 +14,7 @@ if (GVAR(enabled)) then {
         },
         {
             params ["_target", "_player"];
-            !alive _target && [[MACRO_KNIVES]] call EFUNC(common,hasItem);
+            !alive _target && currentWeapon ACE_player in [MACRO_EDGED_TOOLS];
         },
         {},
         ["_target", "_player"],

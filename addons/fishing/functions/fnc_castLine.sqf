@@ -52,14 +52,13 @@ ctrlSetText [1001, localize LSTRING(LineCast)];
         _handle call CBA_fnc_removePerFrameHandler;
     };
 
-    if !([] call FUNC(hasGear)) exitWith {
-        [QEGVAR(common,tileText), localize LSTRING(LostGear)] call CBA_fnc_localEvent;
+    if (currentWeapon ACE_player isNotEqualTo QCLASS(fishingPole)) exitWith {
         [] call FUNC(exit);
         _handle call CBA_fnc_removePerFrameHandler;
     };
 
-    if !([] call FUNC(canFish)) exitWith {
-        [QEGVAR(common,tileText), localize LSTRING(MovedAway)] call CBA_fnc_localEvent;
+    if !([] call FUNC(hasGear)) exitWith {
+        [QEGVAR(common,tileText), localize LSTRING(LostGear)] call CBA_fnc_localEvent;
         [] call FUNC(exit);
         _handle call CBA_fnc_removePerFrameHandler;
     };
@@ -82,22 +81,7 @@ ctrlSetText [1001, localize LSTRING(LineCast)];
 
     if (GVAR(lineTension) > 0.95) then {
         [QEGVAR(common,tileText), localize LSTRING(BrokenLine)] call CBA_fnc_localEvent;
-        private _randomGearLoss = round selectRandom [1, 2, 3];
-        switch (true) do {
-            case (_randomGearLoss isEqualTo 1): {
-                [ACE_player, QCLASS(worms)] call CBA_fnc_removeItem;
-            };
-            case (_randomGearLoss isEqualTo 2): {
-                {
-                [ACE_player, _x] call CBA_fnc_removeItem;
-                } forEach [QCLASS(fishhook), QCLASS(worms)];
-            };
-            case (_randomGearLoss isEqualTo 3): {
-                {
-                [ACE_player, _x] call CBA_fnc_removeItem;
-                } forEach [QCLASS(fishingSpool), QCLASS(fishhook), QCLASS(worms)];
-            };
-        };
+        [1] call FUNC(consumeBait);
         [] call FUNC(exit);
         _handle call CBA_fnc_removePerFrameHandler;
     };

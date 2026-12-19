@@ -33,38 +33,6 @@
             <Chinesesimp>这个区域已经搜索过了...</Chinesesimp>
             <Turkish>Bu alan zaten arandı...</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Forestry_ChainsawFull">
-            <English>Your chainsaw is already full of fuel...</English>
-            <Czech>Vaše motorová pila je již plná paliva...</Czech>
-            <French>Votre tronçonneuse est déjà pleine de carburant...</French>
-            <Spanish>Tu motosierra ya está llena de combustible...</Spanish>
-            <Italian>La tua motosega è già piena di carburante...</Italian>
-            <Polish>Twoja piła mechaniczna ma już pełny bak...</Polish>
-            <Portuguese>Sua motosserra já está cheia de combustível...</Portuguese>
-            <Russian>Ваша бензопила уже заправлена...</Russian>
-            <German>Deine Kettensäge ist bereits vollgetankt...</German>
-            <Korean>전기톱에 연료가 이미 가득 차 있습니다...</Korean>
-            <Japanese>チェーンソーはすでに燃料でいっぱいです...</Japanese>
-            <Chinese>你的鏈鋸已經裝滿燃料了...</Chinese>
-            <Chinesesimp>你的链锯已经装满燃料了...</Chinesesimp>
-            <Turkish>Motorlu testerenizin yakıtı zaten dolu...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_ChopDown">
-            <English>Chop down</English>
-            <Czech>Posekat</Czech>
-            <French>Abattre</French>
-            <Spanish>Talar</Spanish>
-            <Italian>Abbatti</Italian>
-            <Polish>Rąbać</Polish>
-            <Portuguese>Derrubar</Portuguese>
-            <Russian>Срубить</Russian>
-            <German>Fällen</German>
-            <Korean>베어내기</Korean>
-            <Japanese>切り倒す</Japanese>
-            <Chinese>砍倒</Chinese>
-            <Chinesesimp>砍倒</Chinesesimp>
-            <Turkish>Kesip devir</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Forestry_ChoppingLog">
             <English>Chopping log...</English>
             <Czech>Sekání polena...</Czech>
@@ -80,22 +48,6 @@
             <Chinese>正在劈原木...</Chinese>
             <Chinesesimp>正在劈原木...</Chinesesimp>
             <Turkish>Kütük kesiliyor...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_ChoppingProgress">
-            <English>Chopping wood...</English>
-            <Czech>Sekání dřeva...</Czech>
-            <French>Coupe du bois...</French>
-            <Spanish>Picando madera...</Spanish>
-            <Italian>Tagliando la legna...</Italian>
-            <Polish>Rąbanie drewna...</Polish>
-            <Portuguese>Cortando madeira...</Portuguese>
-            <Russian>Рубка дров...</Russian>
-            <German>Holzhacken...</German>
-            <Korean>장작 패는 중...</Korean>
-            <Japanese>薪を割っています...</Japanese>
-            <Chinese>正在砍木頭...</Chinese>
-            <Chinesesimp>正在砍木头...</Chinesesimp>
-            <Turkish>Odun kesiliyor...</Turkish>
         </Key>
         <Key ID="STR_MISERY_Forestry_ChoppingWood">
             <English>Chopping Wood</English>
@@ -192,22 +144,6 @@
             <Chinese>林業 / 野外生存</Chinese>
             <Chinesesimp>林业 / 野外生存</Chinesesimp>
             <Turkish>Ormancılık</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_CutDown">
-            <English>Cut down</English>
-            <Czech>Uříznout</Czech>
-            <French>Couper</French>
-            <Spanish>Cortar</Spanish>
-            <Italian>Taglia</Italian>
-            <Polish>Ściąć</Polish>
-            <Portuguese>Cortar</Portuguese>
-            <Russian>Срезать</Russian>
-            <German>Abschneiden</German>
-            <Korean>잘라내기</Korean>
-            <Japanese>切り取る</Japanese>
-            <Chinese>割下</Chinese>
-            <Chinesesimp>割下</Chinesesimp>
-            <Turkish>Kes</Turkish>
         </Key>
         <Key ID="STR_MISERY_Forestry_DeadGathered">
             <English>This tree's dead wood has been gathered. The remaining wood can be gathered by cutting it down...</English>
@@ -369,22 +305,6 @@
             <Chinesesimp>你发现了一些蠕虫...</Chinesesimp>
             <Turkish>Biraz solucan buldun...</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Forestry_FuelStatusFull">
-            <English>Chainsaw is full of fuel...</English>
-            <Czech>Motorová pila je plná paliva...</Czech>
-            <French>La tronçonneuse est pleine de carburant...</French>
-            <Spanish>La motosierra está llena de combustible...</Spanish>
-            <Italian>La motosega è piena di carburante...</Italian>
-            <Polish>Piła mechaniczna jest zatankowana do pełna...</Polish>
-            <Portuguese>A motosserra está cheia de combustível...</Portuguese>
-            <Russian>Бензопила полностью заправлена...</Russian>
-            <German>Die Kettensäge ist vollgetankt...</German>
-            <Korean>전기톱에 연료가 가득 찼습니다...</Korean>
-            <Japanese>チェーンソーの燃料が満タンです...</Japanese>
-            <Chinese>鏈鋸已裝滿燃料...</Chinese>
-            <Chinesesimp>链锯已装满燃料...</Chinesesimp>
-            <Turkish>Motorlu testerenin yakıtı dolu...</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Forestry_GatheringProgress">
             <English>Gathering wood...</English>
             <Czech>Sběr dřeva...</Czech>
@@ -433,22 +353,6 @@
             <Chinesesimp>你需要靠近一棵树才能寻找引火物...</Chinesesimp>
             <Turkish>Kav aramak için bir ağacın yanında olmalısınız...</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Forestry_NeedTreeChopping">
-            <English>You need to be near a tree to start chopping wood...</English>
-            <Czech>K sekání dřeva musíte být u stromu...</Czech>
-            <French>Vous devez être près d'un arbre pour commencer à couper du bois...</French>
-            <Spanish>Necesitas estar cerca de un árbol para empezar a picar madera...</Spanish>
-            <Italian>Devi essere vicino a un albero per iniziare a tagliare la legna...</Italian>
-            <Polish>Musisz być blisko drzewa, aby zacząć rąbać drewno...</Polish>
-            <Portuguese>Você precisa estar perto de uma árvore para começar a cortar madeira...</Portuguese>
-            <Russian>Чтобы начать рубить дрова, нужно быть рядом с деревом...</Russian>
-            <German>Du musst in der Nähe eines Baumes sein, um mit dem Holzhacken zu beginnen...</German>
-            <Korean>장작을 패려면 나무 근처에 있어야 합니다...</Korean>
-            <Japanese>薪割りを始めるには木の近くにいる必要があります...</Japanese>
-            <Chinese>你需要靠近一棵樹才能開始砍木頭...</Chinese>
-            <Chinesesimp>你需要靠近一棵树才能开始砍木头...</Chinesesimp>
-            <Turkish>Odun kesmeye başlamak için bir ağacın yanında olmalısınız...</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Forestry_NeedTreeGathering">
             <English>You need to be near a tree to gather wood...</English>
             <Czech>Ke sběru dřeva musíte být u stromu...</Czech>
@@ -465,72 +369,8 @@
             <Chinesesimp>你需要靠近一棵树才能采集木材...</Chinesesimp>
             <Turkish>Odun toplamak için bir ağacın yanında olmalısınız...</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Forestry_NeedTreeSawing">
-            <English>You need to be near a tree to start cutting wood...</English>
-            <Czech>K řezání dřeva musíte být u stromu...</Czech>
-            <French>Vous devez être près d'un arbre pour commencer à couper du bois...</French>
-            <Spanish>Necesitas estar cerca de un árbol para empezar a cortar madera...</Spanish>
-            <Italian>Devi essere vicino a un albero per iniziare a segare la legna...</Italian>
-            <Polish>Musisz być blisko drzewa, aby zacząć ciąć drewno...</Polish>
-            <Portuguese>Você precisa estar perto de uma árvore para começar a cortar madeira...</Portuguese>
-            <Russian>Чтобы начать пилить дрова, нужно быть рядом с деревом...</Russian>
-            <German>Du musst in der Nähe eines Baumes sein, um mit dem Holzschneiden zu beginnen...</German>
-            <Korean>목재를 자르려면 나무 근처에 있어야 합니다...</Korean>
-            <Japanese>木を切り始めるには木の近くにいる必要があります...</Japanese>
-            <Chinese>你需要靠近一棵樹才能開始鋸木頭...</Chinese>
-            <Chinesesimp>你需要靠近一棵树才能开始锯木头...</Chinesesimp>
-            <Turkish>Odun kesmeye başlamak için bir ağacın yanında olmalısınız...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_NoAxeForWoodNoti">
-            <English>You don't have an Axe to chop any wood...</English>
-            <Czech>Nemáš sekeru na štípání dřeva...</Czech>
-            <French>Vous n'avez pas de hache pour couper du bois...</French>
-            <Spanish>No tienes un hacha para cortar madera...</Spanish>
-            <Italian>Non hai un'ascia per tagliare la legna...</Italian>
-            <Polish>Nie masz siekiery do rąbania drewna...</Polish>
-            <Portuguese>Você não tem um machado para cortar madeira...</Portuguese>
-            <Russian>У вас нет топора, чтобы рубить дрова...</Russian>
-            <German>Du hast keine Axt, um Holz zu hacken...</German>
-            <Korean>나무를 자를 도끼가 없는데...</Korean>
-            <Japanese>薪を割る斧がないじゃないか...。</Japanese>
-            <Chinese>你沒有可以砍木頭的斧頭...</Chinese>
-            <Chinesesimp>你没有可以砍木头的斧头...</Chinesesimp>
-            <Turkish>Odun kesmek için baltan yok.</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_NoChainsaw">
-            <English>You don't have a chainsaw...</English>
-            <Czech>Nemáte motorovou pilu...</Czech>
-            <French>Vous n'avez pas de tronçonneuse...</French>
-            <Spanish>No tienes una motosierra...</Spanish>
-            <Italian>Non hai una motosega...</Italian>
-            <Polish>Nie masz piły mechanicznej...</Polish>
-            <Portuguese>Você não tem uma motosserra...</Portuguese>
-            <Russian>У вас нет бензопилы...</Russian>
-            <German>Du hast keine Kettensäge...</German>
-            <Korean>전기톱이 없습니다...</Korean>
-            <Japanese>チェーンソーを持っていません...</Japanese>
-            <Chinese>你沒有鏈鋸...</Chinese>
-            <Chinesesimp>你没有链锯...</Chinesesimp>
-            <Turkish>Motorlu testereniz yok...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_NoFuel">
-            <English>You have no more fuel...</English>
-            <Czech>Nemáte žádné další palivo...</Czech>
-            <French>Vous n'avez plus de carburant...</French>
-            <Spanish>No tienes más combustible...</Spanish>
-            <Italian>Non hai più carburante...</Italian>
-            <Polish>Nie masz już więcej paliwa...</Polish>
-            <Portuguese>Você não tem mais combustível...</Portuguese>
-            <Russian>У вас больше нет топлива...</Russian>
-            <German>Du hast keinen Kraftstoff mehr...</German>
-            <Korean>연료가 더 이상 없습니다...</Korean>
-            <Japanese>燃料がもうありません...</Japanese>
-            <Chinese>你沒有更多燃料了...</Chinese>
-            <Chinesesimp>你没有更多燃料了...</Chinesesimp>
-            <Turkish>Daha fazla yakıtınız kalmadı...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_NoWoodAxeOrChainsawNoti">
-            <English>You don't have a chainsaw, or Woodaxe...</English>
+        <Key ID="STR_MISERY_Forestry_NoAxeForSplittingNoti">
+            <English>You don't have an axe...</English>
             <Czech>Nemáš motorovou pilu ani sekeru...</Czech>
             <French>Vous n'avez pas de tronçonneuse, ni de hache à bois...</French>
             <Spanish>Usted no tiene una motosierra, o Woodaxe ...</Spanish>
@@ -560,70 +400,6 @@
             <Chinese>你沒有任何原木...</Chinese>
             <Chinesesimp>你没有任何原木...</Chinesesimp>
             <Turkish>Hiç tahta kütüğün yok...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_SawingLog">
-            <English>Sawing log...</English>
-            <Czech>Řezání polena...</Czech>
-            <French>Sciage d'une bûche...</French>
-            <Spanish>Serrando tronco...</Spanish>
-            <Italian>Segando il tronco...</Italian>
-            <Polish>Piłowanie kłody...</Polish>
-            <Portuguese>Serrando tora...</Portuguese>
-            <Russian>Пил полена...</Russian>
-            <German>Holzstamm sägen...</German>
-            <Korean>통나무 톱질 중...</Korean>
-            <Japanese>丸太をのこぎりで切っています...</Japanese>
-            <Chinese>正在鋸原木...</Chinese>
-            <Chinesesimp>正在锯原木...</Chinesesimp>
-            <Turkish>Kütük testereyle kesiliyor...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_SawingProgress">
-            <English>Sawing tree...</English>
-            <Czech>Řezání stromu...</Czech>
-            <French>Sciage de l'arbre...</French>
-            <Spanish>Serrando el árbol...</Spanish>
-            <Italian>Segando l'albero...</Italian>
-            <Polish>Piłowanie drzewa...</Polish>
-            <Portuguese>Serrando a árvore...</Portuguese>
-            <Russian>Пил дерева...</Russian>
-            <German>Baum sägen...</German>
-            <Korean>나무 톱질 중...</Korean>
-            <Japanese>木をのこぎりで切っています...</Japanese>
-            <Chinese>正在鋸樹...</Chinese>
-            <Chinesesimp>正在锯树...</Chinesesimp>
-            <Turkish>Ağaç testereyle kesiliyor...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_SawingWood">
-            <English>Sawing Wood</English>
-            <Czech>Řezání dřeva</Czech>
-            <French>Sciage de bois</French>
-            <Spanish>Aserrado de madera</Spanish>
-            <Italian>Taglio della legna con sega</Italian>
-            <Polish>Pilocenie drewna</Polish>
-            <Portuguese>Serrar madeira</Portuguese>
-            <Russian>Пиление древесины</Russian>
-            <German>Holz sägen</German>
-            <Korean>목재 톱질</Korean>
-            <Japanese>のこぎりでの木材カット</Japanese>
-            <Chinese>鋸木頭</Chinese>
-            <Chinesesimp>锯木头</Chinesesimp>
-            <Turkish>Odun testereleme</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_SawingWoodDesc">
-            <English>Enable Wood sawing actions? (Disable if you want to make your own saw interactions)</English>
-            <Czech>Povolit akce pro řezání dřeva? (Zakážte, pokud si chcete vytvořit vlastní interakce s pilou)</Czech>
-            <French>Activer les actions de sciage de bois ? (Désactivez si vous souhaitez créer vos propres interactions avec la scie)</French>
-            <Spanish>¿Activar acciones de aserrado de madera? (Desactívalo si quieres crear tus propias interacciones con la sierra)</Spanish>
-            <Italian>Abilitare le azioni di taglio della legna con sega? (Disabilitare se si desidera creare le proprie interazioni con la sega)</Italian>
-            <Polish>Włączyć akcje piłowania drewna? (Wyłącz, jeśli chcesz stworzyć własne interakcje dla piły)</Polish>
-            <Portuguese>Ativar ações de serrar madeira? (Desative se quiser criar as suas próprias interações com a serra)</Portuguese>
-            <Russian>Включить действия по пилению древесины? (Отключите, если хотите настроить собственные взаимодействия с пилой)</Russian>
-            <German>Aktionen zum Holzsägen aktivieren? (Deaktivieren, wenn Sie eigene Säge-Interaktionen erstellen möchten)</German>
-            <Korean>목재 톱질 상호작용을 활성화하시겠습니까? (자체적인 톱 상호작용을 만드려면 비활성화하세요)</Korean>
-            <Japanese>のこぎりでの木材カットアクションを有効にしますか？ (独自ののこぎり相互作用を作りたい場合は無効にしてください)</Japanese>
-            <Chinese>啟用鋸木頭動作？ (如果您想製作自己的鋸子互動，請將其禁用)</Chinese>
-            <Chinesesimp>启用锯木头动作？ (如果您想制作自己的锯子互动，请将其禁用)</Chinesesimp>
-            <Turkish>Odun testereleme eylemleri etkinleştirilsin mi? (Kendi testere etkileşimlerinizi oluşturmak istiyorsanız devre dışı bırakın)</Turkish>
         </Key>
         <Key ID="STR_MISERY_Forestry_SearchingTinder">
             <English>Searching for tinder...</English>
@@ -657,22 +433,6 @@
             <Chinesesimp>劈原木</Chinesesimp>
             <Turkish>Bölünmüş Ahşap Kütük</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Forestry_StopCutting">
-            <English>You stop cutting down the tree...</English>
-            <Czech>Přestali jste kácet strom...</Czech>
-            <French>Vous arrêtez d'abattre l'arbre...</French>
-            <Spanish>Dejas de talar el árbol...</Spanish>
-            <Italian>Smetti di abbattere l'albero...</Italian>
-            <Polish>Przestajesz ścinać drzewo...</Polish>
-            <Portuguese>Você para de derrubar a árvore...</Portuguese>
-            <Russian>Вы прекратили валку дерева...</Russian>
-            <German>Du hörst auf, den Baum zu fällen...</German>
-            <Korean>나무 베기를 중단합니다...</Korean>
-            <Japanese>木を伐採するのをやめました...</Japanese>
-            <Chinese>你停止了砍樹...</Chinese>
-            <Chinesesimp>你停止了砍树...</Chinesesimp>
-            <Turkish>Ağacı kesmeyi bıraktınız...</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Forestry_StopDigging">
             <English>You stop digging for worms...</English>
             <Czech>Přestali jste kopat žížaly...</Czech>
@@ -704,38 +464,6 @@
             <Chinese>你停止了採集木材...</Chinese>
             <Chinesesimp>你停止了采集木材...</Chinesesimp>
             <Turkish>Odun toplamayı bıraktınız...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_StopSawing">
-            <English>You stop sawing the tree...</English>
-            <Czech>Přestali jste řezat strom...</Czech>
-            <French>Vous arrêtez de scier l'arbre...</French>
-            <Spanish>Dejas de serrar el árbol...</Spanish>
-            <Italian>Smetti di segare l'albero...</Italian>
-            <Polish>Przestajesz piłować drzewo...</Polish>
-            <Portuguese>Você para de serrar a árvore...</Portuguese>
-            <Russian>Вы прекратили пилить дерево...</Russian>
-            <German>Du hörst auf, den Baum zu sägen...</German>
-            <Korean>나무 톱질을 중단합니다...</Korean>
-            <Japanese>木ののこぎり引きをやめました...</Japanese>
-            <Chinese>你停止了鋸樹...</Chinese>
-            <Chinesesimp>你停止了锯树...</Chinesesimp>
-            <Turkish>Ağacı testereyle kesmeyi bıraktınız...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Forestry_StopSawingLog">
-            <English>You stop sawing the log...</English>
-            <Czech>Přestali jste řezat poleno...</Czech>
-            <French>Vous arrêtez de scier la bûche...</French>
-            <Spanish>Dejas de serrar el tronco...</Spanish>
-            <Italian>Smetti di segare il tronco...</Italian>
-            <Polish>Przestajesz piłować kłodę...</Polish>
-            <Portuguese>Você para de serrar a tora...</Portuguese>
-            <Russian>Вы прекратили пилить полено...</Russian>
-            <German>Du hörst auf, den Holzstamm zu sägen...</German>
-            <Korean>통나무 톱질을 중단합니다...</Korean>
-            <Japanese>丸太ののこぎり引きをやめました...</Japanese>
-            <Chinese>你停止了鋸原木...</Chinese>
-            <Chinesesimp>你停止了锯原木...</Chinesesimp>
-            <Turkish>Kütüğü testereyle kesmeyi bıraktınız...</Turkish>
         </Key>
         <Key ID="STR_MISERY_Forestry_StopSearchingTinder">
             <English>You stop searching for tinder...</English>
