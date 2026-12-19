@@ -44,7 +44,6 @@
     QCLASS(emptyToolKit), \
     QCLASS(energyDrink), \
     QCLASS(firewood), \
-    QCLASS(fishingPole), \
     QCLASS(flatheadScrewdriver), \
     QCLASS(geiger), \
     QCLASS(goldIngot), \

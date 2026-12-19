@@ -82,7 +82,7 @@
             <Turkish>Balık Tutma</Turkish>
         </Key>
         <Key ID="STR_MISERY_Fishing_Desc">
-            <English>Enable Fishing near open water sources? (Requires fishing rod, bait, hook, and fishing spool...)</English>
+            <English>Enable Fishing near open water sources? (Requires a fishing pole and tacklebox; worms are used as preferred bait...)</English>
             <Czech>Povolit rybaření u otevřených vodních zdrojů? (Vyžaduje rybářský prut, návnadu, háček a naviják...)</Czech>
             <French>Autoriser la pêche près des sources d'eau libre ? (Nécessite une canne à pêche, un appât, un hameçon et un moulinet...)</French>
             <Spanish>¿Permitir la pesca cerca de fuentes de agua abierta? (Requiere caña de pescar, cebo, anzuelo y carrete...)</Spanish>
@@ -96,6 +96,70 @@
             <Chinese>開啟在開放水源附近的釣魚功能？(需要釣魚竿、誘餌、魚鉤和漁線輪...)</Chinese>
             <Chinesesimp>开启在开放水源附近的钓鱼功能？(需要钓鱼竿、诱饵、鱼钩和渔线轮...)</Chinesesimp>
             <Turkish>Açık su kaynaklarının yakınında balık tutmaya izin verilsin mi? (Olta kamışı, yem, kanca ve makara gerektirir...)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Fishing_FilletFish">
+            <English>Fillet Fish</English>
+            <Czech>Vykuchat a naporcovat rybu</Czech>
+            <French>Lever les filets du poisson</French>
+            <Spanish>Filetear pescado</Spanish>
+            <Italian>Sfiletta pesce</Italian>
+            <Polish>Wyfiletuj rybę</Polish>
+            <Portuguese>Filetar peixe</Portuguese>
+            <Russian>Разделать рыбу на филе</Russian>
+            <German>Fisch filetieren</German>
+            <Korean>물고기 손질하기</Korean>
+            <Japanese>魚を三枚におろす</Japanese>
+            <Chinese>切魚片</Chinese>
+            <Chinesesimp>切鱼片</Chinesesimp>
+            <Turkish>Balığı fileto yap</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Fishing_FilletStopped">
+            <English>You stopped filleting the fish...</English>
+            <Czech>Přestal jsi porcovat rybu...</Czech>
+            <French>Vous avez arrêté de lever les filets du poisson...</French>
+            <Spanish>Has dejado de filetear el pescado...</Spanish>
+            <Italian>Hai smesso di sfilettare il pesce...</Italian>
+            <Polish>Przestałeś filetować rybę...</Polish>
+            <Portuguese>Você parou de filetar o peixe...</Portuguese>
+            <Russian>Вы перестали разделывать рыбу...</Russian>
+            <German>Du hast aufgehört, den Fisch zu filetieren...</German>
+            <Korean>물고기 손질을 중단했습니다...</Korean>
+            <Japanese>魚をおろすのをやめました…</Japanese>
+            <Chinese>你停止了切魚片……</Chinese>
+            <Chinesesimp>你停止了切鱼片……</Chinesesimp>
+            <Turkish>Balığı fileto yapmayı bıraktın...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Fishing_FilletedFish">
+            <English>You filleted the fish</English>
+            <Czech>Naporcoval jsi rybu</Czech>
+            <French>Vous avez levé les filets du poisson</French>
+            <Spanish>Has fileteado el pescado</Spanish>
+            <Italian>Hai sfilettato il pesce</Italian>
+            <Polish>Wyfiletowałeś rybę</Polish>
+            <Portuguese>Você filetado o peixe</Portuguese>
+            <Russian>Вы разделали рыбу на филе</Russian>
+            <German>Du hast den Fisch filetiert</German>
+            <Korean>물고기 손질을 완료했습니다</Korean>
+            <Japanese>魚を三枚におろしました</Japanese>
+            <Chinese>你切好了魚片</Chinese>
+            <Chinesesimp>你切好了鱼片</Chinesesimp>
+            <Turkish>Balığı fileto yaptın</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Fishing_FilletingFish">
+            <English>Filleting fish...</English>
+            <Czech>Porcování ryby...</Czech>
+            <French>Levée des filets en cours...</French>
+            <Spanish>Fileteando pescado...</Spanish>
+            <Italian>Sfilettando il pesce...</Italian>
+            <Polish>Filetowanie ryby...</Polish>
+            <Portuguese>Filetando peixe...</Portuguese>
+            <Russian>Разделка рыбы на филе...</Russian>
+            <German>Fisch wird filetiert...</German>
+            <Korean>물고기 손질 중...</Korean>
+            <Japanese>魚をおろしています…</Japanese>
+            <Chinese>正在切魚片……</Chinese>
+            <Chinesesimp>正在切鱼片……</Chinesesimp>
+            <Turkish>Balık fileto yapılıyor...</Turkish>
         </Key>
         <Key ID="STR_MISERY_Fishing_FishFighting">
             <English>Fish is fighting, keep pulling!</English>
@@ -225,22 +289,6 @@
             <Chinesesimp>你丢失了一些装备！钓鱼已停止...</Chinesesimp>
             <Turkish>Ekipman kaybettiniz! Balık tutma durduruldu...</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Fishing_MovedAway">
-            <English>You moved away from the water! Fishing stopped...</English>
-            <Czech>Vzdálil jsi se od vody! Rybaření ukončeno...</Czech>
-            <French>Vous vous êtes éloigné de l'eau ! Pêche interrompue...</French>
-            <Spanish>¡Te has alejado del agua! Pesca detenida...</Spanish>
-            <Italian>Ti sei allontanato dall'acqua! Pesca interrotta...</Italian>
-            <Polish>Oddaliłeś się od wody! Wędkarstwo przerwane...</Polish>
-            <Portuguese>Você se afastou da água! Pesca interrompida...</Portuguese>
-            <Russian>Вы отошли от воды! Рыбалка прекращена...</Russian>
-            <German>Du hast dich vom Wasser entfernt! Angeln abgebrochen...</German>
-            <Korean>물에서 너무 멀어졌습니다! 낚시가 중단되었습니다...</Korean>
-            <Japanese>水辺から離れました！釣りを中断します...</Japanese>
-            <Chinese>你離開了水邊！釣魚已停止...</Chinese>
-            <Chinesesimp>你离开了水边！钓鱼已停止...</Chinesesimp>
-            <Turkish>Sudan uzaklaştınız! Balık tutma durduruldu...</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Fishing_Name">
             <English>Fishing</English>
             <Czech>Rybaření</Czech>
@@ -257,24 +305,8 @@
             <Chinesesimp>钓鱼</Chinesesimp>
             <Turkish>Balıkçılık</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Fishing_NeedGear">
-            <English>You need a fishing pole, spool, hook, and bait to fish!</English>
-            <Czech>K rybaření potřebujete prut, naviják, háček a návnadu!</Czech>
-            <French>Il vous faut une canne, un moulinet, un hameçon et un appât pour pêcher !</French>
-            <Spanish>¡Necesitas una caña, carrete, anzuelo y cebo para pescar!</Spanish>
-            <Italian>Hai bisogno di canna, mulinello, amo e esca per pescare!</Italian>
-            <Polish>Do łowienia potrzebujesz wędki, kołowrotka, haczyka i przynęty!</Polish>
-            <Portuguese>Você precisa de uma vara, carretel, anzol e isca para pescar!</Portuguese>
-            <Russian>Для рыбалки нужны удочка, катушка, крючок и наживка!</Russian>
-            <German>Du benötigst eine Angelrute, eine Rolle, einen Haken und einen Köder zum Angeln!</German>
-            <Korean>낚시를 하려면 낚싯대, 릴, 바늘, 미끼가 필요합니다!</Korean>
-            <Japanese>釣りをするには竿、リール、針、餌が必要です！</Japanese>
-            <Chinese>你需要釣竿、線輪、魚鉤和誘餌才能釣魚！</Chinese>
-            <Chinesesimp>你需要钓竿、线轮、鱼钩和诱饵才能钓鱼！</Chinesesimp>
-            <Turkish>Balık tutmak için olta, makara, kanca ve yeme ihtiyacınız var!</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Fishing_NeedGearCast">
-            <English>You need a fishing pole, spool, hook, and bait to cast!</English>
+            <English>You need a fishing pole and a tacklebox to cast!</English>
             <Czech>K nahození potřebujete prut, naviják, háček a návnadu!</Czech>
             <French>Il vous faut une canne, un moulinet, un hameçon et un appât pour lancer !</French>
             <Spanish>¡Necesitas una caña, carrete, anzuelo y cebo para lanzar!</Spanish>
@@ -289,37 +321,21 @@
             <Chinesesimp>你需要钓竿、线轮、鱼钩和诱饵才能抛线！</Chinesesimp>
             <Turkish>Oltayı atmak için olta, makara, kanca ve yeme ihtiyacınız var!</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Fishing_NeedWater">
-            <English>You need to be near water or on a watercraft to fish!</English>
-            <Czech>K rybaření musíte být u vody nebo na plavidle!</Czech>
-            <French>Vous devez être près de l'eau ou sur une embarcation pour pêcher !</French>
-            <Spanish>¡Necesitas estar cerca del agua o en una embarcación para pescar!</Spanish>
-            <Italian>Devi essere vicino all'acqua o su un'imbarcazione per pescare!</Italian>
-            <Polish>Musisz być nad wodą lub na jednostce pływającej, aby łowić ryby!</Polish>
-            <Portuguese>Você precisa estar perto da água ou em uma embarcação para pescar!</Portuguese>
-            <Russian>Для рыбалки нужно быть у воды или на плавсредстве!</Russian>
-            <German>Du musst dich in der Nähe von Wasser oder auf einem Wasserfahrzeug befinden, um zu angeln!</German>
-            <Korean>낚시를 하려면 물 근처에 있거나 배 위에 있어야 합니다!</Korean>
-            <Japanese>釣りをするには水辺にいるか、船舶に乗っている必要があります！</Japanese>
-            <Chinese>你需要靠近水邊或在船上才能釣魚！</Chinese>
-            <Chinesesimp>你需要靠近水边或在船上才能钓鱼！</Chinesesimp>
-            <Turkish>Balık tutmak için su kenarında veya bir teknede olmalısınız!</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Fishing_NeedWaterCast">
-            <English>You need to be near water or on a watercraft to cast!</English>
-            <Czech>K nahození musíte být u vody nebo na plavidle!</Czech>
-            <French>Vous devez être près de l'eau ou sur une embarcation pour lancer !</French>
-            <Spanish>¡Necesitas estar cerca del agua o en una embarcación para lanzar!</Spanish>
-            <Italian>Devi essere vicino all'acqua o su un'imbarcazione per lanciare!</Italian>
-            <Polish>Musisz być nad wodą lub na jednostce pływającej, aby zarzucić wędkę!</Polish>
-            <Portuguese>Você precisa estar perto da água ou em uma embarcação para lançar!</Portuguese>
-            <Russian>Для заброса нужно быть у воды или на плавсредстве!</Russian>
-            <German>Du musst dich in der Nähe von Wasser oder auf einem Wasserfahrzeug befinden, um auszuwerfen!</German>
-            <Korean>낚시줄을 던지려면 물 근처에 있거나 배 위에 있어야 합니다!</Korean>
-            <Japanese>キャストするには水辺にいるか、船舶に乗っている必要があります！</Japanese>
-            <Chinese>你需要靠近水邊或在船上才能拋線！</Chinese>
-            <Chinesesimp>你需要靠近水边或在船上才能抛线！</Chinesesimp>
-            <Turkish>Oltayı atmak için su kenarında veya bir teknede olmalısınız!</Turkish>
+            <English>You need to be near water to cast!</English>
+            <Czech>K nahození musíte být blízko vody!</Czech>
+            <French>Vous devez être près de l'eau pour lancer !</French>
+            <Spanish>¡Debes estar cerca del agua para lanzar el anzuelo!</Spanish>
+            <Italian>Devi essere vicino all'acqua per lanciare l'amo!</Italian>
+            <Polish>Musisz być blisko wody, aby zarzucić wędkę!</Polish>
+            <Portuguese>Você precisa estar perto da água para lançar a isca!</Portuguese>
+            <Russian>Чтобы забросить удочку, нужно находиться рядом с водой!</Russian>
+            <German>Du musst in der Nähe von Wasser sein, um auszuwerfen!</German>
+            <Korean>찌를 던지려면 물가에 있어야 합니다!</Korean>
+            <Japanese>仕掛けを投げるには水辺にいる必要があります！</Japanese>
+            <Chinese>你必須靠近水邊才能拋竿！</Chinese>
+            <Chinesesimp>你必须靠近水边才能抛竿！</Chinesesimp>
+            <Turkish>Olta atmak için suya yakın olmalısınız!</Turkish>
         </Key>
         <Key ID="STR_MISERY_Fishing_NoResistance">
             <English>Nothing to pull against.</English>
@@ -402,7 +418,7 @@
             <Turkish>Balıkçılık gereksinimleri</Turkish>
         </Key>
         <Key ID="STR_MISERY_Fishing_RequirementsListed">
-            <English>Fishing requires the following items: &lt;br/&gt; Fishing rod &lt;br/&gt; Fishing spool &lt;br/&gt; Fish hook &lt;br/&gt; Worms for bait</English>
+            <English>Fishing requires the following items: &lt;br/&gt; Fishing pole &lt;br/&gt; Fishing tackle box &lt;br/&gt; (Optional) Worms for bait</English>
             <Czech>K rybaření jsou potřeba následující předměty: &lt;br/&gt; Rybářský prut &lt;br/&gt; Rybářská cívka &lt;br/&gt; Rybářský háček &lt;br/&gt; Červi na návnadu.</Czech>
             <French>La pêche nécessite les éléments suivants : &lt;br/&gt; Canne à pêche &lt;br/&gt; Bobine de pêche &lt;br/&gt; Hameçon &lt;br/&gt; Vers pour l'appât</French>
             <Spanish>Para pescar se necesitan los siguientes artículos: &lt;br/&gt; Caña de pescar &lt;br/&gt; Carrete de pesca &lt;br/&gt; Anzuelo &lt;br/&gt; Gusanos para cebo</Spanish>

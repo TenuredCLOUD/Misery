@@ -14,4 +14,4 @@
  *
 */
 
-[[QCLASS(fishingPole), QCLASS(fishingSpool), QCLASS(fishhook), QCLASS(worms)]] call EFUNC(common,hasItem);
+(currentWeapon ACE_player isEqualTo QCLASS(fishingPole) && [[QCLASS(tacklebox)]] call EFUNC(common,hasItem))

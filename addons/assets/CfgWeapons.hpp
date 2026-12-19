@@ -18,20 +18,6 @@ class CfgWeapons {
         };
     };
 
-    class CLASS(fishingPole): CLASS(ItemCore) {
-        CLASSACE(isTool) = 1;
-        displayName = CSTRING(FishingPole_DisplayName);
-        descriptionShort = CSTRING(FishingPole_Description);
-        picture = QPATHTOF(data\icons\fishingrod_ca.paa);
-        model = QPATHTOF(data\models\fishing\fishingRod.p3d);
-        scope = 2;
-        scopeCurator = 2;
-
-        class ItemInfo: CBA_MiscItem_ItemInfo {
-            mass = 15;
-        };
-    };
-
     class CLASS(worm): CLASS(ItemCore) {
         displayName = CSTRING(Worm_DisplayName);
         descriptionShort = CSTRING(Worm_Description);

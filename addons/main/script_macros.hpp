@@ -271,6 +271,26 @@ QCLASSACE(EntrenchingTool), \
 "Shovel_Russian_Rotated", \
 "tsp_meleeWeapon_etool"
 
+// Knives
+#define MACRO_KNIVES \
+"Weap_melee_knife", \
+"Knife_kukri", \
+"Knife_m3", \
+"Knife_m3_r", \
+"UNSC_Knife", \
+"UNSC_Knife_reversed", \
+"WBK_survival_weapon_4", \
+"WBK_survival_weapon_4_r", \
+"WBK_survival_weapon_3", \
+"WBK_survival_weapon_3_r", \
+"tsp_meleeWeapon_ak", \
+"tsp_meleeWeapon_kabar", \
+"tsp_meleeWeapon_kitchen", \
+"tsp_meleeWeapon_m9", \
+"tsp_meleeWeapon_okc", \
+"tsp_meleeWeapon_socp", \
+"tsp_meleeWeapon_sog"
+
 // Sharp tools
 #define MACRO_EDGED_TOOLS \
 "Weap_melee_knife", \
@@ -398,7 +418,8 @@ QEGVAR(animations,cigarreteout_mainweap), \
 QEGVAR(animations,thermalpack), \
 QEGVAR(animations,pillbottle), \
 QEGVAR(animations,gasmask), \
-QEGVAR(animations,candybar)
+QEGVAR(animations,candybar), \
+QEGVAR(animations,fishingrodhold)
 
 // Ravage compat:
 

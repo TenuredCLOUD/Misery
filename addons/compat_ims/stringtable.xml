@@ -49,5 +49,37 @@
             <Chinesesimp>兼容 IMS</Chinesesimp>
             <Turkish>IMS Uyumlu</Turkish>
         </Key>
+        <Key ID="STR_MISERY_Compat_IMS_FishingPole_Description">
+            <English>Highly portable fishing rod</English>
+            <Czech>Vysoce přenosný rybářský prut</Czech>
+            <French>Canne à pêche très portable</French>
+            <Spanish>Caña de pescar muy portátil</Spanish>
+            <Italian>Canna da pesca altamente portatile</Italian>
+            <Polish>Wysoce przenośna wędka</Polish>
+            <Portuguese>Vara de pesca altamente portátil</Portuguese>
+            <Russian>Портативная удочка</Russian>
+            <German>Sehr kompakte Angelrute</German>
+            <Korean>휴대성이 뛰어난 낚싯대</Korean>
+            <Japanese>携帯性に優れた釣り竿</Japanese>
+            <Chinese>高度便攜的釣魚竿</Chinese>
+            <Chinesesimp>高度便携的钓鱼竿</Chinesesimp>
+            <Turkish>Yüksek derecede taşınabilir olta kamışı</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Compat_IMS_FishingPole_DisplayName">
+            <English>Collapsible fishing pole</English>
+            <Czech>Skládací rybářský prut</Czech>
+            <French>Canne à pêche pliante</French>
+            <Spanish>Caña de pescar plegable</Spanish>
+            <Italian>Canna da pesca pieghevole</Italian>
+            <Polish>Składana wędka</Polish>
+            <Portuguese>Vara de pesca dobrável</Portuguese>
+            <Russian>Складная удочка</Russian>
+            <German>Zusammenklappbare Angelrute</German>
+            <Korean>접이식 낚싯대</Korean>
+            <Japanese>折りたたみ式釣り竿</Japanese>
+            <Chinese>折疊魚竿</Chinese>
+            <Chinesesimp>折叠鱼竿</Chinesesimp>
+            <Turkish>Katlanabilir olta</Turkish>
+        </Key>
     </Package>
 </Project>
