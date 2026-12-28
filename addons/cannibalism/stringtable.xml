@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="MISERY">
+    <Package name="Cannibalism">
+        <Key ID="STR_MISERY_Cannibalism_Action">
+            <English>Harvest human meat</English>
+            <Czech>Získat lidské maso</Czech>
+            <French>Récolter de la chair humaine</French>
+            <Spanish>Obtener carne humana</Spanish>
+            <Italian>Raccogli carne umana</Italian>
+            <Polish>Pozyskaj ludzkie mięso</Polish>
+            <Portuguese>Recolher carne humana</Portuguese>
+            <Russian>Добыть человеческое мясо</Russian>
+            <German>Menschenfleisch ernten</German>
+            <Korean>인육 채집</Korean>
+            <Japanese>人肉を採取</Japanese>
+            <Chinese>採集人肉</Chinese>
+            <Chinesesimp>采集人肉</Chinesesimp>
+            <Turkish>İnsan eti topla</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_AlreadyProcessed">
+            <English>This corpse is already being processed...</English>
+            <Czech>Toto tělo se již zpracovává...</Czech>
+            <French>Ce cadavre est déjà en cours de traitement...</French>
+            <Spanish>Este cadáver ya está siendo procesado...</Spanish>
+            <Italian>Questo cadavere è già in fase di lavorazione...</Italian>
+            <Polish>Te zwłoki są już przetwarzane...</Polish>
+            <Portuguese>Este cadáver já está sendo processado...</Portuguese>
+            <Russian>Этот труп уже разделывается...</Russian>
+            <German>Diese Leiche wird bereits verarbeitet...</German>
+            <Korean>이 시신은 이미 처리 중입니다...</Korean>
+            <Japanese>この死体はすでに処理されています...</Japanese>
+            <Chinese>這具屍體已經在處理中了...</Chinese>
+            <Chinesesimp>这具尸体已经在处理中了...</Chinesesimp>
+            <Turkish>Bu ceset zaten işleniyor...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_Component">
+            <English>Cannibalism</English>
+            <Czech>Kanibalismus</Czech>
+            <French>Cannibalisme</French>
+            <Spanish>Canibalismo</Spanish>
+            <Italian>Cannibalismo</Italian>
+            <Polish>Kanibalizm</Polish>
+            <Portuguese>Canibalismo</Portuguese>
+            <Russian>Каннибализм</Russian>
+            <German>Kannibalismus</German>
+            <Korean>식인</Korean>
+            <Japanese>カニバリズム</Japanese>
+            <Chinese>同類相食</Chinese>
+            <Chinesesimp>同类相食</Chinesesimp>
+            <Turkish>Yamyamlık</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_Desc">
+            <English>Allow harvesting human corpses for meat?</English>
+            <Czech>Povolit získávání masa z lidských těl?</Czech>
+            <French>Autoriser la récolte de viande sur les cadavres humains ?</French>
+            <Spanish>¿Permitir obtener carne de cadáveres humanos?</Spanish>
+            <Italian>Consentire la raccolta di carne da cadaveri umani?</Italian>
+            <Polish>Zezwolić na pozyskiwanie mięsa z ludzkich zwłok?</Polish>
+            <Portuguese>Permitir recolher carne de cadáveres humanos?</Portuguese>
+            <Russian>Разрешить разделку человеческих трупов для добычи мяса?</Russian>
+            <German>Das Ernten von Fleisch von menschlichen Leichen erlauben?</German>
+            <Korean>인간 시체에서 고기 채집을 허용하시겠습니까?</Korean>
+            <Japanese>人間の死体から肉を採取できるようにしますか？</Japanese>
+            <Chinese>允許從人類屍體採集肉類？</Chinese>
+            <Chinesesimp>允许从人类尸体采集肉类？</Chinesesimp>
+            <Turkish>İnsan cesetlerinden et toplanmasına izin verilsin mi?</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_Name">
+            <English>Cannibalism</English>
+            <Czech>Kanibalismus</Czech>
+            <French>Cannibalisme</French>
+            <Spanish>Canibalismo</Spanish>
+            <Italian>Cannibalismo</Italian>
+            <Polish>Kanibalizm</Polish>
+            <Portuguese>Canibalismo</Portuguese>
+            <Russian>Каннибализм</Russian>
+            <German>Kannibalismus</German>
+            <Korean>식인</Korean>
+            <Japanese>カニバリズム</Japanese>
+            <Chinese>同類相食</Chinese>
+            <Chinesesimp>同类相食</Chinesesimp>
+            <Turkish>Yamyamlık</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionDesc">
+            <English>Consuming human meat causes fatal prion disease?</English>
+            <Czech>Konzumace lidského masa způsobuje smrtelné prionové onemocnění?</Czech>
+            <French>Consommer de la chair humaine provoque une maladie à prions mortelle ?</French>
+            <Spanish>¿Consumir carne humana causa una enfermedad priónica mortal?</Spanish>
+            <Italian>Consumare carne umana provoca una malattia da prioni mortale?</Italian>
+            <Polish>Spożywanie ludzkiego mięsa powoduje śmiertelną chorobę prionową?</Polish>
+            <Portuguese>Consumir carne humana causa uma doença priônica fatal?</Portuguese>
+            <Russian>Употребление человеческого мяса вызывает смертельное прионное заболевание?</Russian>
+            <German>Verursacht der Verzehr von Menschenfleisch eine tödliche Prionenerkrankung?</German>
+            <Korean>인육을 섭취하면 치명적인 프리온 질병에 걸립니까?</Korean>
+            <Japanese>人肉を食べると致死的なプリオン病を発症しますか？</Japanese>
+            <Chinese>食用人肉會導致致命性普里昂病嗎？</Chinese>
+            <Chinesesimp>食用人肉会导致致命性朊病毒病吗？</Chinesesimp>
+            <Turkish>İnsan eti tüketmek ölümcül prion hastalığına neden olur mu?</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionFatalStage">
+            <English>Prion fatal stage</English>
+            <Czech>Smrtelné stadium prionů</Czech>
+            <French>Stade fatal du prion</French>
+            <Spanish>Etapa fatal del prion</Spanish>
+            <Italian>Stadio fatale del prione</Italian>
+            <Polish>Śmiertelne stadium prionów</Polish>
+            <Portuguese>Estágio fatal do príon</Portuguese>
+            <Russian>Смертельная стадия прионов</Russian>
+            <German>Tödliches Prionenstadium</German>
+            <Korean>프리온 치사 단계</Korean>
+            <Japanese>プリオン致死段階</Japanese>
+            <Chinese>普里昂致死階段</Chinese>
+            <Chinesesimp>朊病毒致死阶段</Chinesesimp>
+            <Turkish>Prion ölümcül aşaması</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionFatalStageDesc">
+            <English>Number of prion stages required to kill the infected player (default: 5; max: 20)</English>
+            <Czech>Počet stadií prionového onemocnění potřebných k zabití infikovaného hráče (výchozí: 5; max: 20)</Czech>
+            <French>Nombre de stades du prion nécessaires pour tuer le joueur infecté (par défaut : 5 ; max : 20)</French>
+            <Spanish>Número de etapas priónicas necesarias para matar al jugador infectado (por defecto: 5; máx.: 20)</Spanish>
+            <Italian>Numero di stadi del prione necessari a uccidere il giocatore infetto (predefinito: 5; max: 20)</Italian>
+            <Polish>Liczba stadiów choroby prionowej potrzebnych do zabicia zakażonego gracza (domyślnie: 5; maks.: 20)</Polish>
+            <Portuguese>Número de estágios priônicos necessários para matar o jogador infectado (padrão: 5; máx.: 20)</Portuguese>
+            <Russian>Количество стадий прионного заболевания, необходимое для смерти заражённого игрока (по умолчанию: 5; макс.: 20)</Russian>
+            <German>Anzahl der Prionenstadien, die nötig sind, um den infizierten Spieler zu töten (Standard: 5; max.: 20)</German>
+            <Korean>감염된 플레이어를 죽이는 데 필요한 프리온 단계 수입니다 (기본값: 5, 최대: 20)</Korean>
+            <Japanese>感染したプレイヤーを死亡させるのに必要なプリオン段階数（デフォルト: 5、最大: 20）</Japanese>
+            <Chinese>殺死受感染玩家所需的普里昂階段數（預設：5；最大：20）</Chinese>
+            <Chinesesimp>杀死受感染玩家所需的朊病毒阶段数（默认：5；最大：20）</Chinesesimp>
+            <Turkish>Enfekte oyuncuyu öldürmek için gereken prion aşaması sayısı (varsayılan: 5; en fazla: 20)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionIncubation">
+            <English>Prion incubation time</English>
+            <Czech>Doba inkubace prionů</Czech>
+            <French>Temps d'incubation des prions</French>
+            <Spanish>Tiempo de incubación del prion</Spanish>
+            <Italian>Tempo di incubazione del prione</Italian>
+            <Polish>Czas inkubacji prionów</Polish>
+            <Portuguese>Tempo de incubação do príon</Portuguese>
+            <Russian>Время инкубации прионов</Russian>
+            <German>Prionen-Inkubationszeit</German>
+            <Korean>프리온 잠복 시간</Korean>
+            <Japanese>プリオン潜伏期間</Japanese>
+            <Chinese>普里昂潛伏時間</Chinese>
+            <Chinesesimp>朊病毒潜伏时间</Chinesesimp>
+            <Turkish>Prion kuluçka süresi</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionIncubationDesc">
+            <English>Time in seconds before the first prion symptom appears (default: 300 - 5 minutes; max: 3600 - 1 hour)</English>
+            <Czech>Čas v sekundách, než se objeví první příznak prionového onemocnění (výchozí: 300 - 5 minut; max: 3600 - 1 hodina)</Czech>
+            <French>Temps en secondes avant l'apparition du premier symptôme du prion (par défaut : 300 - 5 minutes ; max : 3600 - 1 heure)</French>
+            <Spanish>Tiempo en segundos antes de que aparezca el primer síntoma priónico (por defecto: 300 - 5 minutos; máx.: 3600 - 1 hora)</Spanish>
+            <Italian>Tempo in secondi prima della comparsa del primo sintomo da prione (predefinito: 300 - 5 minuti; max: 3600 - 1 ora)</Italian>
+            <Polish>Czas w sekundach do pojawienia się pierwszego objawu choroby prionowej (domyślnie: 300 - 5 minut; maks.: 3600 - 1 godzina)</Polish>
+            <Portuguese>Tempo em segundos antes de aparecer o primeiro sintoma priônico (padrão: 300 - 5 minutos; máx.: 3600 - 1 hora)</Portuguese>
+            <Russian>Время в секундах до появления первого симптома прионного заболевания (по умолчанию: 300 — 5 минут; макс.: 3600 — 1 час)</Russian>
+            <German>Zeit in Sekunden bis zum Auftreten des ersten Prionensymptoms (Standard: 300 - 5 Minuten; max.: 3600 - 1 Stunde)</German>
+            <Korean>첫 프리온 증상이 나타나기까지의 시간(초)입니다 (기본값: 300 - 5분, 최대: 3600 - 1시간)</Korean>
+            <Japanese>最初のプリオン症状が現れるまでの時間（秒）（デフォルト: 300 - 5分、最大: 3600 - 1時間）</Japanese>
+            <Chinese>首次普里昂症狀出現前的秒數（預設：300 - 5 分鐘；最大：3600 - 1 小時）</Chinese>
+            <Chinesesimp>首次朊病毒症状出现前的秒数（默认：300 - 5 分钟；最大：3600 - 1 小时）</Chinesesimp>
+            <Turkish>İlk prion belirtisi ortaya çıkmadan önce geçen süre (saniye) (varsayılan: 300 - 5 dakika; en fazla: 3600 - 1 saat)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionName">
+            <English>Fatal prion disease</English>
+            <Czech>Smrtelné prionové onemocnění</Czech>
+            <French>Maladie à prions mortelle</French>
+            <Spanish>Enfermedad priónica mortal</Spanish>
+            <Italian>Malattia da prioni mortale</Italian>
+            <Polish>Śmiertelna choroba prionowa</Polish>
+            <Portuguese>Doença priônica fatal</Portuguese>
+            <Russian>Смертельное прионное заболевание</Russian>
+            <German>Tödliche Prionenerkrankung</German>
+            <Korean>치명적인 프리온 질병</Korean>
+            <Japanese>致死的なプリオン病</Japanese>
+            <Chinese>致命性普里昂病</Chinese>
+            <Chinesesimp>致命性朊病毒病</Chinesesimp>
+            <Turkish>Ölümcül prion hastalığı</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionSymptomInterval">
+            <English>Prion symptom interval</English>
+            <Czech>Interval příznaků prionů</Czech>
+            <French>Intervalle des symptômes du prion</French>
+            <Spanish>Intervalo de síntomas del prion</Spanish>
+            <Italian>Intervallo dei sintomi del prione</Italian>
+            <Polish>Odstęp między objawami prionów</Polish>
+            <Portuguese>Intervalo de sintomas do príon</Portuguese>
+            <Russian>Интервал симптомов прионов</Russian>
+            <German>Prionen-Symptomintervall</German>
+            <Korean>프리온 증상 간격</Korean>
+            <Japanese>プリオン症状間隔</Japanese>
+            <Chinese>普里昂症狀間隔</Chinese>
+            <Chinesesimp>朊病毒症状间隔</Chinesesimp>
+            <Turkish>Prion belirti aralığı</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionSymptomIntervalDesc">
+            <English>Time in seconds between prion symptom stages (default: 300 - 5 minutes; max: 3600 - 1 hour)</English>
+            <Czech>Čas v sekundách mezi stupni příznaků prionového onemocnění (výchozí: 300 - 5 minut; max: 3600 - 1 hodina)</Czech>
+            <French>Temps en secondes entre les stades des symptômes du prion (par défaut : 300 - 5 minutes ; max : 3600 - 1 heure)</French>
+            <Spanish>Tiempo en segundos entre las etapas de síntomas priónicos (por defecto: 300 - 5 minutos; máx.: 3600 - 1 hora)</Spanish>
+            <Italian>Tempo in secondi tra gli stadi dei sintomi da prione (predefinito: 300 - 5 minuti; max: 3600 - 1 ora)</Italian>
+            <Polish>Czas w sekundach między etapami objawów choroby prionowej (domyślnie: 300 - 5 minut; maks.: 3600 - 1 godzina)</Polish>
+            <Portuguese>Tempo em segundos entre os estágios de sintomas priônicos (padrão: 300 - 5 minutos; máx.: 3600 - 1 hora)</Portuguese>
+            <Russian>Время в секундах между стадиями симптомов прионного заболевания (по умолчанию: 300 — 5 минут; макс.: 3600 — 1 час)</Russian>
+            <German>Zeit in Sekunden zwischen den Prionen-Symptomstadien (Standard: 300 - 5 Minuten; max.: 3600 - 1 Stunde)</German>
+            <Korean>프리온 증상 단계 사이의 시간(초)입니다 (기본값: 300 - 5분, 최대: 3600 - 1시간)</Korean>
+            <Japanese>プリオン症状の段階間の時間（秒）（デフォルト: 300 - 5分、最大: 3600 - 1時間）</Japanese>
+            <Chinese>普里昂症狀階段之間的秒數（預設：300 - 5 分鐘；最大：3600 - 1 小時）</Chinese>
+            <Chinesesimp>朊病毒症状阶段之间的秒数（默认：300 - 5 分钟；最大：3600 - 1 小时）</Chinesesimp>
+            <Turkish>Prion belirti aşamaları arasındaki süre (saniye) (varsayılan: 300 - 5 dakika; en fazla: 3600 - 1 saat)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionTremorDuration">
+            <English>Prion tremor duration</English>
+            <Czech>Délka prionového třesu</Czech>
+            <French>Durée des tremblements du prion</French>
+            <Spanish>Duración del temblor por prion</Spanish>
+            <Italian>Durata del tremore da prione</Italian>
+            <Polish>Czas trwania drżenia prionowego</Polish>
+            <Portuguese>Duração do tremor do príon</Portuguese>
+            <Russian>Длительность прионного тремора</Russian>
+            <German>Prionen-Tremordauer</German>
+            <Korean>프리온 떨림 지속 시간</Korean>
+            <Japanese>プリオン振戦の持続時間</Japanese>
+            <Chinese>普里昂顫抖持續時間</Chinese>
+            <Chinesesimp>朊病毒颤抖持续时间</Chinesesimp>
+            <Turkish>Prion titreme süresi</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_PrionTremorDurationDesc">
+            <English>Duration in seconds of each prion tremor episode (default: 60 - 1 minute; max: 3600 - 1 hour)</English>
+            <Czech>Doba trvání v sekundách každé epizody prionového třesu (výchozí: 60 - 1 minuta; max: 3600 - 1 hodina)</Czech>
+            <French>Durée en secondes de chaque épisode de tremblement du prion (par défaut : 60 - 1 minute ; max : 3600 - 1 heure)</French>
+            <Spanish>Duración en segundos de cada episodio de temblor priónico (por defecto: 60 - 1 minuto; máx.: 3600 - 1 hora)</Spanish>
+            <Italian>Durata in secondi di ogni episodio di tremore da prione (predefinito: 60 - 1 minuto; max: 3600 - 1 ora)</Italian>
+            <Polish>Czas w sekundach trwania każdego epizodu drżenia wywołanego prionami (domyślnie: 60 - 1 minuta; maks.: 3600 - 1 godzina)</Polish>
+            <Portuguese>Duração em segundos de cada episódio de tremor priônico (padrão: 60 - 1 minuto; máx.: 3600 - 1 hora)</Portuguese>
+            <Russian>Длительность в секундах каждого эпизода прионного тремора (по умолчанию: 60 — 1 минута; макс.: 3600 — 1 час)</Russian>
+            <German>Dauer in Sekunden jeder Prionen-Tremor-Episode (Standard: 60 - 1 Minute; max.: 3600 - 1 Stunde)</German>
+            <Korean>각 프리온 떨림 발작의 지속 시간(초)입니다 (기본값: 60 - 1분, 최대: 3600 - 1시간)</Korean>
+            <Japanese>各プリオン振戦エピソードの持続時間（秒）（デフォルト: 60 - 1分、最大: 3600 - 1時間）</Japanese>
+            <Chinese>每次普里昂顫抖發作的持續秒數（預設：60 - 1 分鐘；最大：3600 - 1 小時）</Chinese>
+            <Chinesesimp>每次朊病毒颤抖发作的持续秒数（默认：60 - 1 分钟；最大：3600 - 1 小时）</Chinesesimp>
+            <Turkish>Her prion titreme nöbetinin süresi (saniye) (varsayılan: 60 - 1 dakika; en fazla: 3600 - 1 saat)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_Start">
+            <English>Butchering corpse...</English>
+            <Czech>Rozřezávání těla...</Czech>
+            <French>Découpe du cadavre...</French>
+            <Spanish>Descuartizando cadáver...</Spanish>
+            <Italian>Squartamento del cadavere...</Italian>
+            <Polish>Rozbieranie zwłok...</Polish>
+            <Portuguese>Retalhando o cadáver...</Portuguese>
+            <Russian>Разделка трупа...</Russian>
+            <German>Leiche wird zerlegt...</German>
+            <Korean>시신을 해체하는 중...</Korean>
+            <Japanese>死体を解体しています...</Japanese>
+            <Chinese>正在肢解屍體...</Chinese>
+            <Chinesesimp>正在肢解尸体...</Chinesesimp>
+            <Turkish>Ceset parçalanıyor...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_Stop">
+            <English>Butchering stopped...</English>
+            <Czech>Rozřezávání zastaveno...</Czech>
+            <French>Découpe interrompue...</French>
+            <Spanish>Descuartizamiento detenido...</Spanish>
+            <Italian>Squartamento interrotto...</Italian>
+            <Polish>Rozbieranie przerwane...</Polish>
+            <Portuguese>Retalhamento interrompido...</Portuguese>
+            <Russian>Разделка прервана...</Russian>
+            <German>Zerlegen abgebrochen...</German>
+            <Korean>해체가 중단되었습니다...</Korean>
+            <Japanese>解体が中断されました...</Japanese>
+            <Chinese>肢解已停止...</Chinese>
+            <Chinesesimp>肢解已停止...</Chinesesimp>
+            <Turkish>Parçalama durduruldu...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Cannibalism_Success">
+            <English>Harvested human meat...</English>
+            <Czech>Získáno lidské maso...</Czech>
+            <French>Chair humaine récoltée...</French>
+            <Spanish>Carne humana obtenida...</Spanish>
+            <Italian>Carne umana raccolta...</Italian>
+            <Polish>Pozyskano ludzkie mięso...</Polish>
+            <Portuguese>Carne humana recolhida...</Portuguese>
+            <Russian>Человеческое мясо добыто...</Russian>
+            <German>Menschenfleisch geerntet...</German>
+            <Korean>인육을 채집했습니다...</Korean>
+            <Japanese>人肉を採取しました...</Japanese>
+            <Chinese>已採集人肉...</Chinese>
+            <Chinesesimp>已采集人肉...</Chinesesimp>
+            <Turkish>İnsan eti toplandı...</Turkish>
+        </Key>
+    </Package>
+</Project>

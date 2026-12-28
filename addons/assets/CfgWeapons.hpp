@@ -950,7 +950,7 @@ class CfgWeapons {
         {
             QPATHTOF(data\models\meat\textures\rawhuman_ca.paa)
         };
-        scope = 2;
+        scope = 1;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {
@@ -969,7 +969,7 @@ class CfgWeapons {
         {
             QPATHTOF(data\models\meat\textures\cookedhuman_ca.paa)
         };
-        scope = 2;
+        scope = 1;
         scopeCurator = 2;
 
         class ItemInfo: CBA_MiscItem_ItemInfo {

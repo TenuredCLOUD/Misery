@@ -1,0 +1,17 @@
+Copyright (C) 2026 John "TenuredCLOUD" Shepherd
+
+Asset Name: "Gut Pile Remains (Small / Medium / Large / Chunks)"
+Author: Generated asset (procedural / computer-generated, AI-assisted)
+Source URL: N/A
+License: GNU General Public License v2 (or later) - the same terms as
+          Misery itself. A copy of the license is in /LICENSE.txt at the
+          root of this repository.
+
+Note:
+This asset is generated. The 3D models (gutpile_x.p3d), the textures
+(gutpile_co, gutpile_nohq), and the materials
+(gutpile.rvmat) were produced procedurally for Misery directed and
+curated by TenuredCLOUD.
+
+This asset falls under the "AI-Assisted Content & Asset Notices" policy of the project's root
+LICENSE.txt and is distributed under the project's primary license terms (GPLv2).

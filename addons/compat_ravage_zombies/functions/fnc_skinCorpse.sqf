@@ -41,7 +41,7 @@ if (isNil {_corpse getVariable QGVAR(processingSkin)}) then {
         deleteVehicle _audioSource;
     };
 
-    [_corpse] call EFUNC(common,bloodPool);
+    [_corpse, "medium"] call EFUNC(common,bloodPool);
 
     private _specimen = selectRandom [
         QCLASS(zombie_Skin),

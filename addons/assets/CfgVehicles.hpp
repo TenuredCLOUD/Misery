@@ -34,6 +34,26 @@ class CfgVehicles {
         scope = 1;
         ACEGVAR(minedetector,detectable) = 1;
     };
+    class CLASS(gutPileSmall): Thing {
+        scope = 1;
+        scopeCurator = 0;
+        model = QPATHTOF(data\models\gutpile\gutpile_small.p3d);
+    };
+    class CLASS(gutPileMedium): Thing {
+        scope = 1;
+        scopeCurator = 0;
+        model = QPATHTOF(data\models\gutpile\gutpile_medium.p3d);
+    };
+    class CLASS(gutPileLarge): Thing {
+        scope = 1;
+        scopeCurator = 0;
+        model = QPATHTOF(data\models\gutpile\gutpile_large.p3d);
+    };
+    class CLASS(gutPileChunks): Thing {
+        scope = 1;
+        scopeCurator = 0;
+        model = QPATHTOF(data\models\gutpile\gutpile_chunks.p3d);
+    };
 };
 
 

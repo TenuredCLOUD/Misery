@@ -29,6 +29,7 @@ private _meatData = switch (true) do {
     case (_animal isKindOf "Sheep_random_F"): { [4, QCLASS(rawMutton), 10] };
     case (_animal isKindOf "Goat_random_F"): { [4, QCLASS(rawGoat), 10] };
     case (_animal isKindOf "Rabbit_F"): { [1, QCLASS(rawRabbit), 5] };
+    case (_animal isKindOf "Snake_random_F"): { [1, QCLASS(rawSnake), 5] };
     case (_animal isKindOf "Hen_random_F"): { [1, QCLASS(rawChicken), 5] };
     case (_animal isKindOf "Cock_random_F"): { [1, QCLASS(rawChicken), 5] };
 
@@ -133,6 +134,12 @@ private _meatYield = if (_hasKnife) then {
     ceil (_meatCount / 2)
 };
 
+private _remainsSize = switch (true) do {
+    case (_meatCount <= 1): {"small"};
+    case (_meatCount <= 4): {"medium"};
+    default {"large"};
+};
+
 _animal setVariable [QGVAR(slicing), true, false];
 
 private _sliceStep = {
@@ -160,16 +167,17 @@ _duration,
 {true},
 {
     params ["_args"];
-    _args params ["_animal", "_meatYield", "_meatType"];
+    _args params ["_animal", "_meatYield", "_meatType", "_remainsSize"];
 
-    [ACE_player, "", 1] call ACEFUNC(common,doAnimation);
+    [ACE_player] call ACEFUNC(common,stopGesture);
+
     _animal setVariable [QGVAR(slicing), nil, false];
 
     for "_i" from 1 to _meatYield do {
         [ACE_player, _meatType, true] call CBA_fnc_addItem;
     };
 
-    [_animal] call EFUNC(common,bloodPool);
+    [_animal, _remainsSize] call EFUNC(common,bloodPool);
 
     [QEGVAR(common,tileText), localize LSTRING(Success)] call CBA_fnc_localEvent;
 },
@@ -177,7 +185,8 @@ _duration,
     params ["_args"];
     _args params ["_animal"];
 
-    [ACE_player, "", 1] call ACEFUNC(common,doAnimation);
+    [ACE_player] call ACEFUNC(common,stopGesture);
+
     _animal setVariable [QGVAR(slicing), nil, false];
 
     [QEGVAR(common,tileText), localize LSTRING(Stop)] call CBA_fnc_localEvent;
@@ -185,7 +194,7 @@ _duration,
     // Reset processing
     _animal setVariable [QGVAR(fieldDressing), nil, true];
 },
-[_animal, _meatYield, _meatType],
+[_animal, _meatYield, _meatType, _remainsSize],
 true,
 true,
 true

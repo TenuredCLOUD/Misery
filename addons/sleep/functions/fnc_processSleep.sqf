@@ -59,7 +59,15 @@ private _hungerThirstDecrement = (_selectedHour * 0.02) + (0 max (_selectedHour 
 // Calculate energy reduction (reset to 0 at 8 hours, penalty after 8)
 private _energyReduction = (1 min (_selectedHour * 0.125)) - (0 max (_selectedHour - 8)) * 0.05;
 
-// Apply to ACE_player variables
+// Prion disease less restful sleep
+call EFUNC(common,getPlayerVariables) params ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "_prionStage"];
+
+if (_prionStage > 0) then {
+    private _prionSeverity = linearConversion [1, (EGVAR(cannibalism,prionFatalStage) max 2), _prionStage, 0, 1, true];
+    _energyReduction = _energyReduction * linearConversion [0, 1, _prionSeverity, 1, 0.4, true];
+    _hungerThirstDecrement = _hungerThirstDecrement * linearConversion [0, 1, _prionSeverity, 1, 1.5, true];
+};
+
 [-_hungerThirstDecrement, "hunger"] call EFUNC(common,addStatusModifier);
 [-_hungerThirstDecrement, "thirst"] call EFUNC(common,addStatusModifier);
 [-_energyReduction, "energy"] call EFUNC(common,addStatusModifier);
