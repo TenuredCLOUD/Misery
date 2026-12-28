@@ -11,6 +11,18 @@ if (isServer) then {
     } else {
         [QUOTE(COMPONENT_BEAUTIFIED), "CfgMisery_VehicleData class not found in description.ext, skipping data parser..."] call EFUNC(common,debugMessage);
     };
+
+    [QGVAR(spawnLoot), {
+        params ["_player", "_position", "_itemCargo", ["_holderKey", ""]];
+
+        if (!(_player isEqualType objNull) || {isNull _player} || {!(_position isEqualType [])} || {(count _position) isNotEqualTo 3}) exitWith {};
+        if !(_position isEqualTypeAll 0) exitWith {};
+        if (!(_itemCargo isEqualType []) || {!(_holderKey isEqualType "")}) exitWith {};
+
+        if (_player distance _position > 15) exitWith {};
+
+        [_position, [], [], _itemCargo, [], _holderKey] call FUNC(spawnLoot);
+    }] call CBA_fnc_addEventHandler;
 };
 
 if (!hasInterface) exitWith {};
@@ -25,19 +37,9 @@ GVAR(defaultLoadout) = [[[],[],[],[],[],[],"","",[],["ItemMap","","","ItemCompas
     // Loadout change will clear item cache for hasItem
     GVAR(itemsCache) = nil;
 
-    // IMS compat item swapping (if enabled)
-    if (!isNil QEGVAR(compat_ims,enableSwap) && EGVAR(compat_ims,enableSwap)) then {
-        call EFUNC(compat_ims,swapItems);
-    };
-
     // Ravage compat item swapping (if enabled)
     if (!isNil QEGVAR(compat_ravage_zombies,enableSwap) && EGVAR(compat_ravage_zombies,enableSwap)) then {
         call EFUNC(compat_ravage_zombies,swapItems);
-    };
-
-    // TSP compat item swapping (if enabled)
-    if (!isNil QEGVAR(compat_tsp,enableSwap) && EGVAR(compat_tsp,enableSwap)) then {
-        call EFUNC(compat_tsp,swapItems);
     };
 
     // ACE medical pain pill swap

@@ -75,3 +75,6 @@ if (_infection > 0) then {
 if (_infection < 0) then {
     ACE_player setVariable [QGVAR(infection), MACRO_PLAYER_DEFAULTS_LOW];
 };
+
+// Prions
+[ACE_player] call EFUNC(cannibalism,prions);

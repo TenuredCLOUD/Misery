@@ -14,19 +14,6 @@
  *
 */
 
-if !([] call FUNC(canFish)) exitWith {
-    ctrlSetText [1001, localize LSTRING(NeedWater)];
-};
-
-if !([] call FUNC(hasGear)) exitWith {
-    ctrlSetText [1001, localize LSTRING(NeedGear)];
-};
-
-// Force holstering
-if (currentWeapon ACE_player isNotEqualTo "") then {
-    ACE_player action ["SWITCHWEAPON", ACE_player, ACE_player, -1];
-};
-
 createDialog QCLASS(fishing_ui);
 
 // Hide progress bars and interactive buttons:

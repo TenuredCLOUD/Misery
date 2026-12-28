@@ -23,8 +23,7 @@ params ["_object"];
 
 private _found = false;
 private _damaged = false;
-private _hasAxe = [[QCLASS(woodaxe), MACRO_AXES]] call FUNC(hasItem);
-private _hasSaw = [[QCLASS(chainsaw)]] call FUNC(hasItem);
+private _hasAxe = [[MACRO_AXES]] call FUNC(hasItem);
 
 private _nearestTree = objNull;
 
@@ -44,4 +43,4 @@ if (isNull objectParent _object) then {
     } forEach _nearestTree;
 };
 
-[_found, _nearestTree, _damaged, _hasAxe, _hasSaw]
+[_found, _nearestTree, _damaged, _hasAxe]

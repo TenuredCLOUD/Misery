@@ -24,7 +24,7 @@ class CLASS(fishing_ui) {
         };
         class CLASS(fishing_icon): RscPicture {
             idc = -1;
-            text = QPATHTOEF(icons,data\fishing_hook_ca.paa);
+            text = QPATHTOEF(icons,data\fishingrod_ca.paa);
             x = 31 * GUI_GRID_W + GUI_GRID_X;
             y = 1.5 * GUI_GRID_H + GUI_GRID_Y;
             w = 5.5 * GUI_GRID_W;

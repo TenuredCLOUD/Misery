@@ -42,7 +42,7 @@ if (_forgeFuel isEqualTo 0) exitWith {
     ctrlSetText [1001, localize LSTRING(NoFuel)];
 };
 
-if !([[MACRO_ANVIL_HAMMERS]] call EFUNC(common,hasItem)) exitWith {ctrlSetText [1001, localize LSTRING(NeedHammer)]};
+if !([[QCLASS(anvilHammer)]] call EFUNC(common,hasItem)) exitWith {ctrlSetText [1001, localize LSTRING(NeedHammer)]};
 
 [274840, [1600, 1602, 1603], false] call EFUNC(common,displayEnableControls);
 

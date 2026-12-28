@@ -19,7 +19,7 @@ params ["_decrementValue"];
 
 if (acex_field_rations_enabled) exitWith {};
 
-call EFUNC(common,getPlayerVariables) params ["", "_thirst", "", "", "", "", "", "", "_parasites"];
+call EFUNC(common,getPlayerVariables) params ["", "_thirst", "", "", "", "", "", "", "_parasites", "", "", "", "", "", "", "", "", "_prionStage"];
 
 // If player is bleeding, add slight fluid loss from wounds
 private _fluidLoss = (ACE_player call ACEFUNC(medical,getBloodLoss)) / 20;
@@ -30,6 +30,12 @@ if (_fluidLoss > 0) then {
 
 if (_parasites > 0) then {
     [-_decrementValue, "thirst"] call EFUNC(common,addStatusModifier);
+};
+
+// Prion disease worsens dehydration as it progresses
+if (_prionStage > 0) then {
+    private _prionThirstDrain = linearConversion [1, (EGVAR(cannibalism,prionFatalStage) max 2), _prionStage, 0.25, 1.25, true];
+    [-_decrementValue * _prionThirstDrain, "thirst"] call EFUNC(common,addStatusModifier);
 };
 
 private _finalThirst = ((_thirst + GVAR(thirstModifiers)) min 1) max 0;

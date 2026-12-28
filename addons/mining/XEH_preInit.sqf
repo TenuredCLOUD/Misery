@@ -2,7 +2,8 @@
 
 ADDON = false;
 
-GVAR(activeLogic) = objNull;
+GVAR(oreNodes) = createHashMap;
+GVAR(miningObjects) = [];
 
 #include "XEH_PREP.hpp"
 

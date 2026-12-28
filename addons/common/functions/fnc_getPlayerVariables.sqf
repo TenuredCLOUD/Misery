@@ -23,6 +23,9 @@
  *     12: Ailments <ARRAY>
  *     13: Currency <NUMBER>
  *     14: Banked Currency <NUMBER>
+ *     15: Has EHP <BOOL>
+ *     16: Has Earplugs <BOOL>
+ *     17: Prions Stage <NUMBER>
  *
  * Example:
  * [] call misery_common_fnc_getPlayerVariables
@@ -59,4 +62,7 @@ private _bankedFunds = ACE_player getVariable [QEGVAR(currency,bankedFunds), MAC
 private _hasEHP = ACE_player getVariable [QCLASSACE(hasEHP), false];
 private _hasEarplugs = ACE_player getVariable [QCLASSACE(hasEarPlugsIn), false];
 
-[_hunger, _thirst, _energyDeficit, _thermalIndex, _exposure, _wetness, _radiation, _infection, _parasites, _toxicity, _psychosis, _buffs, _ailments, _funds, _bankedFunds, _hasEHP, _hasEarplugs]
+// Prions
+private _prionStage = ACE_player getVariable [QEGVAR(cannibalism,prionStage), 0];
+
+[_hunger, _thirst, _energyDeficit, _thermalIndex, _exposure, _wetness, _radiation, _infection, _parasites, _toxicity, _psychosis, _buffs, _ailments, _funds, _bankedFunds, _hasEHP, _hasEarplugs, _prionStage]

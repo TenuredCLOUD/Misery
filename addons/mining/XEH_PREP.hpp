@@ -1,5 +1,3 @@
-PREP(action);
-PREP(condition);
-PREP(degradePick);
-PREP(interaction);
+PREP(addHitItem);
+PREP(hitAction);
 PREP(parseData);

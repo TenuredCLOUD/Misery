@@ -129,38 +129,6 @@
             <Chinesesimp>驱虫药</Chinesesimp>
             <Turkish>Antiparazitler</Turkish>
         </Key>
-        <Key ID="STR_MISERY_Assets_AnvilHammer_Description">
-            <English>Old striking hammer, has some good weight to it</English>
-            <Czech>Staré kladivo, má dobrou váhu</Czech>
-            <French>Vieux marteau de frappe, assez lourd</French>
-            <Spanish>Martillo antiguo, tiene buen peso</Spanish>
-            <Italian>Vecchio martello, ha un bel peso</Italian>
-            <Polish>Stary młotek, ma słuszną wagę</Polish>
-            <Portuguese>Martelo antigo, tem um bom peso</Portuguese>
-            <Russian>Старый молоток, ощутимо тяжелый</Russian>
-            <German>Alter Schlaghammer, hat ein gutes Gewicht</German>
-            <Korean>오래된 둔기용 망치, 묵직한 무게감이 느껴집니다</Korean>
-            <Japanese>古い金槌。しっかりと重みがある</Japanese>
-            <Chinese>老舊的鍛造錘，分量十足</Chinese>
-            <Chinesesimp>老旧的锻造锤，分量十足</Chinesesimp>
-            <Turkish>Eski vurma çekici, oldukça ağır</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_AnvilHammer_DisplayName">
-            <English>Striking Hammer</English>
-            <Czech>Ploché kladivo</Czech>
-            <French>Marteau de frappe</French>
-            <Spanish>Martillo de golpe</Spanish>
-            <Italian>Martello battente</Italian>
-            <Polish>Młotek do uderzania</Polish>
-            <Portuguese>Martelo de golpe</Portuguese>
-            <Russian>Кувалда</Russian>
-            <German>Schlaghammer</German>
-            <Korean>스트라이킹 해머</Korean>
-            <Japanese>打撃ハンマー</Japanese>
-            <Chinese>敲擊錘</Chinese>
-            <Chinesesimp>敲击锤</Chinesesimp>
-            <Turkish>Vurmalı Çekiç</Turkish>
-        </Key>
         <Key ID="STR_MISERY_Assets_Anvil_DisplayName">
             <English>Smithing Anvil</English>
             <Czech>Kovářská kovadlina</Czech>
@@ -892,70 +860,6 @@
             <Chinese>穀物</Chinese>
             <Chinesesimp>谷物</Chinesesimp>
             <Turkish>Mısır gevreği</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_ChainsawEmpty_Description">
-            <English>Rugged well worn chainsaw, the fuel tank is empty...</English>
-            <Czech>Odolná, značně opotřebovaná motorová pila, palivová nádrž je prázdná...</Czech>
-            <French>Tronçonneuse robuste et très usée, le réservoir de carburant est vide...</French>
-            <Spanish>Motosierra robusta y muy desgastada, el tanque de combustible está vacío...</Spanish>
-            <Italian>Motosega robusta e molto usurata, il serbatoio del carburante è vuoto...</Italian>
-            <Polish>Wytrzymała, mocno zużyta piła łańcuchowa, zbiornik paliwa jest pusty...</Polish>
-            <Portuguese>Motosserra robusta e bastante desgastada, o tanque de combustível está vazio...</Portuguese>
-            <Russian>Надежная, сильно изношенная бензопила, топливный бак пуст...</Russian>
-            <German>Robuste, stark abgenutzte Kettensäge, der Kraftstofftank ist leer...</German>
-            <Korean>튼튼하지만 낡고 닳은 체인소, 연료 탱크가 비어 있습니다...</Korean>
-            <Japanese>使い込まれた頑丈なチェーンソー。燃料タンクは空だ...</Japanese>
-            <Chinese>堅固但磨損嚴重的鏈鋸，油箱是空的...</Chinese>
-            <Chinesesimp>坚固但磨损严重的链锯，油箱是空的...</Chinesesimp>
-            <Turkish>Dayanıklı ve oldukça yıpranmış elektrikli testere, yakıt deposu boş...</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_ChainsawEmpty_DisplayName">
-            <English>Chainsaw (No fuel)</English>
-            <Czech>Motorová pila (Bez paliva)</Czech>
-            <French>Tronçonneuse (Sans carburant)</French>
-            <Spanish>Motosierra (Sin combustible)</Spanish>
-            <Italian>Motosega (Senza carburante)</Italian>
-            <Polish>Piła łańcuchowa (brak paliwa)</Polish>
-            <Portuguese>Motosserra (Sem combustível)</Portuguese>
-            <Russian>Бензопила (Нет топлива)</Russian>
-            <German>Kettensäge (Kein Kraftstoff)</German>
-            <Korean>전기톱 (연료 없음)</Korean>
-            <Japanese>チェーンソー（燃料なし）</Japanese>
-            <Chinese>鏈鋸 (無燃料)</Chinese>
-            <Chinesesimp>链锯 (无燃料)</Chinesesimp>
-            <Turkish>Motorlu testere (Yakıtsız)</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_Chainsaw_Description">
-            <English>Rugged well worn chainsaw, makes wood collection easy</English>
-            <Czech>Odolná, dobře opotřebovaná motorová pila; usnadňuje sběr dřeva</Czech>
-            <French>Tronçonneuse robuste et bien usée, facilite la collecte de bois</French>
-            <Spanish>Motosierra robusta y muy desgastada, facilita la recolección de madera</Spanish>
-            <Italian>Motosega robusta e ben usata, facilita la raccolta di legna</Italian>
-            <Polish>Wytrzymała, mocno zużyta piła łańcuchowa; ułatwia zbieranie drewna</Polish>
-            <Portuguese>Motosserra robusta e bem desgastada, facilita a coleta de madeira</Portuguese>
-            <Russian>Надежная, хорошо поношенная бензопила; облегчает сбор древесины</Russian>
-            <German>Robuste, wohlgenutzte Kettensäge; erleichtert das Sammeln von Holz</German>
-            <Korean>낡았지만 튼튼한 체인소입니다. 목재 수집을 용이하게 합니다</Korean>
-            <Japanese>使い込まれた頑丈なチェーンソー。木材の採集を容易にする</Japanese>
-            <Chinese>堅固且磨損嚴重 的鏈鋸，使木材收集變得容易</Chinese>
-            <Chinesesimp>坚固且磨损严重的链锯，使木材收集变得容易</Chinesesimp>
-            <Turkish>Dayanıklı, iyi yıpranmış motorlu testere; odun toplamayı kolaylaştırır</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_Chainsaw_DisplayName">
-            <English>Chainsaw</English>
-            <Czech>Motorová pila</Czech>
-            <French>Tronçonneuse</French>
-            <Spanish>Motosierra</Spanish>
-            <Italian>Motosega</Italian>
-            <Polish>Piła łańcuchowa</Polish>
-            <Portuguese>Motosserra</Portuguese>
-            <Russian>Бензопила</Russian>
-            <German>Kettensäge</German>
-            <Korean>전기톱</Korean>
-            <Japanese>チェーンソー</Japanese>
-            <Chinese>鏈鋸</Chinese>
-            <Chinesesimp>链锯</Chinesesimp>
-            <Turkish>Motorlu testere</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_ClozapineBox_Description">
             <English>Contains Clozapine pills</English>
@@ -1992,38 +1896,6 @@
             <Chinese>魚</Chinese>
             <Chinesesimp>鱼</Chinesesimp>
             <Turkish>Balık</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_FishingPole_Description">
-            <English>Highly portable fishing rod</English>
-            <Czech>Vysoce přenosný rybářský prut</Czech>
-            <French>Canne à pêche très portable</French>
-            <Spanish>Caña de pescar muy portátil</Spanish>
-            <Italian>Canna da pesca altamente portatile</Italian>
-            <Polish>Wysoce przenośna wędka</Polish>
-            <Portuguese>Vara de pesca altamente portátil</Portuguese>
-            <Russian>Портативная удочка</Russian>
-            <German>Sehr kompakte Angelrute</German>
-            <Korean>휴대성이 뛰어난 낚싯대</Korean>
-            <Japanese>携帯性に優れた釣り竿</Japanese>
-            <Chinese>高度便攜的釣魚竿</Chinese>
-            <Chinesesimp>高度便携的钓鱼竿</Chinesesimp>
-            <Turkish>Yüksek derecede taşınabilir olta kamışı</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_FishingPole_DisplayName">
-            <English>Collapsible fishing pole</English>
-            <Czech>Skládací rybářský prut</Czech>
-            <French>Canne à pêche pliante</French>
-            <Spanish>Caña de pescar plegable</Spanish>
-            <Italian>Canna da pesca pieghevole</Italian>
-            <Polish>Składana wędka</Polish>
-            <Portuguese>Vara de pesca dobrável</Portuguese>
-            <Russian>Складная удочка</Russian>
-            <German>Zusammenklappbare Angelrute</German>
-            <Korean>접이식 낚싯대</Korean>
-            <Japanese>折りたたみ式釣り竿</Japanese>
-            <Chinese>折疊魚竿</Chinese>
-            <Chinesesimp>折叠鱼竿</Chinesesimp>
-            <Turkish>Katlanabilir olta</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_FishingTackleBox_Description">
             <English>Contains assorted hooks, fishing line, and artificial bait</English>
@@ -4008,38 +3880,6 @@
             <Chinese>藍寶石</Chinese>
             <Chinesesimp>蓝宝石</Chinesesimp>
             <Turkish>Safir</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_SawFuel_Description">
-            <English>Contains a mixture of petrol and specialized two-cycle engine oil</English>
-            <Czech>Obsahuje směs benzínu a speciálního oleje pro dvoutaktní motory</Czech>
-            <French>Contient un mélange d'essence et d'huile spécialisée pour moteur deux temps</French>
-            <Spanish>Contiene una mezcla de gasolina y aceite especializado para motores de dos tiempos</Spanish>
-            <Italian>Contiene una miscela di benzina e olio specifico per motori a due tempi</Italian>
-            <Polish>Zawiera mieszankę benzyny i specjalnego oleju do silników dwusuwowych</Polish>
-            <Portuguese>Contém uma mistura de gasolina e óleo especializado para motores a dois tempos</Portuguese>
-            <Russian>Содержит смесь бензина и специального масла для двухтактных двигателей</Russian>
-            <German>Enthält ein Gemisch aus Benzin und speziellem Zweitakt-Motorenöl</German>
-            <Korean>휘발유와 전용 2행정 엔진 오일 혼합물이 들어 있습니다</Korean>
-            <Japanese>ガソリンと専用の2サイクルエンジンオイルの混合油を含有</Japanese>
-            <Chinese>含有汽油和專用二衝程發動機機油的混合物</Chinese>
-            <Chinesesimp>含有汽油和专用二冲程发动机机油的混合物</Chinesesimp>
-            <Turkish>Benzin ve özel iki zamanlı motor yağı karışımı içerir</Turkish>
-        </Key>
-        <Key ID="STR_MISERY_Assets_SawFuel_DisplayName">
-            <English>Two-cycle engine fuel</English>
-            <Czech>Palivo pro dvoutaktní motory</Czech>
-            <French>Carburant pour moteur deux temps</French>
-            <Spanish>Combustible para motor de dos tiempos</Spanish>
-            <Italian>Carburante per motori a due tempi</Italian>
-            <Polish>Paliwo do silników dwusuwowych</Polish>
-            <Portuguese>Combustível para motor a dois tempos</Portuguese>
-            <Russian>Топливо для двухтактных двигателей</Russian>
-            <German>Zweitakt-Kraftstoff</German>
-            <Korean>2행정 엔진 연료</Korean>
-            <Japanese>2サイクルエンジン用燃料</Japanese>
-            <Chinese>二衝程發動機燃料</Chinese>
-            <Chinesesimp>二冲程发动机燃料</Chinesesimp>
-            <Turkish>İki zamanlı motor yakıtı</Turkish>
         </Key>
         <Key ID="STR_MISERY_Assets_ScreenDeviceBroken_Description">
             <English>Screen is completely shattered, buttons yield no response</English>

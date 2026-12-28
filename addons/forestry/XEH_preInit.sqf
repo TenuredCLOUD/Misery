@@ -2,10 +2,11 @@
 
 ADDON = false;
 
-GVAR(gatheredPositions) = [];
 GVAR(tinderPositions) = [];
+GVAR(gatheredPositions) = [];
 GVAR(digPositions) = [];
-GVAR(activeTreeLogic) = objNull;
+GVAR(treeNodes) = createHashMap;
+GVAR(forestryObjects) = [];
 GVAR(activeForagingLogic) = objNull;
 
 #include "XEH_PREP.hpp"

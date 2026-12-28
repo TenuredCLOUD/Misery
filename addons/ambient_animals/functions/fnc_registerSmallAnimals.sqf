@@ -49,7 +49,7 @@
 
             // Vaporize animal or simply kill it (some smaller rounds don't kill with one shot)
             if (_unsafeAmmo) then {
-                [_unit] call EFUNC(common,bloodPool);
+                [_unit, "chunks"] call EFUNC(common,bloodPool);
             } else {
                 _unit setDamage 1;
             };
@@ -61,7 +61,7 @@
 
                 if (currentWeapon _enemy isNotEqualTo "") exitWith {
                     if (!isNull _unit) then {
-                        [_unit] call EFUNC(common,bloodPool);
+                        [_unit, "chunks"] call EFUNC(common,bloodPool);
                     };
                 };
 

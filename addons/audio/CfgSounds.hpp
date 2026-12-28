@@ -155,10 +155,6 @@ class CfgSounds {
     MACRO_SOUNDS(pillBoxOpen,items);
     MACRO_SOUNDS(canOpener,items);
     MACRO_SOUNDS(canTab,items);
-    MACRO_SOUNDS(chainsaw1,items);
-    MACRO_SOUNDS(chainsaw2,items);
-    MACRO_SOUNDS(chainsaw3,items);
-    MACRO_SOUNDS(chainsawSplit,items);
     MACRO_SOUNDS(chopWood,items);
     MACRO_SOUNDS(crinklingPlastic,items);
     MACRO_SOUNDS(drink,items);

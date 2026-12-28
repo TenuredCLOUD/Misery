@@ -18,11 +18,6 @@ if !(hasInterface) exitWith {};
     }] call CBA_fnc_addEventHandler;
 
     [QCLASSACE(interactMenuClosed), {
-        if (!isNull GVAR(activeTreeLogic)) then {
-            [GVAR(activeTreeLogic), 0, [QUOTE(ACE_MainActions), QGVAR(forestryTree_Base_menu)]] call ACEFUNC(interact_menu,removeActionFromObject);
-            deleteVehicle GVAR(activeTreeLogic);
-            GVAR(activeTreeLogic) = objNull;
-        };
         if (!isNull GVAR(activeForagingLogic)) then {
             [GVAR(activeForagingLogic), 0, [QUOTE(ACE_MainActions), QGVAR(foraging_menu)]] call ACEFUNC(interact_menu,removeActionFromObject);
             deleteVehicle GVAR(activeForagingLogic);
@@ -40,13 +35,12 @@ if !(hasInterface) exitWith {};
                 [QEGVAR(common,tileText), localize LSTRING(NoWoodenLogsForSplitting)] call CBA_fnc_localEvent;
             };
 
-            private _hasAxe = [[QCLASS(woodaxe), MACRO_AXES]] call EFUNC(common,hasItem);
-            private _hasSaw = [[QCLASS(chainsaw)]] call EFUNC(common,hasItem);
+            private _hasAxe = [[MACRO_AXES]] call EFUNC(common,hasItem);
 
-            if (_hasAxe || _hasSaw) then {
-                [_hasAxe, _hasSaw] call FUNC(splitWoodAction);
+            if (_hasAxe) then {
+                [] call FUNC(splitWoodAction);
             } else {
-                [QEGVAR(common,tileText), localize LSTRING(NoWoodAxeOrChainsawNoti)] call CBA_fnc_localEvent;
+                [QEGVAR(common,tileText), localize LSTRING(NoAxeForSplittingNoti)] call CBA_fnc_localEvent;
             };
         },
         {

@@ -25,3 +25,8 @@ GVAR(lineTension) = nil;
 GVAR(isSnagged) = nil;
 GVAR(fishOn) = nil;
 GVAR(fishStrength) = nil;
+
+if ((toLower (gestureState ACE_player)) isEqualTo (toLower QEGVAR(animations,fishingRodHold))) then {
+    [ACE_player] call ACEFUNC(common,stopGesture);
+};
+

@@ -67,5 +67,8 @@ if (!hasInterface) exitWith {};
     WBK_ShowHud = false;
 }, []] call CBA_fnc_waitUntilAndExecute;
 
-// WBK IMS Handle for Dash / sprint w/ no stamina (overrides to enforce stamina depletion)
-[] call FUNC(dash);
+["CBA_loadingScreenDone", {
+    [] call FUNC(dash);
+    [] call FUNC(registerHitEvents);
+}] call CBA_fnc_addEventHandler;
+
