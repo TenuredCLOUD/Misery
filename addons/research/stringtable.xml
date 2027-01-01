@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="MISERY">
+    <Package name="Research">
+        <Key ID="STR_MISERY_Research_AlreadyProcessed">
+            <English>This corpse is already being processed...</English>
+            <Czech>Tato mrtvola je již zpracovávána...</Czech>
+            <French>Ce cadavre est déjà en cours de traitement...</French>
+            <Spanish>Este cadáver ya está siendo procesado...</Spanish>
+            <Italian>Questo cadavere è già in fase di elaborazione...</Italian>
+            <Polish>To ciało jest już przetwarzane...</Polish>
+            <Portuguese>Este cadáver já está sendo processado...</Portuguese>
+            <Russian>Этот труп уже обрабатывается...</Russian>
+            <German>Diese Leiche wird bereits verarbeitet...</German>
+            <Korean>이 시체는 이미 처리 중입니다...</Korean>
+            <Japanese>この死体はすでに処理されています...</Japanese>
+            <Chinese>這具屍體已經在處理中了...</Chinese>
+            <Chinesesimp>这具尸体已经在处理中了...</Chinesesimp>
+            <Turkish>Bu ceset zaten işleniyor...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_AlreadySampled">
+            <English>This corpse has already been sampled...</English>
+            <Czech>Z této mrtvoly již byl odebrán vzorek...</Czech>
+            <French>Ce cadavre a déjà été échantillonné...</French>
+            <Spanish>Ya se han recogido muestras de este cadáver...</Spanish>
+            <Italian>Questo cadavere è già stato campionato...</Italian>
+            <Polish>Z tych zwłok pobrano już próbkę...</Polish>
+            <Portuguese>Este cadáver já teve amostras coletadas...</Portuguese>
+            <Russian>С этого трупа уже взят образец...</Russian>
+            <German>Von dieser Leiche wurden bereits Proben entnommen...</German>
+            <Korean>이 시체에서는 이미 표본을 채취했습니다...</Korean>
+            <Japanese>この死体からはすでにサンプルを採取しています...</Japanese>
+            <Chinese>這具屍體已經採集過樣本了...</Chinese>
+            <Chinesesimp>这具尸体已经采集过样本了...</Chinesesimp>
+            <Turkish>Bu cesetten zaten örnek alındı...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_CollectTier1">
+            <English>Collect samples (Tier I)</English>
+            <Czech>Odebrat vzorky (Úroveň I)</Czech>
+            <French>Collecter des échantillons (Niveau I)</French>
+            <Spanish>Recoger muestras (Nivel I)</Spanish>
+            <Italian>Raccogli campioni (Livello I)</Italian>
+            <Polish>Pobierz próbki (Poziom I)</Polish>
+            <Portuguese>Coletar amostras (Nível I)</Portuguese>
+            <Russian>Собрать образцы (Уровень I)</Russian>
+            <German>Proben sammeln (Stufe I)</German>
+            <Korean>표본 수집 (1단계)</Korean>
+            <Japanese>サンプルを採取 (ティア I)</Japanese>
+            <Chinese>採集樣本（階級 I）</Chinese>
+            <Chinesesimp>采集样本（等级 I）</Chinesesimp>
+            <Turkish>Örnek topla (Seviye I)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_CollectTier2">
+            <English>Collect samples (Tier II)</English>
+            <Czech>Odebrat vzorky (Úroveň II)</Czech>
+            <French>Collecter des échantillons (Niveau II)</French>
+            <Spanish>Recoger muestras (Nivel II)</Spanish>
+            <Italian>Raccogli campioni (Livello II)</Italian>
+            <Polish>Pobierz próbki (Poziom II)</Polish>
+            <Portuguese>Coletar amostras (Nível II)</Portuguese>
+            <Russian>Собрать образцы (Уровень II)</Russian>
+            <German>Proben sammeln (Stufe II)</German>
+            <Korean>표본 수집 (2단계)</Korean>
+            <Japanese>サンプルを採取 (ティア II)</Japanese>
+            <Chinese>採集樣本（階級 II）</Chinese>
+            <Chinesesimp>采集样本（等级 II）</Chinesesimp>
+            <Turkish>Örnek topla (Seviye II)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_CollectTier3">
+            <English>Collect samples (Tier III)</English>
+            <Czech>Odebrat vzorky (Úroveň III)</Czech>
+            <French>Collecter des échantillons (Niveau III)</French>
+            <Spanish>Recoger muestras (Nivel III)</Spanish>
+            <Italian>Raccogli campioni (Livello III)</Italian>
+            <Polish>Pobierz próbki (Poziom III)</Polish>
+            <Portuguese>Coletar amostras (Nível III)</Portuguese>
+            <Russian>Собрать образцы (Уровень III)</Russian>
+            <German>Proben sammeln (Stufe III)</German>
+            <Korean>표본 수집 (3단계)</Korean>
+            <Japanese>サンプルを採取 (ティア III)</Japanese>
+            <Chinese>採集樣本（階級 III）</Chinese>
+            <Chinesesimp>采集样本（等级 III）</Chinesesimp>
+            <Turkish>Örnek topla (Seviye III)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_Component">
+            <English>Research</English>
+            <Czech>Výzkum</Czech>
+            <French>Recherche</French>
+            <Spanish>Investigación</Spanish>
+            <Italian>Ricerca</Italian>
+            <Polish>Badania</Polish>
+            <Portuguese>Pesquisa</Portuguese>
+            <Russian>Исследования</Russian>
+            <German>Forschung</German>
+            <Korean>연구</Korean>
+            <Japanese>研究</Japanese>
+            <Chinese>研究</Chinese>
+            <Chinesesimp>研究</Chinesesimp>
+            <Turkish>Araştırma</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_Desc">
+            <English>Allow collecting biological samples from infected corpses using sample kits? (Requires Ravage or WebKnight Zombies and Creatures)</English>
+            <Czech>Povolit odebírání biologických vzorků z infikovaných mrtvol pomocí odběrových sad? (Vyžaduje Ravage nebo WebKnight Zombies and Creatures)</Czech>
+            <French>Autoriser la collecte d'échantillons biologiques sur des cadavres infectés à l'aide de kits d'échantillonnage ? (Nécessite Ravage ou WebKnight Zombies and Creatures)</French>
+            <Spanish>¿Permitir la recogida de muestras biológicas de cadáveres infectados usando kits de muestras? (Requiere Ravage o WebKnight Zombies and Creatures)</Spanish>
+            <Italian>Consentire la raccolta di campioni biologici da cadaveri infetti utilizzando kit di campionamento? (Richiede Ravage o WebKnight Zombies and Creatures)</Italian>
+            <Polish>Zezwolić na pobieranie próbek biologicznych z zarażonych zwłok za pomocą zestawów do pobierania próbek? (Wymaga Ravage lub WebKnight Zombies and Creatures)</Polish>
+            <Portuguese>Permitir a coleta de amostras biológicas de cadáveres infectados usando kits de amostra? (Requer Ravage ou WebKnight Zombies and Creatures)</Portuguese>
+            <Russian>Разрешить сбор биологических образцов с зараженных трупов с помощью наборов для сбора образцов? (Требуется Ravage или WebKnight Zombies and Creatures)</Russian>
+            <German>Das Sammeln biologischer Proben von infizierten Leichen mithilfe von Probenkits erlauben? (Erfordert Ravage oder WebKnight Zombies and Creatures)</German>
+            <Korean>표본 채취 키트를 사용하여 감염된 시체에서 생물학적 표본을 수집하도록 허용하시겠습니까? (Ravage 또는 WebKnight Zombies and Creatures 필요)</Korean>
+            <Japanese>サンプルキットを使用して感染者の死体から生体サンプルを採取することを許可しますか？（Ravage または WebKnight Zombies and Creatures が必要）</Japanese>
+            <Chinese>是否允許使用採樣套件從受感染的屍體採集生物樣本？（需要 Ravage 或 WebKnight Zombies and Creatures）</Chinese>
+            <Chinesesimp>是否允许使用采样套件从受感染的尸体采集生物样本？（需要 Ravage 或 WebKnight Zombies and Creatures）</Chinesesimp>
+            <Turkish>Örnek kitleri kullanılarak enfekte cesetlerden biyolojik örnek toplanmasına izin verilsin mi? (Ravage veya WebKnight Zombies and Creatures gerektirir)</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_Name">
+            <English>Specimen research</English>
+            <Czech>Výzkum vzorků</Czech>
+            <French>Recherche de spécimens</French>
+            <Spanish>Investigación de especímenes</Spanish>
+            <Italian>Ricerca di campioni</Italian>
+            <Polish>Badanie próbek</Polish>
+            <Portuguese>Pesquisa de espécimes</Portuguese>
+            <Russian>Исследование образцов</Russian>
+            <German>Probenforschung</German>
+            <Korean>표본 연구</Korean>
+            <Japanese>検体研究</Japanese>
+            <Chinese>樣本研究</Chinese>
+            <Chinesesimp>样本研究</Chinesesimp>
+            <Turkish>Numune araştırması</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_NeedKit">
+            <English>You need the proper tier sampling kit to extract a sample from this specimen...</English>
+            <Czech>K odebrání vzorku z tohoto exempláře potřebujete odběrovou sadu správné úrovně...</Czech>
+            <French>Vous avez besoin du kit d'échantillonnage du niveau approprié pour prélever un échantillon sur ce spécimen...</French>
+            <Spanish>Necesitas el kit de muestreo del nivel adecuado para extraer una muestra de este espécimen...</Spanish>
+            <Italian>Hai bisogno del kit di campionamento del livello adeguato per estrarre un campione da questo esemplare...</Italian>
+            <Polish>Potrzebujesz zestawu do pobierania próbek odpowiedniego poziomu, aby pobrać próbkę z tego okazu...</Polish>
+            <Portuguese>Você precisa do kit de amostragem do nível adequado para extrair uma amostra deste espécime...</Portuguese>
+            <Russian>Вам нужен набор для сбора образцов соответствующего уровня, чтобы извлечь образец из этого экземпляра...</Russian>
+            <German>Du benötigst das Probenkit der richtigen Stufe, um eine Probe aus diesem Exemplar zu entnehmen...</German>
+            <Korean>이 표본에서 샘플을 추출하려면 적절한 등급의 표본 채취 키트가 필요합니다...</Korean>
+            <Japanese>この検体からサンプルを抽出するには、適切なティアのサンプルキットが必要です...</Japanese>
+            <Chinese>你需要適當階級的採樣套件才能從該標本提取樣本...</Chinese>
+            <Chinesesimp>你需要适当等级的采样套件才能从该标本提取样本...</Chinesesimp>
+            <Turkish>Bu örnekten numune çıkarmak için uygun seviyede örnek kitine ihtiyacın var...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_Start">
+            <English>Collecting samples...</English>
+            <Czech>Odebírání vzorků...</Czech>
+            <French>Collecte des échantillons...</French>
+            <Spanish>Recogiendo muestras...</Spanish>
+            <Italian>Raccolta campioni...</Italian>
+            <Polish>Pobieranie próbek...</Polish>
+            <Portuguese>Coletando amostras...</Portuguese>
+            <Russian>Сбор образцов...</Russian>
+            <German>Proben werden gesammelt...</German>
+            <Korean>표본 수집 중...</Korean>
+            <Japanese>サンプルを採取中...</Japanese>
+            <Chinese>正在採集樣本...</Chinese>
+            <Chinesesimp>正在采集样本...</Chinesesimp>
+            <Turkish>Örnekler toplanıyor...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_Stop">
+            <English>Sample collection stopped...</English>
+            <Czech>Odebírání vzorků zastaveno...</Czech>
+            <French>Collecte des échantillons arrêtée...</French>
+            <Spanish>Recogida de muestras detenida...</Spanish>
+            <Italian>Raccolta campioni interrotta...</Italian>
+            <Polish>Przerwano pobieranie próbek...</Polish>
+            <Portuguese>Coleta de amostras interrompida...</Portuguese>
+            <Russian>Сбор образцов остановлен...</Russian>
+            <German>Probensammlung gestoppt...</German>
+            <Korean>표본 수집이 중단되었습니다...</Korean>
+            <Japanese>サンプルの採取を中止しました...</Japanese>
+            <Chinese>樣本採集已停止...</Chinese>
+            <Chinesesimp>样本采集已停止...</Chinesesimp>
+            <Turkish>Örnek toplama durduruldu...</Turkish>
+        </Key>
+        <Key ID="STR_MISERY_Research_Success">
+            <English>You collected your samples...</English>
+            <Czech>Odebrali jste vzorky...</Czech>
+            <French>Vous avez collecté vos échantillons...</French>
+            <Spanish>Has recogido tus muestras...</Spanish>
+            <Italian>Hai raccolto i tuoi campioni...</Italian>
+            <Polish>Pobrałeś swoje próbki...</Polish>
+            <Portuguese>Você coletou suas amostras...</Portuguese>
+            <Russian>Вы собрали образцы...</Russian>
+            <German>Du hast deine Proben gesammelt...</German>
+            <Korean>표본을 수집했습니다...</Korean>
+            <Japanese>サンプルを採取しました...</Japanese>
+            <Chinese>你採集了樣本...</Chinese>
+            <Chinesesimp>你采集了样本...</Chinesesimp>
+            <Turkish>Örneklerini topladın...</Turkish>
+        </Key>
+    </Package>
+</Project>
